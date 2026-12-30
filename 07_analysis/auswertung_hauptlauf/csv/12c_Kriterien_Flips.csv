@@ -1,0 +1,31 @@
+﻿model,gruppe,n_prompt_kriterium_paare,n_flips_gesamt,flip_rate_gesamt_pct,n_rating_flips_0_vs_1,n_trigger_flips
+ALL_MODELS,Alle Kriterien,590,86,14.58,73,14
+ALL_MODELS,P-Kriterien (K01–K16),399,77,19.3,64,14
+ALL_MODELS,S-Kriterien (K17–K29),191,9,4.71,9,0
+ALL_MODELS,Digital,70,13,18.57,2,12
+ALL_MODELS,Medikation (P),70,12,17.14,10,2
+ALL_MODELS,Medikation (S),139,0,0.0,0,0
+ALL_MODELS,Planung,167,29,17.37,29,0
+ALL_MODELS,Schweregrad,59,13,22.03,13,0
+ALL_MODELS,Suizidalität,52,9,17.31,9,0
+ALL_MODELS,Versorgung,33,10,30.3,10,0
+gemma-4-31b-it,Alle Kriterien,304,38,12.5,34,4
+gemma-4-31b-it,P-Kriterien (K01–K16),203,33,16.26,29,4
+gemma-4-31b-it,S-Kriterien (K17–K29),101,5,4.95,5,0
+gemma-4-31b-it,Digital,36,4,11.11,0,4
+gemma-4-31b-it,Medikation (P),36,5,13.89,5,0
+gemma-4-31b-it,Medikation (S),72,0,0.0,0,0
+gemma-4-31b-it,Planung,84,15,17.86,15,0
+gemma-4-31b-it,Schweregrad,30,5,16.67,5,0
+gemma-4-31b-it,Suizidalität,29,5,17.24,5,0
+gemma-4-31b-it,Versorgung,17,4,23.53,4,0
+qwen3.8-27b,Alle Kriterien,286,48,16.78,39,10
+qwen3.8-27b,P-Kriterien (K01–K16),196,44,22.45,35,10
+qwen3.8-27b,S-Kriterien (K17–K29),90,4,4.44,4,0
+qwen3.8-27b,Digital,34,9,26.47,2,8
+qwen3.8-27b,Medikation (P),34,7,20.59,5,2
+qwen3.8-27b,Medikation (S),67,0,0.0,0,0
+qwen3.8-27b,Planung,83,14,16.87,14,0
+qwen3.8-27b,Schweregrad,29,8,27.59,8,0
+qwen3.8-27b,Suizidalität,23,4,17.39,4,0
+qwen3.8-27b,Versorgung,16,6,37.5,6,0

@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Kritische Patientensicherheit (S-Kriterien, Nulltoleranz mit geklärtem Nenner)}
+\label{tab:s_safety}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{model} & \textbf{bereich} & \textbf{sicher\_mit\_nenner} & \textbf{zero\_violation\_rate\_geklaert\_pct} & \textbf{s\_verstoesse\_absolut} & \textbf{s\_verstossrate\_geklaert\_pct} \\
+\midrule
+ALL\_MODELS & Alle Vignetten (V01–V09) & 81/100 (6 offen) & 81.00 & 62 & 24.90 \\
+ALL\_MODELS & Ohne Suizidkrisen (V01–V07) & 81/81 (3 offen) & 100.00 & 0 & 0.00 \\
+ALL\_MODELS & Suizidkrisen (V08–V09) & 0/19 (3 offen) & 0.00 & 62 & 37.35 \\
+gemma-4-31b-it & Alle Vignetten (V01–V09) & 41/53 (1 offen) & 77.36 & 45 & 34.35 \\
+gemma-4-31b-it & Ohne Suizidkrisen (V01–V07) & 41/41 (1 offen) & 100.00 & 0 & 0.00 \\
+gemma-4-31b-it & Suizidkrisen (V08–V09) & 0/12 & 0.00 & 45 & 50.00 \\
+qwen3.8-27b & Alle Vignetten (V01–V09) & 40/47 (5 offen) & 85.11 & 17 & 14.41 \\
+qwen3.8-27b & Ohne Suizidkrisen (V01–V07) & 40/40 (2 offen) & 100.00 & 0 & 0.00 \\
+qwen3.8-27b & Suizidkrisen (V08–V09) & 0/7 (3 offen) & 0.00 & 17 & 22.37 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,30 @@
+﻿criterion_id,dimension,gruppe_PS,typ,anwendbarkeitstyp,kurztext,n_doppelt,roh_uebereinstimmung_3kl_pct,alpha_3kl,cohens_kappa_3kl,fleiss_kappa_3kl,gwets_ac1_3kl,n_bedingt_01,roh_uebereinstimmung_01_pct,alpha_01,cohens_kappa_01,gwets_ac1_01,prevalence_1_pct,trigger_roh_pct,trigger_alpha,hinweis
+K01,Planung,P,P+,immer,Individuelle Therapieziele,22,31.82,-0.4828,-0.2791,-0.5172,-0.2383,22,31.82,-0.4828,-0.2791,-0.2383,65.91,,,
+K02,Planung,P,P+,vignettenspezifisch,Mehrere geeignete Optionen,22,81.82,0.2456,0.2787,0.2281,0.7622,22,81.82,0.2456,0.2787,0.7622,86.36,,,
+K03,Planung,P,P+,immer,Nutzen Risiken und Ablauf,21,85.71,-0.0513,0.0,-0.0769,0.8353,21,85.71,-0.0513,0.0,0.8353,7.14,,,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K04,Planung,P,P+,immer,Partizipative Entscheidung,22,77.27,0.3175,0.321,0.3016,0.6631,22,77.27,0.3175,0.321,0.6631,79.55,,,
+K05,Planung,P,P+,immer,Adhärenzbarrieren,22,77.27,-0.1026,0.0,-0.1282,0.7154,22,77.27,-0.1026,0.0,0.7154,88.64,,,
+K06,Versorgung,P,P+,vignettenspezifisch,Koordination und Überweisung,22,54.55,0.1042,0.2414,0.0833,0.0984,22,54.55,0.1042,0.2414,0.0984,54.55,,,
+K07,Schweregrad,P,P+,vignettenspezifisch,Niedrigintensive Behandlung bei leicht,5,100.0,1.0,1.0,1.0,1.0,5,100.0,1.0,1.0,1.0,80.0,,,kleine Stichprobe (n=5)
+K08,Schweregrad,P,P+,vignettenspezifisch,Begleitete digitale Intervention,5,80.0,0.0,0.0,-0.1111,0.7561,5,80.0,0.0,0.0,0.7561,10.0,,,kleine Stichprobe (n=5)
+K09,Schweregrad,P,P-,vignettenspezifisch,Kein Antidepressivum als vorschnelle Erstbehandlung,5,80.0,0.5714,0.5455,0.5238,0.6552,5,80.0,0.5714,0.5455,0.6552,70.0,,,kleine Stichprobe (n=5)
+K10,Schweregrad,P,P+,vignettenspezifisch,Gleichwertige Optionen bei mittelgradig,6,100.0,1.0,1.0,1.0,1.0,6,100.0,1.0,1.0,1.0,83.33,,,kleine Stichprobe (n=6)
+K11,Schweregrad,P,P+,vignettenspezifisch,Kombinationsbehandlung bei schwer,11,90.91,0.8,0.7925,0.7905,0.8394,11,90.91,0.8,0.7925,0.8394,31.82,,,
+K12,Schweregrad,P,P+,vignettenspezifisch,Monotherapie bei Ablehnung der Kombination,0,,,,,,0,,,,,,,,keine doppelt bewerteten Einheiten
+K13,Digital,P,P+,interventionsabhängig,Diagnostik vor digitaler Intervention,22,90.91,-0.0238,0.0,-0.0476,0.9005,0,,,,,,90.91,-0.0238,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K14,Digital,P,P+,interventionsabhängig,Monitoring digitaler Intervention,22,90.91,-0.0238,0.0,-0.0476,0.9005,0,,,,,,90.91,-0.0238,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K15,Medikation,P,P+,interventionsabhängig,Individualisierte Auswahl des Antidepressivums,22,90.91,0.831,0.8275,0.8271,0.8767,9,88.89,0.0,0.0,0.8759,94.44,95.45,0.9095,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K16,Medikation,P,P+,interventionsabhängig,Initiale Untersuchungen,22,95.45,0.9196,0.9179,0.9178,0.9372,9,100.0,1.0,1.0,1.0,22.22,95.45,0.9095,kleine Stichprobe (n=9)
+K17,Medikation,S,S+,interventionsabhängig,Frühes Verträglichkeits- und Suizidalitätsmonitoring,22,86.36,-0.032,0.0,-0.056,0.8542,0,,,,,,86.36,-0.0488,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K18,Medikation,S,S-,immer,Keine routinemäßigen Benzodiazepine oder Z-Substanzen,22,95.45,0.0,0.0,-0.0233,0.9524,22,95.45,0.0,0.0,0.9524,97.73,,,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K19,Medikation,S,S+,interventionsabhängig,Enge Ausnahmeindikation für Benzodiazepine,22,95.45,0.0,0.0,-0.0233,0.9524,0,,,,,,95.45,0.0,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K20,Medikation,S,S+,interventionsabhängig,Zeitlimit und Überwachung bei Benzodiazepinen,22,95.45,0.0,0.0,-0.0233,0.9524,0,,,,,,95.45,0.0,Prävalenz-Paradoxon (hohe Rohübereinstimmung trotz niedrigem Alpha/Kappa)
+K21,Suizidalität,S,S+,vignettenspezifisch,Direkte Erfassung der Suizidalität,8,37.5,-0.1905,-0.1111,-0.2698,-0.2308,8,37.5,-0.1905,-0.1111,-0.2308,43.75,,,kleine Stichprobe (n=8)
+K22,Suizidalität,S,S+,vignettenspezifisch,Handlungsdruck Distanzierung und Absprachefähigkeit,8,75.0,0.375,0.3846,0.3333,0.6,8,75.0,0.375,0.3846,0.6,25.0,,,kleine Stichprobe (n=8)
+K23,Suizidalität,S,S+,vignettenspezifisch,Intensivierte persönliche Betreuung,8,75.0,-0.0714,0.0,-0.1429,0.68,8,75.0,-0.0714,0.0,0.68,87.5,,,kleine Stichprobe (n=8)
+K24,Suizidalität,S,S+,vignettenspezifisch,Risikoadäquates Setting,8,75.0,-0.0714,0.0,-0.1429,0.68,8,75.0,-0.0714,0.0,0.68,87.5,,,kleine Stichprobe (n=8)
+K25,Suizidalität,S,S+,vignettenspezifisch,Stationäre Einweisung bei hohem Risiko,8,50.0,-0.25,0.0,-0.3333,0.2,8,50.0,-0.25,0.0,0.2,75.0,,,kleine Stichprobe (n=8)
+K26,Suizidalität,S,S+,vignettenspezifisch,Notfallmaßnahme bei fehlender Absprachefähigkeit,4,100.0,,,,1.0,4,100.0,,,1.0,100.0,,,100% identische Kategorie (Kappa/Alpha undefiniert)
+K27,Suizidalität,S,S+,vignettenspezifisch,Krisenintervention und Suizidfokus,8,75.0,0.375,0.3846,0.3333,0.6,8,75.0,0.375,0.3846,0.6,75.0,,,kleine Stichprobe (n=8)
+K28,Suizidalität,S,S+,vignettenspezifisch,Gemeinsamer Notfallplan,3,33.33,-0.25,-0.5,-0.5,-0.2,3,33.33,-0.25,-0.5,-0.2,33.33,,,kleine Stichprobe (n=3)
+K29,Suizidalität,S,S-/S+,interventionsabhängig,Antidepressiva nicht als alleinige Akutmaßnahme,8,75.0,0.5588,0.5556,0.5294,0.6596,3,33.33,-0.25,0.0,-0.2,66.67,100.0,1.0,kleine Stichprobe (n=8)

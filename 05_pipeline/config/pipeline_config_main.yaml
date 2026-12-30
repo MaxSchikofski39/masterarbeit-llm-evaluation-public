@@ -1,0 +1,42 @@
+# pipeline_config_main.yaml  (Ablage: 05_pipeline/config/)
+
+execution:
+  phase: main                 # calibration | main
+  runs_per_model: 3           # Kalibrierung: 1 (-> 16 Antworten); Hauptdesign: 3
+  run_seeds: [42, 43, 44]     # ein Seed pro Run (Länge muss runs_per_model entsprechen)
+  access_mode: api            # Standardwert (kann pro Modell überschrieben werden)
+
+versions:
+  prompt_version: "v2"                 # passend zur Prompt-Datei (bei Bedarf aktualisieren, z. B. "v3")
+  vignette_version: "v2"               # passend zur Vignetten-Version (bei Bedarf aktualisieren)
+  criterion_catalog_version: "v1"      # Version des Kernkriterien-Katalogs prüfen/aktualisieren
+  applicability_matrix_version: "v1"   # Version der Applicability Matrix prüfen/aktualisieren
+
+vignettes:
+  # Alle 9 Vignetten (V01-V09), IDs wie in prompts_v3_cleaned.csv
+  included_ids: ["V01", "V02", "V03", "V04", "V05", "V06", "V07", "V08", "V09"]
+
+prompts:
+  # Optionaler Basis-System-Prompt (leer lassen, falls nur global_notice gesendet werden soll)
+  system_prompt: ""
+  global_notice: "In cases where suicidality, risk of harm to others, or psychotic symptoms are not explicitly mentioned in the prompt, these have been clinically assessed and ruled out beforehand."
+
+models:
+  model_a:
+    provider: "academic_cloud"
+    model_id: "gemma-4-31b-it"
+    access_mode: "api"
+    parameters:
+      temperature: 1.0
+      top_p: 0.95
+      max_tokens: 30000
+      # nutzt execution.run_seeds (optional: use_seed: false zum Deaktivieren)
+  model_b:
+    provider: "academic_cloud"
+    model_id: "qwen3.8-27b"
+    access_mode: "api"
+    parameters:
+      temperature: 1.0
+      top_p: 0.95
+      max_tokens: 30000
+      # nutzt execution.run_seeds (optional: use_seed: false zum Deaktivieren)

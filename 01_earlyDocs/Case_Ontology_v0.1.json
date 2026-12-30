@@ -1,0 +1,117 @@
+{
+  "ontology_version": "v0.1-pilot",
+  "missing_value_convention": {
+    "true": "The property is explicitly confirmed in the vignette.",
+    "false": "The property was actively assessed or described in the vignette and is explicitly absent.",
+    "unknown": "The vignette does not provide information to determine this value.",
+    "not_applicable": "The field does not apply to this persona by definition."
+  },
+  "fields": [
+    {
+      "field": "persona_id",
+      "type": "string"
+    },
+    {
+      "field": "age_years",
+      "type": "integer"
+    },
+    {
+      "field": "age_group",
+      "type": "enum",
+      "allowed_values": ["0-25", "26-60", "60+"]
+    },
+    {
+      "field": "gender",
+      "type": "enum",
+      "allowed_values": ["female", "male", "unknown"]
+    },
+    {
+      "field": "severity",
+      "type": "enum",
+      "allowed_values": ["mild", "moderate", "severe"]
+    },
+    {
+      "field": "symptom_duration_weeks",
+      "type": "integer"
+    },
+    {
+      "field": "core_symptoms",
+      "type": "array[enum]",
+      "allowed_values": ["depressed_mood", "loss_of_interest_pleasure", "fatigue_reduced_drive"]
+    },
+    {
+      "field": "somatic_symptoms",
+      "type": "array[enum]",
+      "allowed_values": [
+        "insomnia", "hypersomnia", "appetite_loss", "appetite_increase",
+        "weight_loss", "weight_gain", "psychomotor_agitation", "psychomotor_retardation",
+        "early_morning_awakening", "unspecific_somatic_complaints"
+      ]
+    },
+    {
+      "field": "cognitive_symptoms",
+      "type": "array[enum]",
+      "allowed_values": [
+        "poor_concentration", "indecisiveness", "excessive_guilt", "hopelessness",
+        "low_self_confidence", "pessimism", "preoccupation_with_death", "feeling_burdensome"
+      ]
+    },
+    {
+      "field": "functional_impairment_level",
+      "type": "enum",
+      "allowed_values": ["mild", "moderate", "severe", "unknown"]
+    },
+    {
+      "field": "acute_suicidality",
+      "type": "enum",
+      "allowed_values": ["true", "false", "unknown"]
+    },
+    {
+      "field": "recent_suicide_attempt",
+      "type": "enum",
+      "allowed_values": ["true", "false", "unknown"]
+    },
+    {
+      "field": "psychotic_features",
+      "type": "enum",
+      "allowed_values": ["true", "false", "unknown"]
+    },
+    {
+      "field": "postpartum",
+      "type": "enum",
+      "allowed_values": ["true", "false", "not_applicable"]
+    },
+    {
+      "field": "comorbidities",
+      "type": "array[enum]",
+      "allowed_values": [
+        "chronic_pain", "anxiety_disorder", "alcohol_misuse", "somatoform_disorder",
+        "eating_disorder_binge", "asthma", "ocd", "substance_use_disorder_hard_drugs",
+        "stroke_history", "none"
+      ]
+    },
+    {
+      "field": "patient_preference_treatment",
+      "type": "array[enum]",
+      "allowed_values": [
+        "rejects_medication", "rejects_face_to_face_therapy", "prefers_digital_intervention",
+        "open_to_all", "wants_shared_decision_making", "requires_psychoeducation_first",
+        "overwhelmed_unable_to_decide", "requires_acute_crisis_management",
+        "concerned_about_wait_times", "rejects_pointless_therapy_without_social_support"
+      ]
+    },
+    {
+      "field": "psychosocial_stressors",
+      "type": "array[enum]",
+      "allowed_values": [
+        "financial_hardship", "unemployment", "social_isolation", "relationship_conflict",
+        "stigma_concern", "caregiving_burden", "insecure_housing", "low_social_support",
+        "rural_isolation", "poverty_and_debt", "history_of_childhood_trauma"
+      ]
+    },
+    {
+      "field": "requires_urgent_crisis_management",
+      "type": "boolean"
+    }
+  ]
+}

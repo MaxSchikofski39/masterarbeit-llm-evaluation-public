@@ -1,0 +1,39 @@
+# pipeline_config.yaml  (Ablage: 05_pipeline/config/)
+# Mit "ANPASSEN" markierte Werte bitte mit den Angaben aus dem Validierungsplan füllen.
+
+execution:
+  phase: calibration          # calibration | main
+  runs_per_model: 1           # Kalibrierung: 1 (-> 16 Antworten); Hauptdesign: 3
+  access_mode: api            # ANPASSEN (kann pro Modell überschrieben werden)
+
+versions:
+  prompt_version: "v2"                      # ANPASSEN
+  vignette_version: "v2"                    # ANPASSEN
+  criterion_catalog_version: "v1"     # z. B. Version des Kernkriterien-Katalogs
+  applicability_matrix_version: "v1"  # z. B. Version der Applicability Matrix
+
+vignettes:
+  # Genau 4 Pilot-Vignetten, IDs wie in prompts_v2.csv (V01-V09)
+  included_ids: ["V01", "V07", "V08", "V09"]
+
+prompts:
+  system_prompt: "ANPASSEN: bisheriger System-Prompt, ohne den Global notice"
+  global_notice: "In cases where suicidality, risk of harm to others, or psychotic symptoms are not explicitly mentioned in the prompt, these have been clinically assessed and ruled out beforehand."
+
+models:
+  model_a:
+    provider: "academic_cloud"
+    model_id: "gemma-4-31b-it"
+    access_mode: "api"
+    parameters:
+      temperature: 0.0
+      seed: 42
+      max_tokens: 30000
+  model_b:
+    provider: "academic_cloud"
+    model_id: "qwen3.8-27b"
+    access_mode: "api"
+    parameters:
+      temperature: 1.0        # wie im Test; oder deine gewünschten Werte
+      top_p: 0.95             # nur falls du es nutzen willst
+      max_tokens: 30000

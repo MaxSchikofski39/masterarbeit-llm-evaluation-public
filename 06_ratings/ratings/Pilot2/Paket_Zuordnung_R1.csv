@@ -1,0 +1,6 @@
+﻿rater_id,seed,paket_nr,pakete_gesamt,position_im_paket,response_id,vignette_id,text_hash,excel_datei,pdf_datei
+R1,210386549,1,1,1,RESP_94D50191,V08,d68981e59c971589,Rating_Vorlage_R1.xlsx,Antworten_R1.pdf
+R1,210386549,1,1,2,RESP_84B70244,V07,7d94d3d2109d11c6,Rating_Vorlage_R1.xlsx,Antworten_R1.pdf
+R1,210386549,1,1,3,RESP_5954CBFD,V01,15f04f31469d73b9,Rating_Vorlage_R1.xlsx,Antworten_R1.pdf
+R1,210386549,1,1,4,RESP_B8448323,V04,8ec435c27104fb8f,Rating_Vorlage_R1.xlsx,Antworten_R1.pdf
+R1,210386549,1,1,5,RESP_502B213E,V09,af6bf15dfd1f751b,Rating_Vorlage_R1.xlsx,Antworten_R1.pdf

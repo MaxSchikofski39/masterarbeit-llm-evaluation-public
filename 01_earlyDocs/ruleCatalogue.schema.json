@@ -1,0 +1,314 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ruleCatalogue.schema.json",
+  "title": "Rule catalogue NVL Unipolare Depression (v4)",
+  "type": "array",
+  "minItems": 1,
+  "description": "IDs (id, criterion_id, exception_id) are immutable: once assigned they are never changed and never reused, even if the rule is later removed.",
+  "$defs": {
+    "criterion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "criterion_id",
+        "field",
+        "operator",
+        "value"
+      ],
+      "properties": {
+        "criterion_id": {
+          "type": "string",
+          "pattern": "^R-\\d{4}\\.(E\\d{2}\\.)?C\\d{2}$"
+        },
+        "field": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "operator": {
+          "enum": [
+            "contains",
+            "contains_any",
+            "eq",
+            "not_contains_any",
+            "not_empty"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "boolean",
+            "null",
+            "array"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "criterion_group": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "all": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/criterion"
+          }
+        },
+        "any": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/criterion"
+          }
+        },
+        "not": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/criterion"
+          }
+        }
+      }
+    },
+    "exception": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exception_id",
+        "condition"
+      ],
+      "properties": {
+        "exception_id": {
+          "type": "string",
+          "pattern": "^R-\\d{4}\\.E\\d{2}$"
+        },
+        "condition": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "$ref": "#/$defs/criterion"
+            },
+            {
+              "$ref": "#/$defs/criterion_group"
+            }
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "ontology_mapping_status": {
+          "enum": [
+            "unresolved"
+          ]
+        },
+        "source_unit_id": {
+          "type": "string",
+          "pattern": "^NVL-\\d+(\\.\\d+)*-(REC-\\d+-\\d+|NARR-[A-Z0-9_]+|TAB\\d+|FIG\\d+)$"
+        },
+        "supporting_excerpt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action_code": {
+          "type": "string",
+          "pattern": "^[A-Z0-9_]+$"
+        },
+        "strength": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "legacy_id",
+      "rule_set_version",
+      "source",
+      "rule_category",
+      "applies_if",
+      "action",
+      "exceptions",
+      "cross_references",
+      "external_references",
+      "validation_status",
+      "human_review_comment"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^R-\\d{4}$"
+      },
+      "legacy_id": {
+        "type": "string",
+        "pattern": "^NVL-[A-Z0-9]+-R\\d{3}[a-z]?$"
+      },
+      "rule_set_version": {
+        "enum": [
+          "0.1-pilot",
+          "method-v0.1"
+        ]
+      },
+      "source": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "guideline",
+          "guideline_version",
+          "source_unit_id",
+          "recommendation_number",
+          "page",
+          "supporting_excerpt"
+        ],
+        "properties": {
+          "guideline": {
+            "const": "NVL Unipolare Depression"
+          },
+          "guideline_version": {
+            "const": "3.2"
+          },
+          "source_unit_id": {
+            "type": "string",
+            "pattern": "^NVL-\\d+(\\.\\d+)*-(REC-\\d+-\\d+|NARR-[A-Z0-9_]+|TAB\\d+|FIG\\d+)$"
+          },
+          "recommendation_number": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d+-\\d+$"
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "supporting_excerpt": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "rule_category": {
+        "type": "string",
+        "pattern": "^[a-z_]+$"
+      },
+      "applies_if": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+          "all": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/criterion"
+            }
+          },
+          "any": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/criterion"
+            }
+          },
+          "not": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/criterion"
+            }
+          }
+        }
+      },
+      "action": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action_code",
+          "strength",
+          "grade",
+          "description"
+        ],
+        "properties": {
+          "action_code": {
+            "type": "string",
+            "pattern": "^[A-Z0-9_]+$"
+          },
+          "strength": {
+            "enum": [
+              "explicitly_no_recommendation",
+              "may",
+              "must",
+              "n/a",
+              "no_indication",
+              "not_a_formal_recommendation",
+              "not_recommended",
+              "obligatory",
+              "off_label_outside_exception",
+              "shall",
+              "shall_not",
+              "should",
+              "should_not"
+            ]
+          },
+          "grade": {
+            "enum": [
+              "⇑⇑",
+              "⇑",
+              "⇔",
+              "⇓",
+              "⇓⇓",
+              null
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "exceptions": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/exception"
+        }
+      },
+      "cross_references": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "pattern": "^(R-\\d{4}|NVL-\\d+(\\.\\d+)*-(REC-\\d+-\\d+|NARR-[A-Z0-9_]+|TAB\\d+|FIG\\d+))$"
+        },
+        "description": "Rule IDs (R-xxxx) or source_unit_ids; every entry must resolve inside the catalogue (checked by validate_catalogue.py)."
+      },
+      "external_references": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": "Pointers to guideline material outside this catalogue (tables, chapters, out-of-scope content). Not resolved by design."
+      },
+      "validation_status": {
+        "enum": [
+          "candidate",
+          "verified_against_source"
+        ]
+      },
+      "human_review_comment": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  }
+}

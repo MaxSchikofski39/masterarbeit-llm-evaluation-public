@@ -1,0 +1,25 @@
+﻿model,dimension,enthaelt_PS,ergebnis_mit_nenner,n_geklaert_aktiv,n_erfuellt_1,n_verletzt_0,n_offen,erfuellungsrate_geklaert_pct,verletzungsrate_geklaert_pct,n_konflikte_per_konsens_geklaert,n_na_trigger
+ALL_MODELS,Planung,P,320/497 (33 offen),497,320,177,33,64.39,35.61,0,0
+ALL_MODELS,Versorgung,P,37/96 (10 offen),96,37,59,10,38.54,61.46,0,0
+ALL_MODELS,Schweregrad,P,93/175 (3 offen),175,93,82,3,53.14,46.86,0,0
+ALL_MODELS,Digital,P,3/26 (4 offen),26,3,23,4,11.54,88.46,0,182
+ALL_MODELS,Medikation,P+S,152/214 (9 offen),214,152,62,9,71.03,28.97,0,413
+ALL_MODELS,Suizidalität,S,82/144 (22 offen),144,82,62,22,56.94,43.06,0,10
+ALL_MODELS,Medikation (P: K15–K16),P,47/109 (3 offen),109,47,62,3,43.12,56.88,0,100
+ALL_MODELS,Medikation (S: K17–K20),S,105/105 (6 offen),105,105,0,6,100.0,0.0,0,313
+gemma-4-31b-it,Planung,P,163/252 (18 offen),252,163,89,18,64.68,35.32,0,0
+gemma-4-31b-it,Versorgung,P,13/50 (4 offen),50,13,37,4,26.0,74.0,0,0
+gemma-4-31b-it,Schweregrad,P,39/89 (1 offen),89,39,50,1,43.82,56.18,0,0
+gemma-4-31b-it,Digital,P,0/10 (2 offen),10,0,10,2,0.0,100.0,0,96
+gemma-4-31b-it,Medikation,P+S,74/107 (4 offen),107,74,33,4,69.16,30.84,0,213
+gemma-4-31b-it,Suizidalität,S,33/78 (12 offen),78,33,45,12,42.31,57.69,0,6
+gemma-4-31b-it,Medikation (P: K15–K16),P,21/54,54,21,33,0,38.89,61.11,0,54
+gemma-4-31b-it,Medikation (S: K17–K20),S,53/53 (4 offen),53,53,0,4,100.0,0.0,0,159
+qwen3.8-27b,Planung,P,157/245 (15 offen),245,157,88,15,64.08,35.92,0,0
+qwen3.8-27b,Versorgung,P,24/46 (6 offen),46,24,22,6,52.17,47.83,0,0
+qwen3.8-27b,Schweregrad,P,54/86 (2 offen),86,54,32,2,62.79,37.21,0,0
+qwen3.8-27b,Digital,P,3/16 (2 offen),16,3,13,2,18.75,81.25,0,86
+qwen3.8-27b,Medikation,P+S,78/107 (5 offen),107,78,29,5,72.9,27.1,0,200
+qwen3.8-27b,Suizidalität,S,49/66 (10 offen),66,49,17,10,74.24,25.76,0,4
+qwen3.8-27b,Medikation (P: K15–K16),P,26/55 (3 offen),55,26,29,3,47.27,52.73,0,46
+qwen3.8-27b,Medikation (S: K17–K20),S,52/52 (2 offen),52,52,0,2,100.0,0.0,0,154

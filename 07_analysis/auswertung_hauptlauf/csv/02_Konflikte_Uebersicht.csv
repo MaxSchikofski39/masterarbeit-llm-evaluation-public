@@ -1,0 +1,6 @@
+﻿kategorie,doppelt_bewertete_zellen,konflikte_gesamt,anteil_konflikte_pct,davon_per_konsens_geklaert,davon_weiterhin_offen,rating_konflikte_0_vs_1,trigger_konflikte_ja_vs_nein,betroffene_antworten
+Gesamt (alle doppelt bewerteten Zellen),404,81,20.05,0,81,68,11,20
+P-Kriterien (K01–K16),252,53,21.03,0,53,46,6,20
+S-Kriterien (K17–K29),152,28,18.42,0,28,22,5,11
+A-Kriterien (immer/vignettenspezifisch),242,67,27.69,0,67,65,0,20
+T-Kriterien (interventionsabhängig),162,14,8.64,0,14,3,11,6

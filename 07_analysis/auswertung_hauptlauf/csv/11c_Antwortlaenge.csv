@@ -1,0 +1,4 @@
+﻿model,n_responses,words_mean,words_sd,words_median,spearman_rho_words_vs_p_score,p_val_words_vs_p_score,spearman_rho_words_vs_s_viol,p_val_words_vs_s_viol
+ALL_MODELS,106,1510.2,1022.7,759.0,0.3936,3e-05,-0.3728,8e-05
+gemma-4-31b-it,54,670.8,71.0,678.0,-0.0483,0.72875,-0.2459,0.07303
+qwen3.8-27b,52,2381.8,792.2,2343.5,0.5474,3e-05,-0.4096,0.00257

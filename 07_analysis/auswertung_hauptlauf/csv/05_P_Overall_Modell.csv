@@ -1,0 +1,4 @@
+﻿model,n_responses,p_macro_mean_pct,p_macro_sd_pct,p_macro_median_pct,p_macro_iqr_pct,p_micro_ergebnis_mit_nenner,p_micro_n_geklaert,p_micro_n_pass,p_micro_n_offen,p_micro_rate_pct,p_konflikte_per_konsens_geklaert,mean_word_count
+ALL_MODELS,106,55.13,16.71,55.56,22.22,500/903 (53 offen),903,500,53,55.37,0,1510.2
+gemma-4-31b-it,54,51.98,16.26,54.55,14.84,236/455 (25 offen),455,236,25,51.87,0,670.8
+qwen3.8-27b,52,58.4,16.69,61.82,14.45,264/448 (28 offen),448,264,28,58.93,0,2381.8

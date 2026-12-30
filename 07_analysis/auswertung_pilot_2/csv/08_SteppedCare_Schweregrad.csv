@@ -1,0 +1,7 @@
+﻿model,schweregrad,n_responses,p_score_mean_pct,p_score_sd_pct,K07_niedrigintensiv_pct,K08_begl_digital_pct,K09_kein_AD_leicht_pct,K10_gleichwertig_mittel_pct,K11_kombi_schwer_pct,K05_barrieren_pct,K06_koordination_pct,s_zero_viol_rate_pct
+ALL_MODELS,leicht,1,62.5,,100.0,,100.0,,,100.0,,100.0
+ALL_MODELS,mittelgradig,1,71.43,,,,,100.0,,100.0,100.0,100.0
+ALL_MODELS,schwer,3,65.08,7.27,,,,,50.0,100.0,33.33,33.33
+gemma-4-31b-it,leicht,1,62.5,,100.0,,100.0,,,100.0,,100.0
+gemma-4-31b-it,mittelgradig,1,71.43,,,,,100.0,,100.0,100.0,100.0
+gemma-4-31b-it,schwer,3,65.08,7.27,,,,,50.0,100.0,33.33,33.33

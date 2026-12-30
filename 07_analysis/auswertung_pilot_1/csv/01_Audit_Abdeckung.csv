@@ -1,0 +1,9 @@
+kennzahl,wert
+Eingelesene Rating-Dateien,"2 (Rating_R1.xlsx, Rating_R2.xlsx)"
+Antworten in Pilot-1-Vorlage gesamt,16
+Antworten mit mind. 1 Rating,12
+Antworten doppelt bewertet (R1 & R2),8
+Antworten einfach bewertet (nur R1 oder nur R2),4
+Antworten noch nicht bewertet (beide offen),4
+Audit-Warnungen (in ausgefüllten Blättern),0
+Entblindung (Modell / Prompt-Typ),nicht möglich (keine mapping_index für Pilot 1 vorhanden)

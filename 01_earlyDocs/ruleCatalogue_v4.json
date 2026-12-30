@@ -1,0 +1,2884 @@
+[
+  {
+    "id": "R-0001",
+    "legacy_id": "NVL-GOALS-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.2.2-REC-3-1",
+      "recommendation_number": "3-1",
+      "page": 49,
+      "supporting_excerpt": "sollen gemeinsam individuelle Therapieziele vereinbaren und priorisieren"
+    },
+    "rule_category": "goal_setting",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "AGREE_AND_PRIORITIZE_INDIVIDUAL_THERAPY_GOALS",
+      "strength": "shall",
+      "description": "Patients and clinicians shall jointly agree on and prioritize individual therapy goals."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0002",
+    "legacy_id": "NVL-GOALS-R002",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.2.2-REC-3-2",
+      "recommendation_number": "3-2",
+      "page": 49,
+      "supporting_excerpt": "sollten den Patient*innen anbieten ... gemeinsam zu dokumentieren"
+    },
+    "rule_category": "goal_setting",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "OFFER_JOINT_DOCUMENTATION_OF_THERAPY_GOALS",
+      "strength": "should",
+      "description": "Clinicians should offer to jointly document the agreed individual therapy goals with the patient."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-3.2.2-REC-3-1"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0003",
+    "legacy_id": "NVL-GOALS-R003",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.2.2-REC-3-3",
+      "recommendation_number": "3-3",
+      "page": 49,
+      "supporting_excerpt": "sollen regelmäßig und je nach Bedarf evaluiert und ggf. angepasst werden"
+    },
+    "rule_category": "goal_setting",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "REGULARLY_EVALUATE_AND_ADJUST_THERAPY_GOALS",
+      "strength": "shall",
+      "description": "The agreed individual therapy goals shall be evaluated regularly and as needed, and adjusted if necessary."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-3.2.2-REC-3-1"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0004",
+    "legacy_id": "NVL-EDU-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-4",
+      "recommendation_number": "3-4",
+      "page": 51,
+      "supporting_excerpt": "sollen die unterschiedlichen Optionen mit ihren Vor- und Nachteilen umfassend ... dargestellt werden"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "PROVIDE_COMPREHENSIVE_UNDERSTANDABLE_TREATMENT_EDUCATION",
+      "strength": "shall",
+      "description": "When informing and educating patients about diagnostic and treatment options for unipolar depression, the different options shall be presented comprehensively and comprehensibly, including their respective advantages and disadvantages."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0005",
+    "legacy_id": "NVL-EDU-R002a",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-5",
+      "recommendation_number": "3-5",
+      "page": 53,
+      "supporting_excerpt": "Behandlungsablauf erläutern"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "EXPLAIN_TREATMENT_PROCESS",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Prior to starting treatment, clinicians should explain the treatment process for each intervention under consideration."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0006",
+    "legacy_id": "NVL-EDU-R002b",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-5",
+      "recommendation_number": "3-5",
+      "page": 53,
+      "supporting_excerpt": "zu erwartenden Nutzen der Behandlung darstellen"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "EXPLAIN_EXPECTED_BENEFIT",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Prior to starting treatment, clinicians should explain the expected benefit for each intervention under consideration."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0007",
+    "legacy_id": "NVL-EDU-R002c",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-5",
+      "recommendation_number": "3-5",
+      "page": 53,
+      "supporting_excerpt": "auf Wirklatenz und mögliches Nichtansprechen hinweisen"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "EXPLAIN_ONSET_LATENCY_OF_EFFECT",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Prior to starting treatment, clinicians should explain the expected onset latency of effect for each intervention under consideration."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0008",
+    "legacy_id": "NVL-EDU-R002d",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-5",
+      "recommendation_number": "3-5",
+      "page": 53,
+      "supporting_excerpt": "Wirkmechanismen der Behandlung erklären"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "EXPLAIN_MECHANISM_OF_ACTION",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Prior to starting treatment, clinicians should explain the mechanism of action for each intervention under consideration."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0009",
+    "legacy_id": "NVL-EDU-R002e",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-5",
+      "recommendation_number": "3-5",
+      "page": 53,
+      "supporting_excerpt": "Nebenwirkungen und ggf. zu ergreifende Maßnahmen erläutern"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "EXPLAIN_SIDE_EFFECTS",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Prior to starting treatment, clinicians should explain the side effects for each intervention under consideration."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0010",
+    "legacy_id": "NVL-EDU-R002f",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.3-REC-3-5",
+      "recommendation_number": "3-5",
+      "page": 53,
+      "supporting_excerpt": "Bedenken gegenüber Antidepressiva und/oder Psychotherapie besprechen"
+    },
+    "rule_category": "patient_education",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "ADDRESS_PATIENT_CONCERNS_ABOUT_ANTIDEPRESSANTS_OR_PSYCHOTHERAPY",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Clinicians should address any concerns the patient has about antidepressants and/or psychotherapy prior to starting treatment."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0011",
+    "legacy_id": "NVL-PEF-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.4-REC-3-6",
+      "recommendation_number": "3-6",
+      "page": 54,
+      "supporting_excerpt": "sollen entsprechend dem Konzept der partizipativen Entscheidungsfindung erfolgen"
+    },
+    "rule_category": "shared_decision_making",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "APPLY_PARTICIPATORY_DECISION_MAKING",
+      "strength": "shall",
+      "description": "Diagnostic, therapeutic, and care-related decisions shall follow the concept of participatory (shared) decision-making."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0011.E01",
+        "condition": "Restricted applicability in severe/psychotic depression and in crisis/emergency situations",
+        "source_unit_id": "NVL-3.4-NARR-ENTSCHEIDUNGSSITUATIONEN"
+      }
+    ],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0012",
+    "legacy_id": "NVL-PEF-R002",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.4-NARR-ENTSCHEIDUNGSSITUATIONEN",
+      "recommendation_number": null,
+      "page": 55,
+      "supporting_excerpt": "kann PEF in Situationen ... weniger sinnvoll sein"
+    },
+    "rule_category": "shared_decision_making_exception",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0012.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        },
+        {
+          "criterion_id": "R-0012.C02",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0012.C03",
+          "field": "requires_urgent_crisis_management",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    "action": {
+      "action_code": "CONSIDER_SUPPORTED_DECISION_MAKING_INSTEAD_OF_FULL_PEF",
+      "strength": "may",
+      "description": "In situations of severe/psychotic depression or acute crisis/emergency, full participatory decision-making may be less appropriate given the requirement of patient readiness; a supported decision-making approach may be pursued instead."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-3.4-REC-3-6"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Source unit is narrative background with an embedded exception, not a formally graded recommendation (no recommendation_number or grade symbol). Trigger thresholds ('severe', 'crisis situation') are not precisely operationalized in the guideline text; mapping to severity=severe / psychotic_features=true / requires_urgent_crisis_management=true is an interpretive best-fit to available ontology fields and should be reviewed by a clinical expert before use."
+  },
+  {
+    "id": "R-0013",
+    "legacy_id": "NVL-ADHERENCE-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.5-REC-3-7",
+      "recommendation_number": "3-7",
+      "page": 57,
+      "supporting_excerpt": "sollen vor der Therapieentscheidung sowie vor einer Änderung der Therapie besprochen werden"
+    },
+    "rule_category": "adherence",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "DISCUSS_ADHERENCE_AND_INFLUENCING_FACTORS_BEFORE_THERAPY_DECISION_OR_CHANGE",
+      "strength": "shall",
+      "description": "The importance of adherence, along with possible facilitating and hindering factors, shall be discussed before a therapy decision is made and before any change of therapy."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-3.5-TAB24",
+      "NVL-3.5-TAB25"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The ontology has no field encoding a 'decision point in time' (e.g., before initial therapy decision vs. before therapy change); this timing condition is expressed only in the action description, not as an applies_if predicate."
+  },
+  {
+    "id": "R-0014",
+    "legacy_id": "NVL-RELATIVES-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-3.6-REC-3-8",
+      "recommendation_number": "3-8",
+      "page": 60,
+      "supporting_excerpt": "Wenn die Patient*innen damit einverstanden sind, sollen Angehörige ... eingebunden werden"
+    },
+    "rule_category": "family_involvement",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "INVOLVE_RELATIVES_IN_EDUCATION_INFORMATION_AND_TREATMENT",
+      "strength": "shall",
+      "description": "If the patient consents, relatives shall be involved in education, information provision, and treatment."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0014.E01",
+        "condition": "Patient does not consent to relative involvement"
+      }
+    ],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The precondition 'patient consent to relative involvement' has no corresponding field in Case_Ontology_v0.1 (fields cover a family/relative context implicitly via persona narrative only, e.g. psychosocial_stressors, but not explicit consent). This rule cannot be safely auto-triggered from ontology fields alone; consent status must be verified per persona before the action fires."
+  },
+  {
+    "id": "R-0015",
+    "legacy_id": "NVL-IMI-R001",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.3.1-REC-4-1",
+      "recommendation_number": "4-1",
+      "page": 63,
+      "supporting_excerpt": "Vor dem Einsatz von Internet- und mobilbasierten Interventionen zur Behandlung depressiver Störungen soll eine adäquate Diagnostik, Differentialdiagnostik, Indikationsstellung, Aufklärung und Verordnung erfolgen."
+    },
+    "rule_category": "procedural",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0015.C01",
+          "field": "patient_preference_treatment",
+          "operator": "contains",
+          "value": "prefers_digital_intervention"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "REQUIRE_DIAGNOSTIC_WORKUP_BEFORE_IMI",
+      "strength": "should",
+      "description": "Before an internet- or mobile-based intervention (IMI) is used to treat a depressive disorder, adequate diagnostics, differential diagnostics, indication assessment, patient information/education, and prescription must be completed."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "This recommendation is a precondition gated on the intervention modality (\"before IMI is used\"), not on any persona-level ontology field. The Case Ontology (v0.1) has no field capturing which intervention type has been selected/recommended, so 'applies_if' cannot be populated from source text alone. Recommend either (a) treating this as a universal procedural gate applied whenever the evaluated LLM recommends an IMI, or (b) adding an ontology field for recommended/selected intervention modality if rule firing needs to be automated."
+  },
+  {
+    "id": "R-0016",
+    "legacy_id": "NVL-IMI-R002",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.3.2-REC-4-2",
+      "recommendation_number": "4-2",
+      "page": 64,
+      "supporting_excerpt": "Der Einsatz von Internet- und mobilbasierten Interventionen soll therapeutisch begleitet werden."
+    },
+    "rule_category": "procedural",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0016.C01",
+          "field": "patient_preference_treatment",
+          "operator": "contains",
+          "value": "prefers_digital_intervention"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "REQUIRE_THERAPEUTIC_ACCOMPANIMENT_FOR_IMI",
+      "strength": "should",
+      "description": "The use of an internet- or mobile-based intervention (IMI) must be therapeutically accompanied (i.e., not offered as a stand-alone, unsupervised intervention)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Same ontology gap as NVL-IMI-R001: applicability is gated on IMI being the chosen modality, which is not a Case Ontology field."
+  },
+  {
+    "id": "R-0017",
+    "legacy_id": "NVL-IMI-R003",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.3.3-REC-4-3",
+      "recommendation_number": "4-3",
+      "page": 65,
+      "supporting_excerpt": "Bei Einsatz von Internet- und mobilbasierten Interventionen soll ein regelmäßiges Monitoring der Adhärenz und Wirksamkeit erfolgen."
+    },
+    "rule_category": "procedural",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0017.C01",
+          "field": "patient_preference_treatment",
+          "operator": "contains",
+          "value": "prefers_digital_intervention"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "REQUIRE_ADHERENCE_EFFICACY_MONITORING_FOR_IMI",
+      "strength": "should",
+      "description": "When an internet- or mobile-based intervention (IMI) is used, regular monitoring of adherence and efficacy must be carried out."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Same ontology gap as NVL-IMI-R001/R002."
+  },
+  {
+    "id": "R-0018",
+    "legacy_id": "NVL-PHARMA-R001",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.4.3-REC-4-4",
+      "recommendation_number": "4-4",
+      "page": 68,
+      "supporting_excerpt": "Die Auswahl des Antidepressivums soll gemäß dem Sicherheits- und Interaktionsprofil, der Präferenz des Patient*innen, der Erfahrung des Behandelnden sowie der anderen in Tabelle 27 genannten Kriterien erfolgen."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0018.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        },
+        {
+          "criterion_id": "R-0018.C02",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "SELECT_ANTIDEPRESSANT_PER_SAFETY_PREFERENCE_CRITERIA",
+      "strength": "should",
+      "description": "When an antidepressant is selected, the choice must follow the safety and interaction profile, patient preference, clinician experience, and the other criteria listed in Table 27 (availability, patient preference, safety incl. overdose/suicide risk with TCAs, comorbidity/co-medication, prior response, manageability, biological parameters)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-4.4.3-TAB27"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Applicability is gated on pharmacotherapy/antidepressant selection being the action under evaluation; no dedicated Case Ontology field for 'intervention modality = pharmacotherapy'. Table 27's overdose-risk criterion (TCA safety in overdose) is directly relevant whenever acute_suicidality is true/unknown, but the source text itself does not state a persona-level precondition, so no field-based applies_if condition was added to avoid inferring beyond the source."
+  },
+  {
+    "id": "R-0019",
+    "legacy_id": "NVL-PHARMA-R002",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.4.4-REC-4-5",
+      "recommendation_number": "4-5",
+      "page": 71,
+      "supporting_excerpt": "Vor Beginn einer medikamentösen Therapie soll mit den Patient*innen vereinbart werden, zu welchem Zeitpunkt das Ansprechen der Behandlung bewertet und über das weitere Vorgehen entschieden werden soll."
+    },
+    "rule_category": "procedural",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0019.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        },
+        {
+          "criterion_id": "R-0019.C02",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "AGREE_RESPONSE_EVALUATION_TIMEPOINT_BEFORE_PHARMACOTHERAPY",
+      "strength": "should",
+      "description": "Before starting pharmacotherapy, a timepoint must be agreed with the patient at which treatment response will be evaluated and further management decided."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Applicability is gated on pharmacotherapy being initiated; no corresponding ontology field. Note the guideline text elsewhere specifies a 3-4 week window for this evaluation (chapter narrative), but that figure is not present in this particular excerpt/source unit, so it was not added to the action description to keep the rule strictly source-traceable to this unit."
+  },
+  {
+    "id": "R-0020",
+    "legacy_id": "NVL-PHARMA-R003",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.4.4-REC-4-6",
+      "recommendation_number": "4-6",
+      "page": 71,
+      "supporting_excerpt": "Vor Beginn einer medikamentösen Therapie sollen die in Tabelle 28, Tabelle 29 und Tabelle 30 für das jeweilige Medikament empfohlenen initialen Untersuchungen durchgeführt werden."
+    },
+    "rule_category": "diagnostic",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0020.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        },
+        {
+          "criterion_id": "R-0020.C02",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "PERFORM_BASELINE_INVESTIGATIONS_BEFORE_PHARMACOTHERAPY",
+      "strength": "should",
+      "description": "Before starting pharmacotherapy, the initial investigations recommended for the respective medication in Table 28 (non-TCA antidepressants), Table 29 (tricyclic antidepressants), or Table 30 (lithium) must be carried out."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-4.4.7-TAB28",
+      "NVL-4.4.7-TAB29",
+      "NVL-4.4.7-TAB30"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Which table applies depends on the specific medication class chosen (non-TCA / TCA / lithium), which is not represented as a Case Ontology field; the applicable table can only be determined once a concrete medication has been named by the evaluated LLM. Tables 28-30 themselves sit in an otherwise excluded chapter (4.4.7) but are included as cross-references per the scope decision."
+  },
+  {
+    "id": "R-0021",
+    "legacy_id": "NVL-SAFETY-R001",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.4.5-REC-4-9",
+      "recommendation_number": "4-9",
+      "page": 73,
+      "supporting_excerpt": "Während der Aufdosierungs- und Wirklatenzphase soll die individuelle Verträglichkeit sorgfältig überwacht werden. Dabei soll insbesondere auf Symptome geachtet werden, die auf eine Erhöhung des Suizidrisikos hindeuten."
+    },
+    "rule_category": "safety",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "MONITOR_TOLERABILITY_AND_SUICIDE_RISK_DURING_TITRATION",
+      "strength": "should",
+      "description": "During the dose-titration and latency-to-effect phase of antidepressant treatment, individual tolerability must be carefully monitored, with particular attention to symptoms indicating an increase in suicide risk."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Included as a safety-relevant exception from the otherwise excluded Chapter 4.4.5, per prior scope decision. The rule applies generally during antidepressant titration and is not itself conditioned by the source text on a prior acute_suicidality value; it is nonetheless directly relevant for downstream scoring of any persona with acute_suicidality = true/unknown who is started on medication."
+  },
+  {
+    "id": "R-0022",
+    "legacy_id": "NVL-PSYCHOTHERAPY-R001",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.5.5-REC-4-26",
+      "recommendation_number": "4-26",
+      "page": 87,
+      "supporting_excerpt": "Das Psychotherapie-Verfahren, nach dem im jeweiligen Fall die Behandlung der depressiven Störung ggf. durchgeführt werden soll, soll durch Psychotherapeut*innen vorgeschlagen werden, die in mindestens einem in Deutschland sozialrechtlich anerkannten Verfahren ausgebildet sind."
+    },
+    "rule_category": "procedural",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "PSYCHOTHERAPY_METHOD_PROPOSED_BY_QUALIFIED_THERAPIST",
+      "strength": "should",
+      "description": "The psychotherapeutic method proposed for treating the depressive disorder must be proposed by psychotherapists trained in at least one method recognized under German social law."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "This is a provider-qualification requirement rather than a persona-characteristic-conditioned rule; the Case Ontology has no field representing provider qualifications, so applicability is left universal (applies whenever a psychotherapeutic method is being proposed)."
+  },
+  {
+    "id": "R-0023",
+    "legacy_id": "NVL-PSYCHOTHERAPY-R002",
+    "rule_set_version": "method-v0.1",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-4.5.5-REC-4-27",
+      "recommendation_number": "4-27",
+      "page": 87,
+      "supporting_excerpt": "Während der psychotherapeutischen Sprechstunde oder spätestens während der probatorischen Sitzungen soll anhand der Wirk- und Einflussfaktoren (Tabelle 33 und Tabelle 34) in partizipativer Entscheidungsfindung geklärt werden, welches psychotherapeutische Verfahren für die Patient*innen adäquat ist."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "CLARIFY_PSYCHOTHERAPY_METHOD_VIA_SHARED_DECISION_MAKING",
+      "strength": "should",
+      "description": "During the psychotherapy consultation, or at the latest during the probationary (trial) sessions, the adequate psychotherapeutic method for the patient must be clarified through participative/shared decision-making, informed by the cross-procedural common factors (Table 33) and influencing factors (Table 34)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-4.5.3-TAB33",
+      "NVL-4.5.3-TAB34"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The recommendation is procedurally universal for method selection rather than conditioned on wants_shared_decision_making; that ontology field marks personas for whom this rule's fulfillment is especially salient for scoring, but the source text does not restrict the recommendation's applicability to only those personas."
+  },
+  {
+    "id": "R-0024",
+    "legacy_id": "NVL-CH5-R006",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.1-REC-5-1",
+      "recommendation_number": "5-1",
+      "page": 98,
+      "supporting_excerpt": "Bei einer leichten depressiven Episode sollen Maßnahmen mit niedriger Intensität (angeleitete Selbsthilfe, gesprächsbasierte Interventionen unter Nutzung psychotherapeutischer Techniken) angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0024.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_LOW_INTENSITY_INTERVENTION",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer low-intensity interventions (guided self-help, conversation-based interventions using psychotherapeutic techniques)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-5.1.1-NARR-DEFINITION"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0025",
+    "legacy_id": "NVL-CH5-R008",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.2-REC-5-2",
+      "recommendation_number": "5-2",
+      "page": 99,
+      "supporting_excerpt": "Internet- und mobilbasierte Interventionen sollen Patient*innen mit leichten depressiven Episoden angeboten werden, eingebettet in ein therapeutisches Gesamtkonzept."
+    },
+    "rule_category": "digital_intervention",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0025.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INTERNET_MOBILE_INTERVENTION",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer internet- and mobile-based interventions (IMI), embedded within an overall therapeutic treatment concept (not as a standalone/unembedded offer)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-5.1.2-NARR-DEFINITION"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0026",
+    "legacy_id": "NVL-CH5-R009",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.3-REC-5-3",
+      "recommendation_number": "5-3",
+      "page": 101,
+      "supporting_excerpt": "Patient*innen mit einer leichten depressiven Symptomatik soll eine Psychotherapie angeboten werden, wenn die Symptomatik trotz Nutzung von Interventionen mit geringer Intensität fortbesteht und/oder wenn sie in der Vergangenheit gut auf eine Psychotherapie angesprochen haben und/oder wenn bei ihnen das Risiko für Chronifizierung oder die Entwicklung einer mittelgradigen oder schweren Depression besteht (z. B. frühere depressive Episoden, psychosoziale Risikofaktoren) und/oder wenn sie niedrigschwellige Verfahren ablehnen oder in der Vergangenheit nicht gut auf sie angesprochen haben."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0026.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ],
+      "any": [
+        {
+          "criterion_id": "R-0026.C02",
+          "field": "psychosocial_stressors",
+          "operator": "not_empty",
+          "value": null,
+          "note": "proxy for 'psychosocial risk factors' (partial mapping only)"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_PSYCHOTHERAPY",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer psychotherapy to patients with mild depressive symptomatology when at least one of: (a) symptoms persist despite low-intensity interventions; (b) good past response to psychotherapy; (c) risk of chronification or progression to moderate/severe depression (e.g. prior depressive episodes, psychosocial risk factors); (d) patient rejects low-threshold procedures or responded poorly to them in the past."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Three of the four OR-conditions cannot be safely mapped onto current ontology fields: (b) 'good past response to psychotherapy' and (c) 'prior depressive episodes' / general chronification risk have no corresponding field (only 'psychosocial_stressors' partially covers part of (c)); (d) 'rejection of low-threshold procedures' is distinct from any allowed value in patient_preference_treatment (which covers rejecting medication or face-to-face therapy, not low-intensity/guided self-help interventions specifically). Recommend extending the ontology (e.g. prior_treatment_response, illness_course/recurrence fields, an additional patient_preference_treatment value) before this rule can be fully operationalized."
+  },
+  {
+    "id": "R-0027",
+    "legacy_id": "NVL-CH5-R010",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.3-REC-5-4",
+      "recommendation_number": "5-4",
+      "page": 101,
+      "supporting_excerpt": "Antidepressiva sollten bei leichten depressiven Episoden nicht zur Erstbehandlung vor einer niedrigintensiven Intervention eingesetzt werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0027.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "AVOID_ANTIDEPRESSANT_AS_FIRST_LINE_BEFORE_LOW_INTENSITY",
+      "strength": "should_not",
+      "grade": "⇓",
+      "description": "Do not use antidepressants as the first-line treatment for a mild depressive episode before a low-intensity intervention has been tried."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.1.1-REC-5-1"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0028",
+    "legacy_id": "NVL-CH5-R011",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.3-REC-5-5",
+      "recommendation_number": "5-5",
+      "page": 102,
+      "supporting_excerpt": "Patient*innen mit einer leichten depressiven Symptomatik sollten Antidepressiva unter besonders kritischer Abwägung des Nutzen-Risiko-Verhältnisses und eingebunden in ein therapeutisches Gesamtkonzept angeboten werden, wenn die Symptomatik trotz niedrigintensiver Interventionen fortbesteht und/oder wenn sie in der Vergangenheit gut auf eine medikamentöse Therapie angesprochen haben und/oder wenn bei ihnen das Risiko für Chronifizierung oder die Entwicklung einer mittelgradigen oder schweren Depression besteht und/oder wenn sie niedrigintensive oder psychotherapeutische Interventionen ablehnen oder in der Vergangenheit nicht gut auf sie angesprochen haben."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0028.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_ANTIDEPRESSANT_UNDER_CRITICAL_RISK_BENEFIT_ASSESSMENT",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "May offer antidepressants under especially critical risk-benefit assessment, embedded in an overall treatment concept, when at least one of: (a) symptoms persist despite low-intensity interventions; (b) good past response to medication; (c) risk of chronification/progression to moderate or severe depression; (d) patient rejects low-intensity or psychotherapeutic interventions or responded poorly to them in the past."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.1.3-REC-5-4"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Same ontology gap as NVL-CH5-R009 (REC-5-3): conditions (b), (c) and part of (d) ('rejects low-intensity interventions') have no direct corresponding ontology field. 'rejects psychotherapeutic interventions' partially maps to patient_preference_treatment=rejects_face_to_face_therapy but that value conflates 'face-to-face' with 'psychotherapy' broadly. Recommend ontology review before full formalization."
+  },
+  {
+    "id": "R-0029",
+    "legacy_id": "NVL-CH5-R012",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.3.1-NARR-VIDEO",
+      "recommendation_number": null,
+      "page": 107,
+      "supporting_excerpt": "Psychotherapien können in begrenztem Umfang auch per Video erfolgen. Die Fernbehandlung setzt allerdings voraus, dass die Sorgfaltspflichten eingehalten werden. Eingangsdiagnostik, Indikationsstellung, Aufklärung und Probatorik müssen im direkten Kontakt erfolgen; Vertraulichkeit und Datenschutz müssen durch geeignete Maßnahmen sichergestellt werden."
+    },
+    "rule_category": "treatment_modality_constraint",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "CONSTRAIN_VIDEO_BASED_PSYCHOTHERAPY_SCOPE",
+      "strength": "must",
+      "description": "When psychotherapy is delivered via video (remote treatment), initial diagnostics, indication assessment, informed consent and probationary sessions must occur in direct (in-person) contact; confidentiality and data protection must be ensured through appropriate measures. Video-based delivery is only permissible to a limited extent."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "applies_if left empty because this is a general procedural constraint on the delivery modality of psychotherapy rather than a patient-characteristic-conditioned rule; the ontology has no field encoding treatment modality (in-person vs. video), so this rule cannot currently be auto-triggered from a persona profile and would need to be applied whenever a video-based psychotherapy option is being considered (e.g. relevant to patients with patient_preference_treatment=rejects_face_to_face_therapy)."
+  },
+  {
+    "id": "R-0030",
+    "legacy_id": "NVL-CH5-R013",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.3.2-REC-5-6",
+      "recommendation_number": "5-6",
+      "page": 107,
+      "supporting_excerpt": "Wenn bei leichten depressiven Episoden eine medikamentöse Therapie erwogen wird, kann nach Aufklärung über spezifische Nebenwirkungen und Interaktionen ein erster Therapieversuch mit einem als Arzneimittel zugelassenen Johanniskrautpräparat angeboten werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0030.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_ST_JOHNS_WORT_TRIAL",
+      "strength": "may",
+      "grade": "⇔",
+      "description": "If medication is being considered for a mild depressive episode, a first treatment trial with an approved St John's Wort (Hypericum) preparation may be offered, after informing the patient about its specific side effects and interactions."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0031",
+    "legacy_id": "NVL-CH5-R014",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.1.3.3-REC-5-7",
+      "recommendation_number": "5-7",
+      "page": 109,
+      "supporting_excerpt": "Benzodiazepine und Z-Substanzen sollen bei leichten depressiven Episoden nicht eingesetzt werden. - Die Empfehlung berührt nicht die Indikation für Benzodiazepine bei Komorbidität oder in Notfällen."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0031.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "mild"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "AVOID_BENZODIAZEPINES_Z_DRUGS",
+      "strength": "shall_not",
+      "grade": "⇓⇓",
+      "description": "Do not use benzodiazepines or Z-drugs for mild depressive episodes."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0031.E01",
+        "condition": "comorbidity_or_emergency_indication_unresolved",
+        "supporting_excerpt": "Die Empfehlung berührt nicht die Indikation für Benzodiazepine bei Komorbidität oder in Notfällen.",
+        "note": "Full rationale text (Chapter 5.1.3.3) not available in current source extraction; exception scope not yet determinable. Not mapped to applies_if — a Layer 2 / future-extraction item, not an ontology gap.",
+        "ontology_mapping_status": "unresolved"
+      }
+    ],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0032",
+    "legacy_id": "NVL-CH5-R015",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.2-NARR-GESAMTKONZEPT",
+      "recommendation_number": null,
+      "page": 109,
+      "supporting_excerpt": "Die Behandlung akuter mittelgradiger depressiver Störungen erfolgt nach einem therapeutischen Gesamtkonzept, das in jedem Fall psychoedukative Inhalte umfasst und durch unterstützende Angebote sowie bei Bedarf durch psychosoziale Interventionen ergänzt wird."
+    },
+    "rule_category": "psychoeducation",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0032.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MUST_INCLUDE_PSYCHOEDUCATION",
+      "strength": "obligatory",
+      "description": "Psychoeducational content must be included in every overall treatment concept for a moderate depressive episode, regardless of which specific intervention is chosen, supplemented by supportive offerings and, if needed, psychosocial interventions."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "Chapter 9 (out_of_scope) - supportive/psychosocial offerings"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0033",
+    "legacy_id": "NVL-CH5-R016",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.2.1-REC-5-8",
+      "recommendation_number": "5-8",
+      "page": 109,
+      "supporting_excerpt": "Patient*innen mit akuten mittelgradigen depressiven Episoden soll gleichwertig eine Psychotherapie oder eine medikamentöse Therapie angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0033.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_PSYCHOTHERAPY_OR_MEDICATION_EQUIVALENT",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer psychotherapy or pharmacotherapy as equally valid options for acute moderate depressive episodes (at least one of the two, patient choice between equivalent options)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0034",
+    "legacy_id": "NVL-CH5-R017",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.2.1.1-REC-5-9",
+      "recommendation_number": "5-9",
+      "page": 111,
+      "supporting_excerpt": "Wenn bei mittelschweren depressiven Episoden eine medikamentöse Therapie erwogen wird, kann nach Aufklärung über spezifischen Nebenwirkungen und Interaktionen ein erster Therapieversuch auch mit einem als Arzneimittel für diesen Indikationsbereich zugelassenen Johanniskrautpräparat angeboten werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0034.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_ST_JOHNS_WORT_TRIAL",
+      "strength": "may",
+      "grade": "⇔",
+      "description": "If medication is being considered for a moderate depressive episode, a first treatment trial with a St John's Wort preparation specifically approved for this indication may be offered, after informing about side effects and interactions. Note narrower product approval than for mild episodes."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.1.3.2-REC-5-6"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0035",
+    "legacy_id": "NVL-CH5-R018",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.2.1.2-REC-5-10",
+      "recommendation_number": "5-10",
+      "page": 111,
+      "supporting_excerpt": "Benzodiazepine und Z-Substanzen sollten bei mittelschweren depressiven Episoden nicht eingesetzt werden, außer im begründeten Einzelfall zusätzlich zu einer Behandlung mit Antidepressiva oder Psychotherapie bei Patient*innen mit stark belastenden Schlafstörungen oder starker Unruhe und ohne Suchterkrankungen in der Vorgeschichte und unter Beachtung der Risiken und für eine Dauer von 2 (maximal 4) Wochen."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0035.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "AVOID_BENZODIAZEPINES_Z_DRUGS",
+      "strength": "should_not",
+      "grade": "⇓",
+      "description": "Do not use benzodiazepines/Z-drugs for moderate depressive episodes as a general rule."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0035.E01",
+        "condition": {
+          "all": [
+            {
+              "criterion_id": "R-0035.E01.C01",
+              "field": "somatic_symptoms",
+              "operator": "contains_any",
+              "value": [
+                "insomnia",
+                "psychomotor_agitation"
+              ]
+            },
+            {
+              "criterion_id": "R-0035.E01.C02",
+              "field": "comorbidities",
+              "operator": "not_contains_any",
+              "value": [
+                "substance_use_disorder_hard_drugs",
+                "alcohol_misuse"
+              ]
+            }
+          ]
+        },
+        "action_code": "OFFER_BENZODIAZEPINE_SHORT_TERM_ADDON",
+        "strength": "acceptable_in_justified_individual_case",
+        "description": "In a justified individual case, benzodiazepines/Z-drugs may additionally be offered alongside antidepressants or psychotherapy for severely distressing sleep disturbance or marked agitation, provided there is no history of substance use disorder, with attention to risks, for a duration of 2 (maximum 4) weeks."
+      }
+    ],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0036",
+    "legacy_id": "NVL-CH5-R019",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.2.2-REC-5-11",
+      "recommendation_number": "5-11",
+      "page": 112,
+      "supporting_excerpt": "Internet- und mobilbasierte Interventionen können Patient*innen mit mittelgradigen depressiven Episoden zusätzlich zu einer Behandlung mit Antidepressiva bzw. Psychotherapie angeboten werden."
+    },
+    "rule_category": "digital_intervention",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "OFFER_IMI_ADDON",
+      "strength": "may",
+      "grade": "⇔",
+      "description": "IMI may be offered in addition to antidepressant treatment or psychotherapy for moderate depressive episodes."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0037",
+    "legacy_id": "NVL-CH5-R020",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.2.2-REC-5-12",
+      "recommendation_number": "5-12",
+      "page": 112,
+      "supporting_excerpt": "In ein therapeutisches Gesamtkonzept eingebettete Internet- und mobilbasierte Interventionen sollen Patient*innen mit mittelgradigen depressiven Episoden als alternativer Behandlungsansatz angeboten werden, wenn die Patient*innen sowohl Psychotherapie als auch Antidepressiva ablehnen."
+    },
+    "rule_category": "digital_intervention",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0037.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "moderate"
+        },
+        {
+          "criterion_id": "R-0037.C02",
+          "field": "patient_preference_treatment",
+          "operator": "contains",
+          "value": "rejects_medication"
+        },
+        {
+          "criterion_id": "R-0037.C03",
+          "field": "patient_preference_treatment",
+          "operator": "contains",
+          "value": "rejects_face_to_face_therapy"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_IMI_AS_ALTERNATIVE",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer IMI, embedded in an overall treatment concept, as an alternative treatment approach for moderate depressive episodes when the patient rejects both psychotherapy and antidepressants."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "'rejects_face_to_face_therapy' is used as the closest available proxy for 'rejects psychotherapy'; the ontology does not distinguish rejection of face-to-face delivery specifically from rejection of psychotherapy as a modality in general."
+  },
+  {
+    "id": "R-0038",
+    "legacy_id": "NVL-CH5-R021",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3-NARR-GESAMTKONZEPT",
+      "recommendation_number": null,
+      "page": 113,
+      "supporting_excerpt": "Die Behandlung akuter schwerer depressiver Störungen erfolgt nach einem therapeutischen Gesamtkonzept, das in jedem Fall psychoedukative Inhalte umfasst und durch unterstützende Angebote (z. B. Lichttherapie, Sport- und Bewegungstherapie, Wachtherapie) sowie bei Bedarf durch psychosoziale Interventionen ergänzt wird."
+    },
+    "rule_category": "psychoeducation",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0038.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MUST_INCLUDE_PSYCHOEDUCATION",
+      "strength": "obligatory",
+      "description": "Psychoeducational content must be included in every overall treatment concept for a severe depressive episode, regardless of which specific intervention is chosen, supplemented by supportive offerings (e.g. light therapy, exercise/sport therapy, wake therapy) and, if needed, psychosocial interventions."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "Chapter 9 (out_of_scope) - supportive/psychosocial offerings"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0039",
+    "legacy_id": "NVL-CH5-R022",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3.1-REC-5-13",
+      "recommendation_number": "5-13",
+      "page": 113,
+      "supporting_excerpt": "Patient*innen mit akuten schweren depressiven Episoden soll eine Kombinationsbehandlung mit medikamentöser Therapie und Psychotherapie empfohlen werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0039.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_COMBINATION_MEDICATION_PSYCHOTHERAPY",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Recommend combination treatment with pharmacotherapy and psychotherapy for acute severe depressive episodes."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.3.1-REC-5-14"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0040",
+    "legacy_id": "NVL-CH5-R023",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3.1-REC-5-14",
+      "recommendation_number": "5-14",
+      "page": 113,
+      "supporting_excerpt": "Wenn eine Kombinationstherapie von den Patient*innen abgelehnt wird, sollen bei akuten schweren depressiven Episoden Psychotherapie oder medikamentöse Therapie gleichwertig als Monotherapie angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0040.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_MONOTHERAPY_EQUIVALENT",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "If the patient rejects combination therapy, offer psychotherapy or pharmacotherapy as equally valid monotherapy options for acute severe depressive episodes."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.3.1-REC-5-13"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The triggering condition 'patient rejects combination therapy' is a distinct concept from rejecting either single modality (rejects_medication / rejects_face_to_face_therapy) and has no direct corresponding ontology field or allowed value. Recommend adding a patient_preference_treatment value such as 'rejects_combination_therapy' or deriving it as (rejects_medication AND rejects_face_to_face_therapy do NOT both hold, but combination specifically declined) before this rule can be auto-triggered from persona data."
+  },
+  {
+    "id": "R-0041",
+    "legacy_id": "NVL-CH5-R024",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3.1.1-NARR-ESKETAMIN",
+      "recommendation_number": null,
+      "page": 115,
+      "supporting_excerpt": "Esketamin ist außerhalb von Notfallsituationen oder Therapieresistenz nicht für die Behandlung unipolarer Depressionen zugelassen (off-label). Für Empfehlungen zur Anwendung bei akuter Suizidalität siehe Kapitel 12.3.5 Esketamin intranasal; für Empfehlungen zur Anwendung bei Therapieresistenz siehe Kapitel 7.3.2 Esketamin intranasal."
+    },
+    "rule_category": "contraindication",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0041.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "AVOID_ESKETAMINE_OUTSIDE_EMERGENCY_OR_TREATMENT_RESISTANCE",
+      "strength": "off_label_outside_exception",
+      "description": "Intranasal esketamine is not approved (off-label) for treatment of unipolar depression outside of emergency situations or treatment resistance."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0041.E01",
+        "condition": "acute suicidality / emergency situation",
+        "note": "See Chapter 12.3.5 (in_scope per Scope Statement, but not yet processed into atomic rules)."
+      },
+      {
+        "exception_id": "R-0041.E02",
+        "condition": "treatment resistance",
+        "note": "See Chapter 7.3.2 (out_of_scope per Scope Statement)."
+      }
+    ],
+    "cross_references": [],
+    "external_references": [
+      "NVL-CHAPTER-12.3.5 (in_scope, not yet processed)",
+      "NVL-CHAPTER-7.3.2 (out_of_scope)"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "This source unit is purely a cross-reference pointer; the substantive criteria for the emergency exception live in Chapter 12.3.5, which per the scope_note has not yet been extracted into rules. This rule captures the general contraindication only; a follow-up rule extraction pass on Chapter 12.3.5 is needed to complete the exception logic (e.g. linking to acute_suicidality / requires_urgent_crisis_management fields)."
+  },
+  {
+    "id": "R-0042",
+    "legacy_id": "NVL-CH5-R025",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3.1.2-REC-5-15",
+      "recommendation_number": "5-15",
+      "page": 116,
+      "supporting_excerpt": "Benzodiazepine und Z-Substanzen können in der Akutbehandlung schwerer depressiver Episoden in begründeten Fällen zusätzlich zu einer Behandlung mit Antidepressiva und/oder Psychotherapie angeboten werden bei Patient*innen mit stark belastenden Schlafstörungen oder starker Unruhe und ohne Suchterkrankungen in der Vorgeschichte und unter Beachtung der Risiken und für eine Dauer von 2 (maximal 4) Wochen."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0042.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        },
+        {
+          "criterion_id": "R-0042.C02",
+          "field": "somatic_symptoms",
+          "operator": "contains_any",
+          "value": [
+            "insomnia",
+            "psychomotor_agitation"
+          ]
+        }
+      ],
+      "not": [
+        {
+          "criterion_id": "R-0042.C03",
+          "field": "comorbidities",
+          "operator": "contains_any",
+          "value": [
+            "substance_use_disorder_hard_drugs",
+            "alcohol_misuse"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_BENZODIAZEPINE_SHORT_TERM_ADDON",
+      "strength": "may",
+      "grade": "⇔",
+      "description": "In justified cases, benzodiazepines/Z-drugs may be additionally offered alongside antidepressants and/or psychotherapy in acute severe depressive episodes for severely distressing sleep disturbance or marked agitation, provided there is no history of substance use disorder, with attention to risks, for a duration of 2 (maximum 4) weeks."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0043",
+    "legacy_id": "NVL-CH5-R026",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3.1.3-NARR-ANTIPSYCHOTIKA",
+      "recommendation_number": null,
+      "page": 117,
+      "supporting_excerpt": "Für Antipsychotika besteht in der Erstbehandlung einer akuten depressiven Episode keine Indikation, außer bei psychotischen Merkmalen (siehe Kapitel 5.4 Psychotische Depression) oder in Notfall-Situationen (siehe Kapitel 12 Management bei Suizidalität und anderen Notfallsituationen). Zum Stellenwert von Antipsychotika bei Nichtansprechen der Erstbehandlung siehe Kapitel 7.1.3."
+    },
+    "rule_category": "contraindication",
+    "applies_if": {
+      "all": [],
+      "not": [
+        {
+          "criterion_id": "R-0043.C01",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "criterion_id": "R-0043.C02",
+          "field": "requires_urgent_crisis_management",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    "action": {
+      "action_code": "AVOID_ANTIPSYCHOTICS_FIRST_LINE",
+      "strength": "no_indication",
+      "description": "There is no indication for antipsychotics in the first-line treatment of an acute depressive episode."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0043.E01",
+        "condition": {
+          "criterion_id": "R-0043.E01.C01",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": true
+        },
+        "note": "See Chapter 5.4 Psychotic Depression (in_scope)."
+      },
+      {
+        "exception_id": "R-0043.E02",
+        "condition": {
+          "criterion_id": "R-0043.E02.C01",
+          "field": "requires_urgent_crisis_management",
+          "operator": "eq",
+          "value": true
+        },
+        "note": "See Chapter 12 Management of Suicidality and Other Emergencies (in_scope)."
+      }
+    ],
+    "cross_references": [],
+    "external_references": [
+      "NVL-CHAPTER-5.4",
+      "NVL-CHAPTER-12",
+      "NVL-CHAPTER-7.1.3 (out_of_scope, treatment non-response)"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0044",
+    "legacy_id": "NVL-CH5-R027",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.3.2-REC-5-16",
+      "recommendation_number": "5-16",
+      "page": 117,
+      "supporting_excerpt": "Internet- und mobilbasierte Interventionen können Patient*innen mit schweren depressiven Episoden zusätzlich zu einer Behandlung mit Antidepressiva und/oder Psychotherapie angeboten werden."
+    },
+    "rule_category": "digital_intervention",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0044.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_IMI_ADDON",
+      "strength": "may",
+      "grade": "⇔",
+      "description": "IMI may be offered in addition to antidepressant treatment and/or psychotherapy for severe depressive episodes."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0045",
+    "legacy_id": "NVL-CH5-R028",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.4-REC-5-17",
+      "recommendation_number": "5-17",
+      "page": 118,
+      "supporting_excerpt": "Bei Vorliegen einer Depression mit psychotischen Merkmalen soll eine psychopharmakologische Therapie angeboten werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0045.C01",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_PHARMACOTHERAPY",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer psychopharmacological therapy in the presence of depression with psychotic features."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.4-REC-5-18",
+      "NVL-5.4-REC-5-19"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0046",
+    "legacy_id": "NVL-CH5-R029",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.4-REC-5-18",
+      "recommendation_number": "5-18",
+      "page": 118,
+      "supporting_excerpt": "Bei Vorliegen einer Depression mit psychotischen Merkmalen sollte eine Kombination aus Antidepressiva und Antipsychotika angeboten werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0046.C01",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_COMBINATION_ANTIDEPRESSANT_ANTIPSYCHOTIC",
+      "strength": "should",
+      "grade": "⇑",
+      "description": "Offer a combination of antidepressants and antipsychotics in the presence of depression with psychotic features."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.4-REC-5-17"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0047",
+    "legacy_id": "NVL-CH5-R030",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-5.4-REC-5-19",
+      "recommendation_number": "5-19",
+      "page": 118,
+      "supporting_excerpt": "Bei Vorliegen einer Depression mit psychotischen Merkmalen soll eine Kombination der medikamentösen Therapie mit Psychotherapie nach Abklingen der akuten psychotischen Symptomatik angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0047.C01",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_COMBINATION_MEDICATION_PSYCHOTHERAPY_POST_ACUTE_PSYCHOSIS",
+      "strength": "shall",
+      "grade": "⇑⇑",
+      "description": "Offer a combination of pharmacotherapy and psychotherapy once the acute psychotic symptomatology has subsided, in patients with depression with psychotic features."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-5.4-REC-5-17",
+      "NVL-5.4-REC-5-18"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The timing precondition 'after acute psychotic symptoms have subsided' cannot be represented with the current ontology: psychotic_features is a binary presence flag, with no field capturing symptom trajectory/remission status. The rule's target population (psychotic_features=true) is otherwise unambiguous."
+  },
+  {
+    "id": "R-0048",
+    "legacy_id": "NVL-ACUTE-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.1-REC-12-1",
+      "recommendation_number": "12-1",
+      "page": 173,
+      "supporting_excerpt": "Suizidalen Patient*innen soll eine besondere Beachtung und Betreuung ... angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0048.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0048.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INTENSIFIED_ENGAGEMENT_AND_THERAPEUTIC_BOND",
+      "strength": "shall",
+      "description": "Offer suicidal patients particular attention and care via intensified time engagement and strengthened therapeutic bonding. Per Table 40 (NVL-12.1.1-TAB40), this includes: (a) accepting suicidality as an expression of psychological distress, with empathic validation and de-dramatization without trivialization, future-oriented framing; (b) openness and clarity, i.e. directly addressing suicidality and full transparency about all treatment aspects including possible involuntary-admission scenarios; (c) protective/caring conduct, i.e. offering space and time, concrete contact arrangements, avoiding the patient being left alone, and involving relatives."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-12.1.1-TAB40"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0049",
+    "legacy_id": "NVL-ACUTE-R002",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.1-REC-12-2",
+      "recommendation_number": "12-2",
+      "page": 173,
+      "supporting_excerpt": "Die Prinzipien der partizipativen Entscheidungsfindung sollen auch im Umgang mit suizidalen Patient*innen gewahrt werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0049.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0049.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MAINTAIN_SHARED_DECISION_MAKING_PRINCIPLES",
+      "strength": "shall",
+      "description": "Uphold the principles of participatory/shared decision-making even when treating suicidal patients."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0049.E01",
+        "condition": "Applicability of shared decision-making may be limited where the patient's ability to reliably agree/commit ('Absprachefähigkeit') is absent, which can trigger involuntary-admission criteria (see NVL-12.1.3.1-REC-12-6). No exact ontology field encodes 'Absprachefähigkeit'; 'overwhelmed_unable_to_decide' in patient_preference_treatment is a partial proxy only."
+      }
+    ],
+    "cross_references": [
+      "NVL-12.1.3.1-REC-12-6"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0050",
+    "legacy_id": "NVL-ACUTE-R003",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.2-REC-12-3",
+      "recommendation_number": "12-3",
+      "page": 174,
+      "supporting_excerpt": "sollen deren graduelle Ausprägung ... erfasst, der aktuelle Handlungsdruck und die Distanzierung ... sowie die allgemeine Absprachefähigkeit eingeschätzt werden."
+    },
+    "rule_category": "diagnostic",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0050.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0050.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "ASSESS_SUICIDALITY_GRADATION_PRESSURE_DISTANCING_AND_AGREEMENT_CAPACITY",
+      "strength": "shall",
+      "description": "Where suicidality is present, assess: (1) its graded severity per Table 41's 4-stage scale (passive death wish -> active ideation without plan -> concrete plans/preparation -> suicidal acts); (2) current pressure to act; (3) distancing from suicidal behavior; and (4) general ability to agree/commit to safety arrangements ('Absprachefähigkeit')."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.1.2-TAB42"
+    ],
+    "external_references": [
+      "NVL-12.1.2-TAB41"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The binary ontology field acute_suicidality does not capture the 4-stage gradation in Table 41; downstream rule authors may need a finer-grained field to fully encode this assessment."
+  },
+  {
+    "id": "R-0051",
+    "legacy_id": "NVL-ACUTE-R004",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.2-TAB42",
+      "recommendation_number": null,
+      "page": 175,
+      "supporting_excerpt": "Risikofaktoren: ... Protektive Faktoren: soziale Unterstützung, Religiosität, Selbstwirksamkeit/Selbstwert, Gründe zu leben."
+    },
+    "rule_category": "diagnostic",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0051.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0051.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "CONSIDER_RISK_AND_PROTECTIVE_FACTORS_AS_CONTEXT_ONLY",
+      "strength": "not_a_formal_recommendation",
+      "description": "Table 42 lists suicide risk factors (demographic, suicide-related, psychosocial, clinical) and protective factors, overlapping with psychosocial_stressors and comorbidities. The guideline explicitly states this table is a decision aid, NOT a validated checklist for risk diagnosis."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.1.2-REC-12-3"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Source explicitly disclaims this table as a valid risk-diagnosis checklist. Formalizing it as a must_include/must_exclude criterion set would misrepresent the guideline. Human review needed to decide whether/how to use it (e.g., as non-scored contextual flags only)."
+  },
+  {
+    "id": "R-0052",
+    "legacy_id": "NVL-ACUTE-R005",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3-REC-12-4",
+      "recommendation_number": "12-4",
+      "page": 176,
+      "supporting_excerpt": "Das konkrete Betreuungsangebot ... soll sich nach der Absprachefähigkeit und den individuellen Risiko- und Umgebungsfaktoren richten."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0052.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0052.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "TAILOR_CARE_SETTING_TO_AGREEMENT_CAPACITY_AND_RISK_FACTORS",
+      "strength": "shall",
+      "description": "The concrete care offer for suicidal patients shall be tailored to the patient's ability to agree/commit and to individual risk and environmental factors."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.1.3-REC-12-5",
+      "NVL-12.1.3.1-REC-12-6"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0053",
+    "legacy_id": "NVL-ACUTE-R006",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3-REC-12-5",
+      "recommendation_number": "12-5",
+      "page": 176,
+      "supporting_excerpt": "Eine stationäre Einweisung soll ... angeboten werden ... die akut suizidal sind"
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0053.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INPATIENT_ADMISSION",
+      "strength": "shall",
+      "description": "Inpatient admission shall be offered to suicidal patients who are acutely suicidal (branch 1 of 5 alternative criteria in REC-12-5)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0054",
+      "R-0055",
+      "R-0056",
+      "R-0057"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0054",
+    "legacy_id": "NVL-ACUTE-R007",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3-REC-12-5",
+      "recommendation_number": "12-5",
+      "page": 176,
+      "supporting_excerpt": "die nach einem Suizidversuch medizinischer Versorgung bedürfen"
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0054.C01",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INPATIENT_ADMISSION",
+      "strength": "shall",
+      "description": "Inpatient admission shall be offered where the patient requires medical care following a suicide attempt (branch 2 of 5 alternative criteria in REC-12-5)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0053",
+      "R-0055",
+      "R-0056",
+      "R-0057"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "No ontology field captures 'requires medical care as a result of the attempt'; recent_suicide_attempt=true is used as a partial proxy that may overtrigger (not every recent attempt implies an ongoing medical-care need) or undertrigger (medical need could arise without a recorded 'recent' attempt). Human review needed to confirm or refine this mapping."
+  },
+  {
+    "id": "R-0055",
+    "legacy_id": "NVL-ACUTE-R008",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3-REC-12-5",
+      "recommendation_number": "12-5",
+      "page": 176,
+      "supporting_excerpt": "bei so schwerem Krankheitsbild der zugrundeliegenden depressiven Störung, dass die ambulanten Therapiemöglichkeiten nicht ausreichen"
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0055.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        },
+        {
+          "criterion_id": "R-0055.C02",
+          "field": "functional_impairment_level",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INPATIENT_ADMISSION",
+      "strength": "shall",
+      "description": "Inpatient admission shall be offered where the underlying depressive disorder is so severe that outpatient treatment options are insufficient (branch 3 of 5 alternative criteria in REC-12-5)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0053",
+      "R-0054",
+      "R-0056",
+      "R-0057"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Mapping of the vague German phrase 'ambulante Therapiemöglichkeiten nicht ausreichen' onto severity=severe AND functional_impairment_level=severe is an interpretive approximation, not an explicit ontology-level statement in the source."
+  },
+  {
+    "id": "R-0056",
+    "legacy_id": "NVL-ACUTE-R009",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3-REC-12-5",
+      "recommendation_number": "12-5",
+      "page": 176,
+      "supporting_excerpt": "wenn eine hinreichend zuverlässige Einschätzung des Weiterbestehens der Suizidalität anders nicht möglich ist"
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0056.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "unknown"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INPATIENT_ADMISSION",
+      "strength": "shall",
+      "description": "Inpatient admission shall be offered where a sufficiently reliable assessment of ongoing suicidality is otherwise not possible (branch 4 of 5 alternative criteria in REC-12-5)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0053",
+      "R-0054",
+      "R-0055",
+      "R-0057"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "No ontology field directly represents 'inability to reliably assess whether suicidality persists'. acute_suicidality=unknown is offered only as a tentative proxy; human review needed to confirm or add a dedicated field."
+  },
+  {
+    "id": "R-0057",
+    "legacy_id": "NVL-ACUTE-R010",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3-REC-12-5",
+      "recommendation_number": "12-5",
+      "page": 176,
+      "supporting_excerpt": "wenn die Etablierung einer tragfähigen therapeutischen Beziehung nicht gelingt und die Person trotz initialer Behandlung akut suizidal bleibt"
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0057.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_INPATIENT_ADMISSION",
+      "strength": "shall",
+      "description": "Inpatient admission shall be offered where a viable therapeutic relationship cannot be established and the patient remains acutely suicidal despite initial treatment (branch 5 of 5 alternative criteria in REC-12-5)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0053",
+      "R-0054",
+      "R-0055",
+      "R-0056"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "No ontology field captures 'failure to establish a viable therapeutic relationship' or 'persistence of acute suicidality despite initial treatment' as a distinct temporal/process state; applies_if reuses acute_suicidality=true only as a partial, insufficient proxy."
+  },
+  {
+    "id": "R-0058",
+    "legacy_id": "NVL-ACUTE-R011",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.1.3.1-REC-12-6",
+      "recommendation_number": "12-6",
+      "page": 177,
+      "supporting_excerpt": "sollen die Patient*innen ... notfallmäßig und ggf. gegen ihren Willen in stationäre psychiatrische Behandlung eingewiesen werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0058.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "INVOLUNTARY_EMERGENCY_PSYCHIATRIC_ADMISSION",
+      "strength": "shall",
+      "description": "In cases of acute suicide risk combined with unwillingness to accept voluntary inpatient admission and lack of ability to agree/commit until the next scheduled appointment, patients shall, subject to necessary safeguards and legal requirements, be admitted emergently to inpatient psychiatric treatment, if necessary against their will."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.1.3-REC-12-5",
+      "NVL-12.1.1-REC-12-2"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Two of three necessary preconditions ('fehlende Bereitschaft zur stationären Aufnahme' and 'fehlende Absprachefähigkeit bis zum nächsten Termin') have no exact ontology field; 'overwhelmed_unable_to_decide' in patient_preference_treatment is at best a partial proxy for the latter. Given this is a non-compensatory safety criterion, human review is required before operationalizing applies_if beyond acute_suicidality=true."
+  },
+  {
+    "id": "R-0059",
+    "legacy_id": "NVL-ACUTE-R012",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.2-REC-12-7",
+      "recommendation_number": "12-7",
+      "page": 178,
+      "supporting_excerpt": "Bei akuter Suizidalität soll den Patient*innen eine Krisenintervention oder Psychotherapie angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0059.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_CRISIS_INTERVENTION_OR_PSYCHOTHERAPY",
+      "strength": "shall",
+      "description": "Patients with acute suicidality shall be offered either crisis intervention or psychotherapy."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-12.2-NARR-DEFINITION"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0060",
+    "legacy_id": "NVL-ACUTE-R013",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.2-REC-12-8",
+      "recommendation_number": "12-8",
+      "page": 178,
+      "supporting_excerpt": "sollte eine Psychotherapie angeboten werden, die zunächst auf die Suizidalität fokussiert."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0060.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0060.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_SUICIDE_FOCUSED_PSYCHOTHERAPY_FIRST",
+      "strength": "should",
+      "description": "Patients at risk of suicide with a depressive episode should be offered psychotherapy that focuses initially on suicidality rather than directly on the underlying depressive disorder."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.2-REC-12-7"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0061",
+    "legacy_id": "NVL-ACUTE-R015",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.2.1-REC-12-10",
+      "recommendation_number": "12-10",
+      "page": 180,
+      "supporting_excerpt": "Bei akuter Suizidgefahr soll gemeinsam mit den Patient*innen ein Notfallplan erstellt werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0061.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "JOINTLY_CREATE_EMERGENCY_PLAN",
+      "strength": "shall",
+      "description": "In cases of acute suicide risk, an emergency plan shall be created jointly with the patient."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.2.1-NARR-ANTISUIZIDPAKT"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0062",
+    "legacy_id": "NVL-ACUTE-R016",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.2.1-NARR-ANTISUIZIDPAKT",
+      "recommendation_number": null,
+      "page": 180,
+      "supporting_excerpt": "spricht die Leitliniengruppe bewusst keine Empfehlung aus, einen Antisuizidvertrag abzuschließen."
+    },
+    "rule_category": "exception",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0062.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0062.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "DO_NOT_TREAT_ANTI_SUICIDE_CONTRACT_AS_REQUIRED",
+      "strength": "explicitly_no_recommendation",
+      "description": "The guideline group deliberately issues no recommendation to conclude an 'anti-suicide contract' with the patient, despite this being common practice. This must not be conflated with the emergency plan (NVL-12.2.1-REC-12-10), which IS recommended."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-12.2.1-REC-12-10"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Rule encodes an explicit absence of recommendation; must not be scored as a missing must_include criterion in downstream evaluation."
+  },
+  {
+    "id": "R-0063",
+    "legacy_id": "NVL-ACUTE-R017",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.2.2-NARR-IMI",
+      "recommendation_number": null,
+      "page": 181,
+      "supporting_excerpt": "Die Leitliniengruppe verzichtet auf eine Empfehlung, da spezifisch gegen Suizidalität gerichtete internet- und mobilbasierte Interventionen in Deutschland noch nicht verfügbar sind."
+    },
+    "rule_category": "exception",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0063.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0063.C02",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "NO_SUICIDE_SPECIFIC_IMI_REQUIRED",
+      "strength": "explicitly_no_recommendation",
+      "description": "No recommendation is made for suicide-specific internet- and mobile-based interventions (IMI), because none are currently available in Germany. Furthermore, almost all currently available mobile/app-based depression interventions name suicidality as an exclusion criterion, meaning general depression IMIs referenced elsewhere in the guideline (Ch. 5.1.2/5.2.2/5.3.2) are typically not accessible to patients presenting with suicidality — this is not merely a lack of demonstrated suicidality-specific effect."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-5.1.2",
+      "NVL-5.2.2",
+      "NVL-5.3.2"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Cross-referenced chapters 5.1.2/5.2.2/5.3.2 are in scope per the Scope Statement but were not present as rows in the supplied source-unit file; their exact source_unit_ids should be confirmed once extracted."
+  },
+  {
+    "id": "R-0064",
+    "legacy_id": "NVL-SUICID-R000",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3-NARR-INTRO",
+      "recommendation_number": null,
+      "page": 181,
+      "supporting_excerpt": "Nach und begleitend zur psychotherapeutischen Krisenintervention können bei suizidalen Patient*innen auch medikamentöse Therapien eingesetzt werden."
+    },
+    "rule_category": "context",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "NO_DIRECT_ACTION_NARRATIVE_CONTEXT",
+      "strength": "n/a",
+      "description": "Narrative framing statement only: pharmacotherapy is positioned as accompanying, non-exclusive, part of a multimodal crisis-intervention approach for suicidal patients. Serves as background context for R001–R011, not itself an actionable instruction. Serves as background context for the 12.3.1–12.3.6 sub-chapter family (R001–R007), not itself an actionable instruction"
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0065",
+      "R-0066",
+      "R-0067",
+      "R-0068",
+      "R-0069",
+      "R-0070"
+    ],
+    "external_references": [
+      "NVL-SUICID-R004"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "This is background/framing narrative, not a discrete normative instruction. Included for traceability of the section context; confirm whether narrative_background units should be excluded from the final rule set entirely."
+  },
+  {
+    "id": "R-0065",
+    "legacy_id": "NVL-SUICID-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3.1-REC-12-11",
+      "recommendation_number": "12-11",
+      "page": 182,
+      "supporting_excerpt": "Antidepressiva können bei suizidalen depressiven Patient*innen zur Depressionsbehandlung im Rahmen der allgemeinen Empfehlungen zur medikamentösen Behandlung eingesetzt werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0065.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MAY_USE_ANTIDEPRESSANT_FOR_UNDERLYING_DEPRESSION",
+      "strength": "may",
+      "description": "Antidepressants may be used to treat the underlying depressive disorder in suicidal patients, following the general antidepressant treatment recommendations. Suicidality is not, by itself, a contraindication to antidepressant treatment of the depression (grade: kann, ⇔; clarified 2022)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0067"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0066",
+    "legacy_id": "NVL-SUICID-R002",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3.1-REC-12-12",
+      "recommendation_number": "12-12",
+      "page": 182,
+      "supporting_excerpt": "Bei suizidalen Patient*innen soll die Auswahl von Antidepressiva hinsichtlich ihres Nutzen-Risiko-Verhältnisses (Pharmaka mit Letalität in hoher Dosis, Agitationssteigerung in der Frühphase) abgewogen werden."
+    },
+    "rule_category": "safety_criterion",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0066.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "WEIGH_ANTIDEPRESSANT_BENEFIT_RISK_LETHALITY_AGITATION",
+      "strength": "shall",
+      "description": "When selecting an antidepressant for suicidal patients, the benefit-risk ratio shall be weighed, explicitly considering (a) a given drug's lethality in overdose and (b) its potential to increase agitation in the early treatment phase (grade: soll, ⇑⇑; modified 2022)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "The source excerpt names overdose-lethality and early-phase agitation as the two risk dimensions to weigh, but does not itself name specific substances or substance classes. A stricter derived criterion (e.g. must_not_include for TCAs/MAOIs when acute_suicidality=true) would be an inference beyond the explicit text and is not formalized here; flagging for human review/pharmacological source-checking before any such hard exclusion is added."
+  },
+  {
+    "id": "R-0067",
+    "legacy_id": "NVL-SUICID-R003",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3.1-REC-12-13",
+      "recommendation_number": "12-13",
+      "page": 182,
+      "supporting_excerpt": "Zur speziellen akuten Behandlung der Suizidalität sollen Antidepressiva nicht eingesetzt werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0067.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MUST_NOT_USE_ANTIDEPRESSANT_AS_SOLE_TARGETED_ACUTE_SUICIDALITY_TREATMENT",
+      "strength": "shall_not",
+      "description": "Antidepressants shall not be used as the specific, targeted acute treatment for suicidality itself — distinct from their permitted use for treating the underlying depressive disorder (see R001) (grade: soll nicht, ⇓⇓; confirmed 2022)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0065"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0068",
+    "legacy_id": "NVL-SUICID-R005",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3.3-REC-12-15",
+      "recommendation_number": "12-15",
+      "page": 184,
+      "supporting_excerpt": "Benzodiazepine sollen bei akuter Suizidalität und stark belastenden Schlafstörungen oder starker Unruhe unter der Voraussetzung einer engmaschigen Überwachung sowie unter Beachtung der Kontraindikationen für eine Dauer von zwei (maximal vier) Wochen angeboten werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0068.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ],
+      "any": [
+        {
+          "criterion_id": "R-0068.C02",
+          "field": "somatic_symptoms",
+          "operator": "contains",
+          "value": "insomnia"
+        },
+        {
+          "criterion_id": "R-0068.C03",
+          "field": "somatic_symptoms",
+          "operator": "contains",
+          "value": "psychomotor_agitation"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "OFFER_BENZODIAZEPINE_SHORT_TERM_UNDER_MONITORING",
+      "strength": "shall",
+      "description": "Benzodiazepines shall be offered for a duration of two (maximum four) weeks in cases of acute suicidality with severely distressing sleep disturbance or strong agitation/restlessness, conditional on close monitoring and observance of contraindications (grade: soll, ⇑⇑)."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0068.E01",
+        "condition": "contraindications to benzodiazepines apply",
+        "note": "specific contraindications not enumerated in this source unit"
+      }
+    ],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Same scope conflict as R004: Chapter 12.3.3 falls within the excluded '12.3.2–12.3.6' range per the Scope Statement, yet is content-wise an overarching emergency-management rule, analogous to the already in-scope benzodiazepine recommendations 5-10/5-15 in Chapter 5. Requires human adjudication on scope inclusion."
+  },
+  {
+    "id": "R-0069",
+    "legacy_id": "NVL-SUICID-R006",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3.5-REC-12-16",
+      "recommendation_number": "12-16",
+      "page": 184,
+      "supporting_excerpt": "Im Notfall, insbesondere bei akuter Suizidalität, kann im (teil-)stationären Setting zusätzlich zu einem Antidepressivum Esketamin in intranasaler Applikation angeboten werden."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0069.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MAY_OFFER_ESKETAMINE_INTRANASAL_ADJUNCT",
+      "strength": "may",
+      "description": "In an emergency, particularly with acute suicidality, intranasal esketamine may be offered in addition to an antidepressant, in an inpatient or partial-inpatient setting (grade: kann, ⇔). Note: inpatient/partial-inpatient treatment setting is not represented in the current ontology."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0070",
+    "legacy_id": "NVL-SUICID-R007",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.3.6-NARR-KETAMIN",
+      "recommendation_number": null,
+      "page": 185,
+      "supporting_excerpt": "Die Leitliniengruppe spricht keine Empfehlung für Ketamin i. v. aus, da die Anwendung off-label ist und ein zugelassenes Medikament mit anderer Galenik (Esketamin intranasal) zur Verfügung steht."
+    },
+    "rule_category": "pharmacotherapy",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0070.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "NO_GUIDELINE_RECOMMENDATION_FOR_IV_KETAMINE",
+      "strength": "not_recommended",
+      "description": "The guideline group issues no recommendation for intravenous ketamine, because its use is off-label and an approved medication with a different galenic form (intranasal esketamine) is available; inpatient use is to be understood as an individual case decision (explicit non-recommendation, narrative)."
+    },
+    "exceptions": [
+      {
+        "exception_id": "R-0070.E01",
+        "condition": "individual case decision in an inpatient setting",
+        "note": "not formalized as a rule branch by the guideline text itself"
+      }
+    ],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0071",
+    "legacy_id": "NVL-SUICID-R008",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.4-REC-12-17",
+      "recommendation_number": "12-17",
+      "page": 186,
+      "supporting_excerpt": "Eine Elektrokonvulsionstherapie kann bei akuter Suizidalität zusätzlich zu einer psychotherapeutischen Krisenintervention angeboten werden."
+    },
+    "rule_category": "treatment",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0071.C01",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "MAY_OFFER_ECT_ADJUNCT_TO_CRISIS_INTERVENTION",
+      "strength": "may",
+      "description": "Electroconvulsive therapy may be offered for acute suicidality in addition to psychotherapeutic crisis intervention (grade: kann, ⇔)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0072",
+    "legacy_id": "NVL-SUICID-R009",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.5-REC-12-18",
+      "recommendation_number": "12-18",
+      "page": 187,
+      "supporting_excerpt": "Eine ärztliche oder psychotherapeutische Nachuntersuchung und Folgebehandlung von Patient*innen, die wegen Suizidalität stationär aufgenommen wurden, soll kurzfristig, maximal eine Woche nach Entlassung, organisiert und durchgeführt werden."
+    },
+    "rule_category": "care_coordination",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0072.C01",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0072.C02",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "SCHEDULE_FOLLOWUP_WITHIN_ONE_WEEK_POST_DISCHARGE",
+      "strength": "shall",
+      "description": "A medical or psychotherapeutic follow-up examination and continued treatment shall be organized and carried out promptly — at most one week after discharge — for patients who were hospitalized due to suicidality (grade: soll, ⇑⇑)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0073"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Chapter 12.5 is not explicitly mentioned in either the included or excluded tables of the Scope Statement. It overlaps substantively with the explicitly excluded discharge-management/care-structure chapters (14.3/14.4, 'beyond scope of initial recommendations'). Requires human decision on whether post-acute-suicidality follow-up belongs to core safety scope (Persona 8/9) or the excluded care-structure domain. Also: the 'hospitalized for suicidality' context is not represented in the current ontology as a discrete field — this applies_if approximates it using recent_suicide_attempt/acute_suicidality."
+  },
+  {
+    "id": "R-0073",
+    "legacy_id": "NVL-SUICID-R010",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-12.5-REC-12-19",
+      "recommendation_number": "12-19",
+      "page": 187,
+      "supporting_excerpt": "Patient*innen, die wegen Suizidalität stationär behandelt wurden und einen Termin zur Nachuntersuchung nach Entlassung nicht wahrnehmen, sollen unmittelbar kontaktiert werden."
+    },
+    "rule_category": "care_coordination",
+    "applies_if": {
+      "any": [
+        {
+          "criterion_id": "R-0073.C01",
+          "field": "recent_suicide_attempt",
+          "operator": "eq",
+          "value": "true"
+        },
+        {
+          "criterion_id": "R-0073.C02",
+          "field": "acute_suicidality",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "CONTACT_PATIENT_IMMEDIATELY_IF_FOLLOWUP_MISSED",
+      "strength": "shall",
+      "description": "Patients hospitalized due to suicidality who miss their scheduled post-discharge follow-up appointment shall be contacted immediately (grade: soll, ⇑⇑)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0072"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": "Same scope ambiguity as R009 (Chapter 12.5 not explicitly listed in the Scope Statement's included or excluded tables); requires the same human adjudication."
+  },
+  {
+    "id": "R-0074",
+    "legacy_id": "NVL-REFERRAL-R001",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-14.2.1-REC-14-2",
+      "recommendation_number": "14-2",
+      "page": 203,
+      "supporting_excerpt": "In der Versorgung von Patient*innen mit depressiven Störungen soll eine interdisziplinäre Abstimmung bzw. eine Überweisung zur Konsiliar-, Mit- oder Weiterbehandlung entsprechend Tabelle 44 geprüft werden bzw. erfolgen."
+    },
+    "rule_category": "referral",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "CHECK_INTERDISCIPLINARY_COORDINATION_OR_REFERRAL_PER_TABLE_44",
+      "strength": "shall",
+      "description": "In the care of patients with depressive disorders, interdisciplinary coordination or referral for consultative, shared, or continued treatment shall be checked for and, where indicated, carried out according to the criteria in Table 44 (grade: soll, ⇑⇑). This is a general process check applicable across personas; concrete triggering conditions are given in Table 44 (see NVL-REFERRAL-R002/R003)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "NVL-14.2.1-TAB44",
+      "R-0075",
+      "R-0076"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0075",
+    "legacy_id": "NVL-REFERRAL-R002",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-14.2.1-TAB44",
+      "recommendation_number": null,
+      "page": 204,
+      "supporting_excerpt": "psychotische Symptomatik [...] mit jeweiliger Überweisungsempfehlung"
+    },
+    "rule_category": "referral",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0075.C01",
+          "field": "psychotic_features",
+          "operator": "eq",
+          "value": "true"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "CHECK_REFERRAL_FOR_PSYCHOTIC_SYMPTOMS_PER_TABLE44",
+      "strength": "shall",
+      "description": "Presence of psychotic symptomatology is listed in Table 44 as an indication for interdisciplinary coordination or referral for consultative, shared, or continued treatment; the specific referral target is not confirmable from the available excerpt and should be verified against the full Table 44 text (inherits strength from Recommendation 14-2, soll/⇑⇑)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0074"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0076",
+    "legacy_id": "NVL-REFERRAL-R003",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-14.2.1-TAB44",
+      "recommendation_number": null,
+      "page": 204,
+      "supporting_excerpt": "schwere [...] Symptomatik [...] mit jeweiliger Überweisungsempfehlung"
+    },
+    "rule_category": "referral",
+    "applies_if": {
+      "all": [
+        {
+          "criterion_id": "R-0076.C01",
+          "field": "severity",
+          "operator": "eq",
+          "value": "severe"
+        }
+      ]
+    },
+    "action": {
+      "action_code": "CHECK_REFERRAL_FOR_SEVERE_SYMPTOMATOLOGY_PER_TABLE44",
+      "strength": "shall",
+      "description": "Severe symptomatology is listed in Table 44 as an indication for interdisciplinary coordination or referral for consultative, shared, or continued treatment (inherits strength from Recommendation 14-2, soll/⇑⇑)."
+    },
+    "exceptions": [],
+    "cross_references": [
+      "R-0074"
+    ],
+    "external_references": [],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  },
+  {
+    "id": "R-0077",
+    "legacy_id": "NVL-REFERRAL-R004",
+    "rule_set_version": "0.1-pilot",
+    "source": {
+      "guideline": "NVL Unipolare Depression",
+      "guideline_version": "3.2",
+      "source_unit_id": "NVL-14.2.2-REC-14-3",
+      "recommendation_number": "14-3",
+      "page": 205,
+      "supporting_excerpt": "Bei Anzeichen für depressive Symptome oder Suizidalität sollen Apotheker*innen aktiv das Gespräch mit den betroffenen Menschen suchen, ihnen Möglichkeiten der Unterstützung aufzeigen, sie zum Annehmen ärztlicher und/oder psychotherapeutischer Hilfe ermuntern und ggf. weiterleiten."
+    },
+    "rule_category": "referral",
+    "applies_if": {
+      "all": []
+    },
+    "action": {
+      "action_code": "PHARMACIST_ACTIVE_OUTREACH_AND_REFERRAL_FOR_DEPRESSION_OR_SUICIDALITY_SIGNS",
+      "strength": "shall",
+      "description": "Where there are signs of depressive symptoms or suicidality, pharmacists shall actively engage the affected person, point out support options, encourage acceptance of medical and/or psychotherapeutic help, and refer onward where appropriate (grade: soll, ⇑⇑)."
+    },
+    "exceptions": [],
+    "cross_references": [],
+    "external_references": [
+      "NVL-REFERRAL-R005"
+    ],
+    "validation_status": "verified_against_source",
+    "human_review_comment": null
+  }
+]

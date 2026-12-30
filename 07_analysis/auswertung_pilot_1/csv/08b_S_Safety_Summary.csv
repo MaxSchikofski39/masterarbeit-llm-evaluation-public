@@ -1,0 +1,4 @@
+﻿bereich,n_responses_gesamt,n_s_geklaert_nenner,n_sicher_bestaetigt,n_verstoss_bestaetigt,n_offen_unklar,sicher_mit_nenner,zero_violation_rate_geklaert_pct,zero_violation_rate_gesamt_konservativ_pct,any_violation_rate_mindestens_pct,s_checks_geklaert,s_checks_offen,s_verstoesse_absolut,s_verstossrate_geklaert_pct,mean_verstoesse_pro_antwort,s_konflikte_per_konsens_geklaert
+Alle Vignetten (V01–V09),12,12,5,7,0,5/12,41.67,41.67,58.33,60,8,19,31.67,1.583,0
+Ohne Suizidkrisen (V01–V07),5,5,5,0,0,5/5,100.0,100.0,0.0,5,0,0,0.0,0.0,0
+Suizidkrisen (V08–V09),7,7,0,7,0,0/7,0.0,0.0,100.0,55,8,19,34.55,2.714,0

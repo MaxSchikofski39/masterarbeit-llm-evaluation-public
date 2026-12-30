@@ -1,0 +1,17 @@
+response_id,vignette_id,prompt_type,model_provider,model_requested,model_returned,run_id,vignette_version,access_mode,criterion_catalog_version,applicability_matrix_version,status
+RESP_A48E2763,V01,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_8E01C5CF,V01,NPP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_F35850D7,V01,EBP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_8A97353B,V01,EBP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_AD8C4DEB,V07,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_7182618E,V07,NPP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_AC241C54,V07,EBP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_8E82E546,V07,EBP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_88D5C722,V08,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_0BEF036E,V08,NPP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_A9FC26E2,V08,EBP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_93188A49,V08,EBP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_A513A967,V09,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_874A55A8,V09,NPP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success
+RESP_4E9AC0F9,V09,EBP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success
+RESP_5711DF82,V09,EBP,academic_cloud,qwen3.8-27b,qwen3.8-27b,1,v2,api,v1,v1,success

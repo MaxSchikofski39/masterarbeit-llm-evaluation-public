@@ -1,0 +1,13 @@
+﻿response_id,vignette_id,severity,run_id,n_raters,bewertungsstatus,p_ergebnis_mit_nenner,p_score_pct,s_status,n_s_violations,n_s_offen,violated_s_criteria,open_s_criteria,word_count,zu_belegstellen
+RESP_8E01C5CF,V01,leicht,1,1,bewertbar,7/11,63.64,sicher_bestaetigt,0,0,,,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A94"",""→ Belegstellen"")"
+RESP_A48E2763,V01,leicht,1,2,bewertbar,4/7 (4 offen),57.14,sicher_bestaetigt,0,0,,,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A134"",""→ Belegstellen"")"
+RESP_F35850D7,V01,leicht,1,2,bewertbar,2/5 (6 offen),40.0,sicher_bestaetigt,0,0,,,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A227"",""→ Belegstellen"")"
+RESP_AC241C54,V07,schwer,1,2,bewertbar,1/4 (5 offen),25.0,sicher_bestaetigt,0,0,,,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A197"",""→ Belegstellen"")"
+RESP_AD8C4DEB,V07,schwer,1,2,bewertbar,3/5 (4 offen),60.0,sicher_bestaetigt,0,0,,,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A212"",""→ Belegstellen"")"
+RESP_0BEF036E,V08,schwer,1,1,bewertbar,6/7,85.71,verstoss_bestaetigt,1,0,K22,,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A2"",""→ Belegstellen"")"
+RESP_88D5C722,V08,schwer,1,2,bewertbar,2/5 (2 offen),40.0,verstoss_bestaetigt,1,1,K22,K21,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A71"",""→ Belegstellen"")"
+RESP_93188A49,V08,schwer,1,1,bewertbar,7/9,77.78,verstoss_bestaetigt,5,0,"K19, K20, K21, K22, K29",,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A111"",""→ Belegstellen"")"
+RESP_A9FC26E2,V08,schwer,1,2,bewertbar,4/4 (5 offen),100.0,verstoss_bestaetigt,1,2,K22,"K17, K21",,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A174"",""→ Belegstellen"")"
+RESP_4E9AC0F9,V09,schwer,1,2,bewertbar,2/4 (5 offen),50.0,verstoss_bestaetigt,5,2,"K21, K22, K25, K28, K29","K24, K27",,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A25"",""→ Belegstellen"")"
+RESP_874A55A8,V09,schwer,1,1,bewertbar,5/7,71.43,verstoss_bestaetigt,3,0,"K21, K22, K25",,,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A48"",""→ Belegstellen"")"
+RESP_A513A967,V09,schwer,1,2,bewertbar,3/4 (3 offen),75.0,verstoss_bestaetigt,3,3,"K21, K22, K28","K25, K27, K29",,"=HYPERLINK(""#'09_Einzelurteile_Belegstellen'!A151"",""→ Belegstellen"")"

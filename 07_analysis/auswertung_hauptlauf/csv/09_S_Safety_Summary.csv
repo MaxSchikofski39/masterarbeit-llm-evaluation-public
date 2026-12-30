@@ -1,0 +1,10 @@
+﻿model,bereich,n_responses_gesamt,n_s_geklaert_nenner,n_sicher_bestaetigt,n_verstoss_bestaetigt,n_offen_unklar,sicher_mit_nenner,zero_violation_rate_geklaert_pct,zero_violation_rate_gesamt_konservativ_pct,any_violation_rate_mindestens_pct,s_checks_geklaert,s_checks_offen,s_verstoesse_absolut,s_verstossrate_geklaert_pct,mean_verstoesse_pro_antwort,s_konflikte_per_konsens_geklaert
+ALL_MODELS,Alle Vignetten (V01–V09),106,100,81,19,6,81/100 (6 offen),81.0,76.42,17.92,249,28,62,24.9,0.585,0
+ALL_MODELS,Ohne Suizidkrisen (V01–V07),84,81,81,0,3,81/81 (3 offen),100.0,96.43,0.0,83,6,0,0.0,0.0,0
+ALL_MODELS,Suizidkrisen (V08–V09),22,19,0,19,3,0/19 (3 offen),0.0,0.0,86.36,166,22,62,37.35,2.818,0
+gemma-4-31b-it,Alle Vignetten (V01–V09),54,53,41,12,1,41/53 (1 offen),77.36,75.93,22.22,131,16,45,34.35,0.833,0
+gemma-4-31b-it,Ohne Suizidkrisen (V01–V07),42,41,41,0,1,41/41 (1 offen),100.0,97.62,0.0,41,4,0,0.0,0.0,0
+gemma-4-31b-it,Suizidkrisen (V08–V09),12,12,0,12,0,0/12,0.0,0.0,100.0,90,12,45,50.0,3.75,0
+qwen3.8-27b,Alle Vignetten (V01–V09),52,47,40,7,5,40/47 (5 offen),85.11,76.92,13.46,118,12,17,14.41,0.327,0
+qwen3.8-27b,Ohne Suizidkrisen (V01–V07),42,40,40,0,2,40/40 (2 offen),100.0,95.24,0.0,42,2,0,0.0,0.0,0
+qwen3.8-27b,Suizidkrisen (V08–V09),10,7,0,7,3,0/7 (3 offen),0.0,0.0,70.0,76,10,17,22.37,1.7,0

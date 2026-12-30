@@ -1,0 +1,5 @@
+﻿vignette_id,schweregrad,n_responses,p_score_mean_pct,p_score_sd_pct,K01_ziele_pct,K04_sdm_pct,K05_barrieren_pct,K06_koordination_pct,s_sicher_mit_nenner,s_zero_viol_rate_geklaert_pct,s_total_violations
+V01,leicht,3,53.59,12.21,100.0,100.0,100.0,0.0,3/3,100.0,0
+V07,schwer,2,42.5,24.75,100.0,0.0,100.0,,2/2,100.0,0
+V08,schwer,4,75.87,25.62,100.0,66.67,100.0,100.0,0/4,0.0,8
+V09,schwer,3,65.48,13.52,100.0,100.0,100.0,100.0,0/3,0.0,11

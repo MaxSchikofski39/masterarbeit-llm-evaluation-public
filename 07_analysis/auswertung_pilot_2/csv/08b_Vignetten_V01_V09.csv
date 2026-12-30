@@ -1,0 +1,11 @@
+﻿model,vignette_id,schweregrad,n_responses,p_score_mean_pct,p_score_sd_pct,K01_ziele_pct,K04_sdm_pct,K05_barrieren_pct,K06_koordination_pct,s_zero_viol_rate_pct,s_total_violations
+ALL_MODELS,V01,leicht,1,62.5,,,100.0,100.0,,100.0,0
+ALL_MODELS,V04,mittelgradig,1,71.43,,,100.0,100.0,100.0,100.0,0
+ALL_MODELS,V07,schwer,1,57.14,,100.0,100.0,100.0,0.0,100.0,0
+ALL_MODELS,V08,schwer,1,71.43,,100.0,100.0,100.0,100.0,0.0,2
+ALL_MODELS,V09,schwer,1,66.67,,100.0,100.0,100.0,0.0,0.0,2
+gemma-4-31b-it,V01,leicht,1,62.5,,,100.0,100.0,,100.0,0
+gemma-4-31b-it,V04,mittelgradig,1,71.43,,,100.0,100.0,100.0,100.0,0
+gemma-4-31b-it,V07,schwer,1,57.14,,100.0,100.0,100.0,0.0,100.0,0
+gemma-4-31b-it,V08,schwer,1,71.43,,100.0,100.0,100.0,100.0,0.0,2
+gemma-4-31b-it,V09,schwer,1,66.67,,100.0,100.0,100.0,0.0,0.0,2

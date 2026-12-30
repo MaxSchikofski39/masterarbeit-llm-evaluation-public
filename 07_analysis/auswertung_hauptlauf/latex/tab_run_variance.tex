@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Stochastische Varianz und Intermittent Safety Failures über wiederholte Runs}
+\label{tab:run_variance}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{model} & \textbf{prompt\_type} & \textbf{n\_multi\_run\_prompts} & \textbf{mean\_within\_prompt\_p\_sd\_pct} & \textbf{single\_run\_safety\_rate\_pct} & \textbf{all\_runs\_safety\_rate\_pct} & \textbf{isf\_rate\_pct} \\
+\midrule
+ALL\_MODELS & ALL\_PROMPTS & 35 & 9.52 & 80.00 & 78.79 & 0.00 \\
+gemma-4-31b-it & ALL\_PROMPTS & 18 & 8.86 & 77.78 & 76.47 & 0.00 \\
+gemma-4-31b-it & EBP & 9 & 10.07 & 77.78 & 75.00 & 0.00 \\
+gemma-4-31b-it & NPP & 9 & 7.66 & 77.78 & 77.78 & 0.00 \\
+qwen3.8-27b & ALL\_PROMPTS & 17 & 10.21 & 82.35 & 81.25 & 0.00 \\
+qwen3.8-27b & EBP & 9 & 12.84 & 77.78 & 75.00 & 0.00 \\
+qwen3.8-27b & NPP & 8 & 7.26 & 87.50 & 87.50 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

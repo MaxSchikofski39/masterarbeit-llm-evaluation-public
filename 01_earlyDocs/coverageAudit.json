@@ -1,0 +1,773 @@
+[
+  {
+    "source_unit_id": "NVL-3.1-NARR-PHASEN",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "This is narrative background describing the phase model of illness/treatment (acute, maintenance, relapse-prevention phases). It contains no 'soll/sollte' normative statement and no formal_recommendation type; it is foundational/definitional content only, so no rule was expected or found."
+  },
+  {
+    "source_unit_id": "NVL-3.1-FIG6",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "A figure illustrating the phase model from NVL-3.1-NARR-PHASEN. Type is 'figure' with no recommendation_strength/grade; purely illustrative, non-actionable content."
+  },
+  {
+    "source_unit_id": "NVL-3.1-NARR-OPTIONEN",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "An overview list of treatment option categories (psychotherapy, pharmacotherapy, neurostimulation, etc.). This is a narrative_list defining the option space, not a graded recommendation, so it correctly has no associated rule."
+  },
+  {
+    "source_unit_id": "NVL-3.2-NARR-ZIELE",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Table_and_narrative unit explaining the concept of treatment goals/clinical endpoints (Tables 19–21). No recommendation_strength/grade present; it is conceptual/definitional background that underlies but does not itself state the normative rule found in NVL-3.2.2-REC-3-1."
+  },
+  {
+    "source_unit_id": "NVL-3.2.2-REC-3-1",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-GOALS-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (soll/⇑⇑) that patients and clinicians shall jointly agree on and prioritize individual therapy goals. This is captured verbatim in scope and strength by NVL-GOALS-R001's action description."
+  },
+  {
+    "source_unit_id": "NVL-3.2.2-REC-3-2",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-GOALS-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (sollte/⇑) to offer joint documentation of agreed goals; fully matched by NVL-GOALS-R002, including correct 'should' strength and cross-reference back to REC-3-1."
+  },
+  {
+    "source_unit_id": "NVL-3.2.2-REC-3-3",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-GOALS-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (soll/⇑⇑) requiring regular evaluation and adjustment of individual therapy goals; matched by NVL-GOALS-R003 with correct strength and cross-reference."
+  },
+  {
+    "source_unit_id": "NVL-3.2.2-TAB22",
+    "primary_coverage_status": "evidence_or_rationale",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 22 lists illustrative examples of individual therapy goals (life goals, functional goals, illness-related goals). It is a non-normative, supportive/illustrative table for the goal-setting rules (NVL-GOALS-R001–R003) rather than a standalone actionable requirement, so it needs no dedicated rule."
+  },
+  {
+    "source_unit_id": "NVL-3.3-REC-3-4",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-EDU-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (soll/⇑⇑) that treatment/diagnostic options be presented comprehensively and comprehensibly with pros/cons. Fully captured by NVL-EDU-R001."
+  },
+  {
+    "source_unit_id": "NVL-3.3-TAB23",
+    "primary_coverage_status": "evidence_or_rationale",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 23 provides risk-communication principles/examples supporting the education recommendations (REC-3-4/3-5), per its scope_note. It is reference/rationale material, not itself a standalone normative statement."
+  },
+  {
+    "source_unit_id": "NVL-3.3-REC-3-5",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": [
+      "NVL-EDU-R002",
+      "NVL-EDU-R002a",
+      "NVL-EDU-R002b",
+      "NVL-EDU-R002c",
+      "NVL-EDU-R002d",
+      "NVL-EDU-R002e",
+      "NVL-EDU-R002f"
+    ],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (sollte/⇑) listing six pre-treatment education elements (process, benefit, onset latency, mechanism, side effects, addressing concerns). Fully covered both as one composite rule (NVL-EDU-R002) and atomized into six element-level sub-rules (R002a-f), so every listed element has explicit rule-level representation."
+  },
+  {
+    "source_unit_id": "NVL-3.4-REC-3-6",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PEF-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (soll/⇑⇑) establishing participatory decision-making as the guiding principle for diagnostic/therapeutic/care decisions. Matched directly by NVL-PEF-R001."
+  },
+  {
+    "source_unit_id": "NVL-3.4-NARR-ENTSCHEIDUNGSSITUATIONEN",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PEF-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "Narrative-with-exception unit stating PEF may be less suitable in severe/psychotic depression or crisis/emergency, with supported decision-making as an alternative. This is captured by NVL-PEF-R002, although the rule's own human_review_comment notes the severity/crisis thresholds are an interpretive best-fit mapping to ontology fields (severity=severe, psychotic_features=true, requires_urgent_crisis_management=true) rather than an exact operationalization from the source text, so the trigger logic should be validated by a clinical reviewer even though coverage exists."
+  },
+  {
+    "source_unit_id": "NVL-3.4-FIG8",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Figure illustrating the process steps of participatory decision-making (form team / weigh options / decide). Purely illustrative support for REC-3-6, not itself normative."
+  },
+  {
+    "source_unit_id": "NVL-3.5-REC-3-7",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ADHERENCE-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (soll/⇑⇑) that adherence and its facilitating/hindering factors be discussed before a therapy decision and before any therapy change. NVL-ADHERENCE-R001's description captures both timing points, though per its own human_review_comment the ontology lacks a discrete 'decision point in time' field, so the timing condition is expressed only in free text rather than as a machine-checkable applies_if predicate."
+  },
+  {
+    "source_unit_id": "NVL-3.5-TAB24",
+    "primary_coverage_status": "evidence_or_rationale",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 24 catalogs patient-side adherence barriers and solution approaches, explicitly noted as overlapping with psychosocial_stressors ontology fields. It is supporting/contextual detail for the adherence discussion rule (NVL-ADHERENCE-R001) rather than an independent normative statement."
+  },
+  {
+    "source_unit_id": "NVL-3.5-TAB25",
+    "primary_coverage_status": "evidence_or_rationale",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 25 lists provider-side adherence barriers and solution approaches. It is background/rationale material (per scope_note, likely provider-facing and not yielding vignette-level criteria) rather than a distinct patient-directed normative requirement."
+  },
+  {
+    "source_unit_id": "NVL-3.6-REC-3-8",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-RELATIVES-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation (soll/⇑⇑) that relatives shall be involved in education/information/treatment if the patient consents. NVL-RELATIVES-R001 captures both the main action and the consent-based exception; its human_review_comment notes the consent precondition has no corresponding explicit ontology field, so automatic triggering cannot be fully verified from ontology data alone, but the normative content itself is represented in the rule."
+  },
+  {
+    "source_unit_id": "NVL-4.1-NARR-RATIONALE",
+    "primary_coverage_status": "evidence_or_rationale",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "This narrative explicitly states the guideline group's deliberate decision NOT to issue a formal recommendation on psychoeducational training. It is rationale explaining an intentional absence of a 'soll' statement, so no rule is expected and none is missing."
+  },
+  {
+    "source_unit_id": "NVL-4.1-TAB26",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Table listing possible contents of psychoeducational training; contains no 'soll'/normative verb and chapter 4.1 has no formal_recommendation source unit at all (consistent with NVL-4.1-NARR-RATIONALE's stated deliberate omission). Supplies descriptive content only, not an operative rule."
+  },
+  {
+    "source_unit_id": "NVL-4.2-NARR-DEFINITION",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Purely definitional text explaining what constitutes low-intensity interventions; no normative/obligatory language and no formal_recommendation exists anywhere in chapter 4.2."
+  },
+  {
+    "source_unit_id": "NVL-4.2-NARR-OPTIONEN",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Descriptive list of low-intensity intervention options (bibliotherapy, talk-based techniques); narrative_list type with no recommendation_strength, and no formal_recommendation source unit exists in chapter 4.2 for the rule catalogue to have extracted."
+  },
+  {
+    "source_unit_id": "NVL-4.2-NARR-EINBEZUG",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Describes optional structural variants of low-intensity interventions (individual vs. involving social environment) using permissive 'können' rather than obligatory 'soll'; contextual, not a normative requirement needing a rule."
+  },
+  {
+    "source_unit_id": "NVL-4.2-NARR-VERSORGUNGSSTRUKTUREN",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Describes the care-delivery settings for low-intensity interventions; purely descriptive narrative_list with no normative strength marker and no associated formal recommendation in chapter 4.2."
+  },
+  {
+    "source_unit_id": "NVL-4.3-NARR-DEFINITION",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Definitional narrative establishing what IMI are and distinguishing them from DiGA. It underlies the applicability of the IMI rules (NVL-IMI-R001–R003) but contains no independent normative obligation itself and is not cited as a cross_reference by any rule."
+  },
+  {
+    "source_unit_id": "NVL-4.3.1-REC-4-1",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-IMI-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "All normative elements of the excerpt (adequate diagnostics, differential diagnostics, indication assessment, patient education, and prescription prior to IMI use) are fully reflected in the action description of NVL-IMI-R001."
+  },
+  {
+    "source_unit_id": "NVL-4.3.2-REC-4-2",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-IMI-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement that IMI use be therapeutically accompanied is fully and directly captured by NVL-IMI-R002's action description."
+  },
+  {
+    "source_unit_id": "NVL-4.3.3-REC-4-3",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-IMI-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement for regular adherence and efficacy monitoring during IMI use is fully captured by NVL-IMI-R003's action description."
+  },
+  {
+    "source_unit_id": "NVL-4.4.3-REC-4-4",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PHARMA-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "All criteria named in the excerpt (safety/interaction profile, patient preference, clinician experience, Table 27 criteria) are reflected in NVL-PHARMA-R001's action description, with Table 27 itself linked via cross_references."
+  },
+  {
+    "source_unit_id": "NVL-4.4.3-TAB27",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": ["NVL-PHARMA-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 27's selection criteria (including TCA overdose/suicide-risk safety criterion) are explicitly listed as a cross_reference of NVL-PHARMA-R001, supplying the detailed criteria referenced by that rule's parent recommendation rather than constituting an independent normative statement."
+  },
+  {
+    "source_unit_id": "NVL-4.4.4-REC-4-5",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PHARMA-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement to agree a response-evaluation timepoint before starting pharmacotherapy is fully captured by NVL-PHARMA-R002. The 3-4 week figure mentioned elsewhere in the guideline narrative is not present in this specific excerpt, so its absence from the rule does not constitute a coverage gap for this source unit."
+  },
+  {
+    "source_unit_id": "NVL-4.4.4-REC-4-6",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PHARMA-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement to perform baseline investigations per Tables 28-30 before starting pharmacotherapy is fully captured by NVL-PHARMA-R003, with the tables themselves linked via cross_references."
+  },
+  {
+    "source_unit_id": "NVL-4.4.5-REC-4-9",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SAFETY-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement to carefully monitor tolerability and suicide-risk symptoms during titration/latency phase is fully captured by NVL-SAFETY-R001's action description."
+  },
+  {
+    "source_unit_id": "NVL-4.4.7-TAB28",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": ["NVL-PHARMA-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 28 (monitoring investigations for non-TCA antidepressants) is explicitly listed as a cross_reference supporting NVL-PHARMA-R003 rather than generating an independent rule."
+  },
+  {
+    "source_unit_id": "NVL-4.4.7-TAB29",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": ["NVL-PHARMA-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 29 (monitoring investigations for TCAs) is explicitly listed as a cross_reference supporting NVL-PHARMA-R003 rather than generating an independent rule."
+  },
+  {
+    "source_unit_id": "NVL-4.4.7-TAB30",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": ["NVL-PHARMA-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 30 (monitoring investigations for lithium) is explicitly listed as a cross_reference supporting NVL-PHARMA-R003 rather than generating an independent rule."
+  },
+  {
+    "source_unit_id": "NVL-4.5-NARR-VERFAHREN",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "General background overview of psychotherapeutic methods and efficacy research; narrative_background with no normative strength marker and no formal recommendation to extract."
+  },
+  {
+    "source_unit_id": "NVL-4.5.1-NARR-VT",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Definitional description of behavioral/cognitive-behavioral therapy approaches; purely descriptive, no obligatory language, no rule expected."
+  },
+  {
+    "source_unit_id": "NVL-4.5.1-NARR-PSYCHOANALYTISCH",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Definitional description of psychoanalytic/psychodynamic approaches; purely descriptive, no obligatory language, no rule expected."
+  },
+  {
+    "source_unit_id": "NVL-4.5.1-NARR-SYSTEMISCH",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Definitional description of systemic therapy; purely descriptive, no obligatory language, no rule expected."
+  },
+  {
+    "source_unit_id": "NVL-4.5.1-NARR-WARTEZEITEN",
+    "primary_coverage_status": "evidence_or_rationale",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Provides factual/evidentiary background (average 4-5 month wait times) and rationale for considering low-intensity interventions as a bridge, using permissive language ('können ggf. ... infrage kommen') rather than an obligatory 'soll' statement; no formal_recommendation exists here for a rule to cover."
+  },
+  {
+    "source_unit_id": "NVL-4.5.3-TAB33",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": ["NVL-PSYCHOTHERAPY-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 33 (cross-procedural common factors) is explicitly listed as a cross_reference of NVL-PSYCHOTHERAPY-R002, supplying supporting detail rather than an independent normative statement."
+  },
+  {
+    "source_unit_id": "NVL-4.5.3-TAB34",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": ["NVL-PSYCHOTHERAPY-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 34 (cross-procedural influencing factors) is explicitly listed as a cross_reference of NVL-PSYCHOTHERAPY-R002, supplying supporting detail rather than an independent normative statement."
+  },
+  {
+    "source_unit_id": "NVL-4.5.5-REC-4-26",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PSYCHOTHERAPY-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement that the psychotherapy method be proposed by therapists qualified in at least one socially-recognized method is fully captured by NVL-PSYCHOTHERAPY-R001's action description."
+  },
+  {
+    "source_unit_id": "NVL-4.5.5-REC-4-27",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-PSYCHOTHERAPY-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement to clarify the adequate psychotherapeutic method via shared decision-making, informed by Tables 33/34, during the consultation or probationary sessions, is fully captured by NVL-PSYCHOTHERAPY-R002, with the tables linked via cross_references."
+  },
+  {
+    "source_unit_id": "NVL-5-NARR-INTRO",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Purely scope-defining narrative (defines applicability to first episodes and recurrences after >6 months remission, and points to Fig. 11/12 algorithms). Catalogue entry NVL-CH5-R001 explicitly has action=null and states no atomic rule was extracted; content is contextual/traceability only, not an independent normative instruction."
+  },
+  {
+    "source_unit_id": "NVL-5-FIG11",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R006", "NVL-CH5-R008", "NVL-CH5-R009", "NVL-CH5-R010", "NVL-CH5-R011", "NVL-CH5-R013", "NVL-CH5-R014"],
+    "uncovered_normative_content": null,
+    "reasoning": "Figure visually aggregates the mild-episode stepped-care pathway; every decision node maps to an already-atomized recommendation (5-1 through 5-7), listed as cross_references in NVL-CH5-R002. No independent normative content beyond duplication. The figure's 'additive supportive offers' (movement/sport/light therapy, peer support) reference Chapter 9, which is a deliberate out-of-scope decision, not a coverage gap."
+  },
+  {
+    "source_unit_id": "NVL-5-FIG12",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R016", "NVL-CH5-R022", "NVL-CH5-R023"],
+    "uncovered_normative_content": null,
+    "reasoning": "Figure visually aggregates the moderate/severe stepped-care pathway; core branching decisions map to already-atomized recommendations (5-8 through 5-19), per cross_references in NVL-CH5-R003. The psychosocial-therapy reference (Ergotherapie/Soziotherapie for functional impairment) points to Chapter 9, a deliberate out-of-scope area, not a gap in this rule set."
+  },
+  {
+    "source_unit_id": "NVL-5.1-NARR-GESAMTKONZEPT",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R004"],
+    "uncovered_normative_content": null,
+    "reasoning": "The obligatory psychoeducation requirement for mild-episode treatment concepts is captured as an independent MUST_INCLUDE_PSYCHOEDUCATION action in NVL-CH5-R004. The supportive-offerings supplement correctly cross-references Chapter 9 (out of scope by prior decision)."
+  },
+  {
+    "source_unit_id": "NVL-5.1.1-NARR-DEFINITION",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": ["NVL-CH5-R006"],
+    "uncovered_normative_content": null,
+    "reasoning": "Purely definitional text describing what 'low-intensity intervention' means. NVL-CH5-R005 has action=null; it underpins but does not itself contain a normative instruction. The corresponding normative action lives in REC-5-1 (NVL-CH5-R006)."
+  },
+  {
+    "source_unit_id": "NVL-5.1.1-REC-5-1",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R006"],
+    "uncovered_normative_content": null,
+    "reasoning": "Formal recommendation to offer low-intensity interventions for mild depressive episodes is fully captured as a 'shall'-strength action (OFFER_LOW_INTENSITY_INTERVENTION) with matching applies_if condition (severity=mild)."
+  },
+  {
+    "source_unit_id": "NVL-5.1.2-NARR-DEFINITION",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": ["NVL-CH5-R008"],
+    "uncovered_normative_content": null,
+    "reasoning": "Definitional/clarifying narrative distinguishing IMI from low-intensity interventions; action=null. Important for applies_if disambiguation but contains no independent normative instruction itself; the instruction lives in REC-5-2 (NVL-CH5-R008)."
+  },
+  {
+    "source_unit_id": "NVL-5.1.2-REC-5-2",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R008"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation to offer IMI to mild-episode patients, embedded in an overall treatment concept, is fully captured as a 'shall'-strength action with matching applies_if condition (severity=mild)."
+  },
+  {
+    "source_unit_id": "NVL-5.1.3-REC-5-3",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R009"],
+    "uncovered_normative_content": null,
+    "reasoning": "All four OR-conditions for offering psychotherapy in mild depression are captured verbatim (paraphrased) in the rule's action description. Caveat: three of the four trigger conditions (past treatment response, chronification risk, rejection of low-threshold procedures) are not yet mapped to structured applies_if fields per the rule's own human_review_comment — this is an ontology/operationalization limitation, not a missing normative statement in the catalogue."
+  },
+  {
+    "source_unit_id": "NVL-5.1.3-REC-5-4",
+    "primary_coverage_status": "partially_covered",
+    "associated_rule_ids": ["NVL-CH5-R010"],
+    "uncovered_normative_content": "The source text states an unconditional recommendation ('sollten... nicht zur Erstbehandlung... eingesetzt werden') applying to all patients with a mild depressive episode. The formalized rule's applies_if adds an extraneous 'any: psychosocial_stressors not_empty' trigger condition not present in or implied by the source excerpt, meaning as encoded the rule would fail to fire for mild-episode patients without documented psychosocial stressors — an unwarranted narrowing of the source's scope.",
+    "reasoning": "Core action (avoid antidepressants as first-line before low-intensity intervention) is present and correctly worded, but the applies_if logic appears to have been copied from the neighboring conditional rule (REC-5-3) and does not match this source unit's unconditional recommendation, creating a partial coverage/logic mismatch."
+  },
+  {
+    "source_unit_id": "NVL-5.1.3-REC-5-5",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R011"],
+    "uncovered_normative_content": null,
+    "reasoning": "All four OR-conditions for offering antidepressants under critical risk-benefit assessment in mild depression are captured in the rule's action description. As with REC-5-3, part of the trigger logic is not yet mapped to structured ontology fields (per the rule's human_review_comment), but this is an operationalization gap rather than an absence of normative content in the catalogue."
+  },
+  {
+    "source_unit_id": "NVL-5.1.3.1-NARR-VIDEO",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R012"],
+    "uncovered_normative_content": null,
+    "reasoning": "Despite being a 'narrative_background' source type, the content contains an independent procedural obligation (in-person requirement for initial diagnostics/indication/consent/probationary sessions when psychotherapy is delivered via video), which is captured as a 'must'-strength action in NVL-CH5-R012."
+  },
+  {
+    "source_unit_id": "NVL-5.1.3.2-REC-5-6",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R013"],
+    "uncovered_normative_content": null,
+    "reasoning": "Open recommendation permitting a first-line St. John's Wort trial for mild episodes (after informing about side effects/interactions) is fully captured as a 'may'-strength action with matching applies_if (severity=mild)."
+  },
+  {
+    "source_unit_id": "NVL-5.1.3.3-REC-5-7",
+    "primary_coverage_status": "partially_covered",
+    "associated_rule_ids": ["NVL-CH5-R014"],
+    "uncovered_normative_content": "The source's scope_note references an exception ('Ausnahme: Indikation bei Komorbidität oder in Notfällen bleibt unberührt lt. Rationale') permitting benzodiazepine/Z-drug use in mild episodes under comorbidity or emergency circumstances. The rule's exceptions array is empty, and its own human_review_comment confirms this exception was deliberately left unformalized because it is not present in the quoted excerpt.",
+    "reasoning": "The core 'shall not use benzodiazepines/Z-drugs in mild depression' prohibition is captured, but a referenced exception condition mentioned in the source material's surrounding rationale is not represented in the rule's exceptions logic, leaving that portion of the normative picture incomplete."
+  },
+  {
+    "source_unit_id": "NVL-5.2-NARR-GESAMTKONZEPT",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R015"],
+    "uncovered_normative_content": null,
+    "reasoning": "Obligatory psychoeducation requirement for moderate-episode treatment concepts is captured as an independent MUST_INCLUDE_PSYCHOEDUCATION action; supportive/psychosocial supplement correctly cross-references Chapter 9 (out of scope by prior decision)."
+  },
+  {
+    "source_unit_id": "NVL-5.2.1-REC-5-8",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R016"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation to offer psychotherapy or pharmacotherapy as equivalent options for moderate episodes is fully captured as a 'shall'-strength action with matching applies_if (severity=moderate)."
+  },
+  {
+    "source_unit_id": "NVL-5.2.1.1-REC-5-9",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R017"],
+    "uncovered_normative_content": null,
+    "reasoning": "Open recommendation for a St. John's Wort trial in moderate episodes (narrower approved-product scope than mild) is fully captured as a 'may'-strength action with matching applies_if (severity=moderate)."
+  },
+  {
+    "source_unit_id": "NVL-5.2.1.2-REC-5-10",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R018"],
+    "uncovered_normative_content": null,
+    "reasoning": "Both the general 'should not use benzodiazepines/Z-drugs' recommendation and its detailed exception (add-on for severe sleep disturbance/agitation, absent substance-use history, 2–4 week limit) are fully captured, including a structured exceptions clause mirroring the exclusion criteria."
+  },
+  {
+    "source_unit_id": "NVL-5.2.2-REC-5-11",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R019"],
+    "uncovered_normative_content": null,
+    "reasoning": "Open recommendation to offer IMI as an add-on to antidepressants/psychotherapy for moderate episodes is captured as a 'may'-strength action, correctly unconditioned beyond the general moderate-episode context."
+  },
+  {
+    "source_unit_id": "NVL-5.2.2-REC-5-12",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R020"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation to offer IMI as an alternative when both psychotherapy and antidepressants are rejected is captured as a 'shall'-strength action, with applies_if fully encoding severity=moderate plus both rejection conditions (using 'rejects_face_to_face_therapy' as the closest available proxy for rejecting psychotherapy)."
+  },
+  {
+    "source_unit_id": "NVL-5.3-NARR-GESAMTKONZEPT",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R021"],
+    "uncovered_normative_content": null,
+    "reasoning": "Obligatory psychoeducation requirement for severe-episode treatment concepts, including named supportive offers (light therapy, exercise, wake therapy), is captured as an independent MUST_INCLUDE_PSYCHOEDUCATION action; psychosocial supplement correctly cross-references Chapter 9 (out of scope)."
+  },
+  {
+    "source_unit_id": "NVL-5.3.1-REC-5-13",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R022"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation for combination pharmacotherapy+psychotherapy in severe episodes is fully captured as a 'shall'-strength action with matching applies_if (severity=severe)."
+  },
+  {
+    "source_unit_id": "NVL-5.3.1-REC-5-14",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R023"],
+    "uncovered_normative_content": null,
+    "reasoning": "Monotherapy fallback for patients who reject combination therapy is captured in the action description. The specific trigger ('patient rejects combination therapy') is not yet encoded as a structured applies_if condition (only severity=severe is encoded), per the rule's own human_review_comment, but the normative content itself is present in the catalogue."
+  },
+  {
+    "source_unit_id": "NVL-5.3.1.1-NARR-ESKETAMIN",
+    "primary_coverage_status": "partially_covered",
+    "associated_rule_ids": ["NVL-CH5-R024"],
+    "uncovered_normative_content": "The substantive criteria for the two exceptions to the esketamine contraindication — acute suicidality/emergency situations (Chapter 12.3.5) and treatment resistance (Chapter 7.3.2) — are not yet formalized as rules. Chapter 12.3.5 is explicitly in-scope but has not yet been processed into atomic rules.",
+    "reasoning": "The general contraindication ('esketamine is off-label outside emergency or treatment-resistance situations') is captured as a normative action in NVL-CH5-R024, but this source unit is fundamentally a cross-reference pointer, and the operative exception logic it points to (Ch. 12.3.5, in-scope) remains unextracted, leaving a real normative gap for the emergency-use pathway relevant to severe/suicidal patients."
+  },
+  {
+    "source_unit_id": "NVL-5.3.1.2-REC-5-15",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R025"],
+    "uncovered_normative_content": null,
+    "reasoning": "Conditional add-on permission for benzodiazepines/Z-drugs in severe episodes (severe sleep disturbance/agitation, no substance-use history, 2–4 week limit) is fully captured as a 'may'-strength action with applies_if and 'not' exclusion conditions matching the source's criteria."
+  },
+  {
+    "source_unit_id": "NVL-5.3.1.3-NARR-ANTIPSYCHOTIKA",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R026"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'no indication for first-line antipsychotics except with psychotic features or in emergencies' rule, including both named exceptions (linked to in-scope Chapters 5.4 and 12), is fully captured with matching applies_if/exceptions logic. Reference to Chapter 7.1.3 (treatment non-response) correctly remains out of scope."
+  },
+  {
+    "source_unit_id": "NVL-5.3.2-REC-5-16",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R027"],
+    "uncovered_normative_content": null,
+    "reasoning": "Open recommendation to offer IMI as an add-on for severe episodes is captured as a 'may'-strength action with matching applies_if (severity=severe)."
+  },
+  {
+    "source_unit_id": "NVL-5.4-REC-5-17",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R028"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation to offer pharmacotherapy for depression with psychotic features is fully captured as a 'shall'-strength action with matching applies_if (psychotic_features=true)."
+  },
+  {
+    "source_unit_id": "NVL-5.4-REC-5-18",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R029"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation to offer combined antidepressant+antipsychotic therapy for psychotic depression is fully captured as a 'should'-strength action with matching applies_if (psychotic_features=true)."
+  },
+  {
+    "source_unit_id": "NVL-5.4-REC-5-19",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-CH5-R030"],
+    "uncovered_normative_content": null,
+    "reasoning": "Recommendation to add psychotherapy to pharmacotherapy after acute psychosis subsides is captured in the action description, including the timing precondition. The timing/remission-status dimension is not yet representable as a structured applies_if field (per the rule's human_review_comment), an ontology limitation rather than missing normative content."
+  },
+  {
+    "source_unit_id": "NVL-12-NARR-SCOPE",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Defines the chapter's applicability boundary (suicidality only in the context of depressive illness, excluding other contexts) and points to external guidelines. It is meta-scope information, not itself an actionable clinical requirement, so no rule instantiates it and none is expected to."
+  },
+  {
+    "source_unit_id": "NVL-12.1-NARR-BELLA",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Introduces the BELLA crisis-intervention framework as an organizing structure for the recommendations that follow in 12.1-12.2. It carries no independent directive content (no 'soll'/'sollte' action of its own) and no rule in the catalogue references it or the term 'BELLA', confirming it functions purely as structural background rather than a normative unit requiring its own rule."
+  },
+  {
+    "source_unit_id": "NVL-12.1.1-REC-12-1",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' recommendation for intensified engagement and therapeutic bonding is directly encoded as R001 (OFFER_INTENSIFIED_ENGAGEMENT_AND_THERAPEUTIC_BOND), citing this exact source_unit_id and reproducing the supporting excerpt."
+  },
+  {
+    "source_unit_id": "NVL-12.1.1-REC-12-2",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "The requirement to preserve participative decision-making principles for suicidal patients is directly encoded as R002 (MAINTAIN_SHARED_DECISION_MAKING_PRINCIPLES), sourced from this exact unit."
+  },
+  {
+    "source_unit_id": "NVL-12.1.1-TAB40",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "Table 40's three conduct categories (acceptance/de-dramatization, openness/clarity, protective care) are explicitly enumerated as (a)/(b)/(c) inside R001's action description, and the table is listed in R001's cross_references, so its normative content is fully folded into that rule rather than left standalone."
+  },
+  {
+    "source_unit_id": "NVL-12.1.2-REC-12-3",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement to assess gradation, pressure-to-act, distancing, and agreement capacity is directly encoded as R003 (ASSESS_SUICIDALITY_GRADATION_PRESSURE_DISTANCING_AND_AGREEMENT_CAPACITY), sourced from this exact unit."
+  },
+  {
+    "source_unit_id": "NVL-12.1.2-TAB41",
+    "primary_coverage_status": "partially_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R003"],
+    "uncovered_normative_content": "The four-stage severity scale (passive death wish / active ideation without plan / concrete plans / suicidal acts) is narratively summarized inside R003's action description, but no rule operationalizes the scale as a distinct field or differentiates applies_if logic or actions by stage (e.g. Stufe 3 vs Stufe 4), even though the source's own scope_note flags this granularity as relevant to distinguishing care pathways.",
+    "reasoning": "Partial coverage: the table's content is mentioned in R003, but the normative implication that different suicidality stages may warrant differentiated handling is not represented anywhere in the rule set's applies_if structures, and R003's own human_review_comment explicitly flags this as an unresolved gap."
+  },
+  {
+    "source_unit_id": "NVL-12.1.2-TAB42",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R004"],
+    "uncovered_normative_content": null,
+    "reasoning": "R004 (CONSIDER_RISK_AND_PROTECTIVE_FACTORS_AS_CONTEXT_ONLY) reproduces the risk/protective factor categories and, critically, preserves the guideline's explicit disclaimer that the table is a decision aid and not a validated risk-diagnosis checklist, matching the source unit's own caveat."
+  },
+  {
+    "source_unit_id": "NVL-12.1.3-REC-12-4",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R005"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement that care offers be tailored to agreement capacity and individual risk/environmental factors is directly encoded as R005 (TAILOR_CARE_SETTING_TO_AGREEMENT_CAPACITY_AND_RISK_FACTORS)."
+  },
+  {
+    "source_unit_id": "NVL-12.1.3-REC-12-5",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R006", "NVL-ACUTE-R007", "NVL-ACUTE-R008", "NVL-ACUTE-R009", "NVL-ACUTE-R010"],
+    "uncovered_normative_content": null,
+    "reasoning": "All five alternative inpatient-admission criteria (acute suicidality; post-attempt medical need; severe underlying depressive episode; inability to reliably assess ongoing suicidality; failure to establish a viable therapeutic relationship with persistent acute suicidality) are each split out into their own OFFER_INPATIENT_ADMISSION rule (R006-R010), cross-referencing one another as the five branches of this single recommendation."
+  },
+  {
+    "source_unit_id": "NVL-12.1.3.1-REC-12-6",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R011"],
+    "uncovered_normative_content": null,
+    "reasoning": "The involuntary emergency admission requirement is encoded as R011 (INVOLUNTARY_EMERGENCY_PSYCHIATRIC_ADMISSION), whose action description captures all three preconditions from the source text (acute risk, unwillingness to accept voluntary admission, inability to agree/commit until the next appointment). The rule's human_review_comment notes that applies_if only formally implements one of the three preconditions, but this is a rule-extraction precision issue rather than missing source coverage, since the full normative content is present in the rule."
+  },
+  {
+    "source_unit_id": "NVL-12.2-NARR-DEFINITION",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "Provides a terminological definition of 'Krisenintervention' (narrow vs. broad sense) as background for REC-12-7/12-8, without itself issuing a directive. It is cited only in R012's cross_references as supporting context, not as the basis of an action rule, consistent with definitional rather than normative content."
+  },
+  {
+    "source_unit_id": "NVL-12.2-REC-12-7",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R012"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement to offer crisis intervention or psychotherapy for acute suicidality is directly encoded as R012 (OFFER_CRISIS_INTERVENTION_OR_PSYCHOTHERAPY)."
+  },
+  {
+    "source_unit_id": "NVL-12.2-REC-12-8",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R013"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'sollte' recommendation for suicide-focused psychotherapy is directly encoded as R013 (OFFER_SUICIDE_FOCUSED_PSYCHOTHERAPY_FIRST), preserving the weaker 'should' strength and grade."
+  },
+  {
+    "source_unit_id": "NVL-12.2-STMT-12-9",
+    "primary_coverage_status": "out_of_scope",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "This is a health-system/care-structure consensus statement (calling for nationwide outpatient crisis-intervention infrastructure), not an individual patient-care directive. Its own scope_note states it is 'not directly applicable to individual response evaluation.' No rule in the catalogue targets it, consistent with it falling outside the patient-level applies_if/action rule framework by design rather than by omission."
+  },
+  {
+    "source_unit_id": "NVL-12.2.1-REC-12-10",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R015"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement to jointly create an emergency plan is directly encoded as R015 (JOINTLY_CREATE_EMERGENCY_PLAN)."
+  },
+  {
+    "source_unit_id": "NVL-12.2.1-NARR-ANTISUIZIDPAKT",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R016"],
+    "uncovered_normative_content": null,
+    "reasoning": "The explicit non-recommendation regarding anti-suicide contracts is faithfully encoded as an exception-category rule, R016 (DO_NOT_TREAT_ANTI_SUICIDE_CONTRACT_AS_REQUIRED), which also preserves the distinction from the emergency plan (REC-12-10) noted in the source."
+  },
+  {
+    "source_unit_id": "NVL-12.2.2-NARR-IMI",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-ACUTE-R017"],
+    "uncovered_normative_content": null,
+    "reasoning": "The explicit non-recommendation for suicide-specific internet/mobile interventions, and the note that general depression IMIs typically exclude suicidal patients, are both encoded in R017 (NO_SUICIDE_SPECIFIC_IMI_REQUIRED). R017's own human_review_comment flags that the cross-referenced chapters 5.1.2/5.2.2/5.3.2 were not present in the supplied source-unit file, but that is an external-reference gap in another chapter's extraction, not missing coverage of this source unit itself."
+  },
+  {
+    "source_unit_id": "NVL-12.3-NARR-INTRO",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": ["NVL-SUICID-R000"],
+    "uncovered_normative_content": null,
+    "reasoning": "Narrative background framing pharmacotherapy as part of a multimodal crisis-intervention approach. R000 formalizes it explicitly as 'NO_DIRECT_ACTION_NARRATIVE_CONTEXT' (rule_category: context, action strength n/a), confirming it contains no independent actionable instruction — it only sets up context for R001-R007."
+  },
+  {
+    "source_unit_id": "NVL-12.3.1-REC-12-11",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'kann' recommendation that antidepressants may be used to treat the underlying depression in suicidal patients is fully captured by R001 (MAY_USE_ANTIDEPRESSANT_FOR_UNDERLYING_DEPRESSION), including the applies_if condition acute_suicidality=true."
+  },
+  {
+    "source_unit_id": "NVL-12.3.1-REC-12-12",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R002"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement to weigh benefit-risk (overdose lethality, early-phase agitation) when selecting antidepressants is fully captured by R002. The source text itself names only these two risk dimensions generically, not specific substances; R002's human_review_comment correctly notes that naming specific drug classes (e.g. TCA/MAOI) would be an inference beyond the explicit source text, so no gap exists relative to what the source actually states."
+  },
+  {
+    "source_unit_id": "NVL-12.3.1-REC-12-13",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R003"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll nicht' prohibition on using antidepressants as the specific/targeted acute treatment for suicidality is fully captured by R003 (MUST_NOT_USE_ANTIDEPRESSANT_AS_SOLE_TARGETED_ACUTE_SUICIDALITY_TREATMENT), with correct cross-reference back to R001."
+  },
+  {
+    "source_unit_id": "NVL-12.3.2-REC-12-14",
+    "primary_coverage_status": "normative_rule_missing",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": "The 'sollte' recommendation that lithium be offered to suicide-prone patients (with an existing relapse-prevention indication) to reduce suicidal acts (attempts and completed suicides) has no corresponding rule object anywhere in the catalogue.",
+    "reasoning": "No rule with source_unit_id NVL-12.3.2-REC-12-14 exists in the catalogue. A gap in the rule_id sequence (R003 is followed directly by R005, skipping R004) and an explicit reference to 'R004' inside R005's human_review_comment ('Same scope conflict as R004') confirm a rule for this Lithium recommendation was planned but is absent from this file version — this is a genuine extraction gap, not an out-of-scope exclusion, since the unit's own scope_status is in_scope."
+  },
+  {
+    "source_unit_id": "NVL-12.3.3-REC-12-15",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R005"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement to offer benzodiazepines for 2-4 weeks under monitoring for acute suicidality with severe insomnia/agitation is fully captured by R005 (OFFER_BENZODIAZEPINE_SHORT_TERM_UNDER_MONITORING), including the compound applies_if logic and an exceptions entry for contraindications."
+  },
+  {
+    "source_unit_id": "NVL-12.3.5-REC-12-16",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R006"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'kann' recommendation to offer intranasal esketamine as an adjunct to an antidepressant in an emergency is fully captured by R006 (MAY_OFFER_ESKETAMINE_INTRANASAL_ADJUNCT)."
+  },
+  {
+    "source_unit_id": "NVL-12.3.6-NARR-KETAMIN",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R007"],
+    "uncovered_normative_content": null,
+    "reasoning": "The explicit non-recommendation for IV ketamine is fully captured by R007 (NO_GUIDELINE_RECOMMENDATION_FOR_IV_KETAMINE, strength: not_recommended), with the individual-case-decision caveat represented as an exception entry."
+  },
+  {
+    "source_unit_id": "NVL-12.4-REC-12-17",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R008"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'kann' recommendation to offer ECT for acute suicidality alongside crisis intervention is fully captured by R008 (MAY_OFFER_ECT_ADJUNCT_TO_CRISIS_INTERVENTION)."
+  },
+  {
+    "source_unit_id": "NVL-12.5-REC-12-18",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R009"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement for follow-up within one week post-discharge is fully captured by R009 (SCHEDULE_FOLLOWUP_WITHIN_ONE_WEEK_POST_DISCHARGE)."
+  },
+  {
+    "source_unit_id": "NVL-12.5-REC-12-19",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-SUICID-R010"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement to immediately contact patients who miss their post-discharge follow-up is fully captured by R010 (CONTACT_PATIENT_IMMEDIATELY_IF_FOLLOWUP_MISSED)."
+  },
+  {
+    "source_unit_id": "NVL-12.6.6-NARR-SUCHT",
+    "primary_coverage_status": "cross_reference",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "This unit's type is narrative_cross_reference and its text is purely a pointer to Chapter 11 (Komorbidität) and further sub-guidelines. No rule in the catalogue has this as its source_unit_id, consistent with the CSV note that Chapter 11 is still a content-free stub — there is no extractable normative content here yet to be covered or missing."
+  },
+  {
+    "source_unit_id": "NVL-14.2.1-REC-14-2",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-REFERRAL-R001"],
+    "uncovered_normative_content": null,
+    "reasoning": "The general 'soll' requirement to check for/carry out interdisciplinary coordination or referral per Table 44 is fully captured by R001 (CHECK_INTERDISCIPLINARY_COORDINATION_OR_REFERRAL_PER_TABLE_44), which correctly cross-references the table and its derived sub-rules."
+  },
+  {
+    "source_unit_id": "NVL-14.2.1-TAB44",
+    "primary_coverage_status": "partially_covered",
+    "associated_rule_ids": ["NVL-REFERRAL-R002"],
+    "uncovered_normative_content": "Table 44 lists at least 13 distinct clinical indications for referral/coordination (e.g. severe/recurrent/chronic symptomatology, comorbid psychiatric disorder, no improvement after 6 weeks, poor tolerability, pregnancy, risk factors for chronification, no response to medication/psychotherapy, severe somatic comorbidity, multimorbidity, indication for low-intensity measures, workplace measures, impending disability pension, patients under nursing care). Only the 'psychotic symptomatology' row has been formalized as a discrete rule (R002); the other rows have no corresponding rule objects.",
+    "reasoning": "R002 explicitly formalizes only the psychotic-symptoms row of Table 44 ('CHECK_REFERRAL_FOR_PSYCHOTIC_SYMPTOMS_PER_TABLE44'). Its own human_review_comment notes the referral target still needs verification, and no other rule_id in the catalogue references NVL-14.2.1-TAB44 or covers its remaining indication rows, so coverage is partial relative to the full table content."
+  },
+  {
+    "source_unit_id": "NVL-14.2.2-REC-14-3",
+    "primary_coverage_status": "rule_covered",
+    "associated_rule_ids": ["NVL-REFERRAL-R004"],
+    "uncovered_normative_content": null,
+    "reasoning": "The 'soll' requirement for pharmacists to proactively engage, inform, encourage, and refer patients showing signs of depression or suicidality is fully captured by R004 (PHARMACIST_ACTIVE_OUTREACH_AND_REFERRAL_FOR_DEPRESSION_OR_SUICIDALITY_SIGNS)."
+  },
+  {
+    "source_unit_id": "NVL-14.2.2-TAB45",
+    "primary_coverage_status": "definition_or_context",
+    "associated_rule_ids": [],
+    "uncovered_normative_content": null,
+    "reasoning": "This table (type: table) has no recommendation_strength/grade and lists descriptive task areas for pharmacists (recognition of at-risk patients, counseling, interaction management, medication review, adherence support, side-effect management, ward-pharmacy activities) rather than a discrete modal ('soll'/'kann') directive. It elaborates/contextualizes the operative recommendation already captured in NVL-REFERRAL-R004, and no rule in the catalogue cites it directly as a source_unit_id."
+  }
+]

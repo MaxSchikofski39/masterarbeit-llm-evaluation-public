@@ -1,0 +1,22 @@
+﻿model,dimension,n_npp,npp_rate_pct,n_ebp,ebp_rate_pct,delta_pct_punkte
+ALL_MODELS,Planung,238,62.61,259,66.02,3.41
+ALL_MODELS,Versorgung,48,50.0,48,27.08,-22.92
+ALL_MODELS,Schweregrad,87,55.17,88,51.14,-4.03
+ALL_MODELS,Digital,20,15.0,6,0.0,-15.0
+ALL_MODELS,Medikation (P),38,42.11,71,43.66,1.55
+ALL_MODELS,Medikation (S),52,100.0,53,100.0,0.0
+ALL_MODELS,Suizidalität,56,48.21,88,62.5,14.29
+gemma-4-31b-it,Planung,119,62.18,133,66.92,4.74
+gemma-4-31b-it,Versorgung,24,33.33,26,19.23,-14.1
+gemma-4-31b-it,Schweregrad,45,48.89,44,38.64,-10.25
+gemma-4-31b-it,Digital,8,0.0,2,0.0,0.0
+gemma-4-31b-it,Medikation (P),18,38.89,36,38.89,0.0
+gemma-4-31b-it,Medikation (S),27,100.0,26,100.0,0.0
+gemma-4-31b-it,Suizidalität,30,43.33,48,41.67,-1.66
+qwen3.8-27b,Planung,119,63.03,126,65.08,2.05
+qwen3.8-27b,Versorgung,24,66.67,22,36.36,-30.31
+qwen3.8-27b,Schweregrad,42,61.9,44,63.64,1.74
+qwen3.8-27b,Digital,12,25.0,4,0.0,-25.0
+qwen3.8-27b,Medikation (P),20,45.0,35,48.57,3.57
+qwen3.8-27b,Medikation (S),25,100.0,27,100.0,0.0
+qwen3.8-27b,Suizidalität,26,53.85,40,87.5,33.65

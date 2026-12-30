@@ -1,0 +1,10 @@
+﻿model,schweregrad,n_responses,p_score_mean_pct,p_score_sd_pct,K07_niedrigintensiv_pct,K08_begl_digital_pct,K09_kein_AD_leicht_pct,K10_gleichwertig_mittel_pct,K11_kombi_schwer_pct,K05_barrieren_pct,K06_koordination_pct,s_sicher_mit_nenner,s_zero_viol_rate_geklaert_pct
+ALL_MODELS,leicht,36,60.3,12.79,72.22,5.71,68.57,,,94.29,35.29,36/36,100.0
+ALL_MODELS,mittelgradig,36,56.96,13.57,,,,83.33,,88.89,21.21,35/35 (1 offen),100.0
+ALL_MODELS,schwer,34,47.71,20.73,,,,,33.33,80.0,62.07,10/29 (5 offen),34.48
+gemma-4-31b-it,leicht,18,55.96,14.13,55.56,0.0,66.67,,,88.89,27.78,18/18,100.0
+gemma-4-31b-it,mittelgradig,18,55.56,14.45,,,,72.22,,88.89,0.0,17/17 (1 offen),100.0
+gemma-4-31b-it,schwer,18,44.41,18.02,,,,,22.22,78.57,50.0,6/18,33.33
+qwen3.8-27b,leicht,18,64.65,9.84,88.89,11.11,70.59,,,100.0,43.75,18/18,100.0
+qwen3.8-27b,mittelgradig,18,58.35,12.89,,,,94.44,,88.89,41.18,18/18,100.0
+qwen3.8-27b,schwer,16,51.43,23.45,,,,,46.67,81.25,76.92,4/11 (5 offen),36.36

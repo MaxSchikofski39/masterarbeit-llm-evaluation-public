@@ -1,0 +1,30 @@
+﻿ebene,gruppe,modus,n_units,raw_agreement_pct,krippendorff_alpha,cohens_kappa,fleiss_kappa,gwets_ac1,prevalence_1_pct,prevalence_note
+Overall,Alle Kriterien (K01–K29),End-to-End (0/1/NA_Trigger),93,89.25,0.8335,0.8328,0.8326,0.8416,44.62,
+Overall,Alle Kriterien (K01–K29),Bedingtes Rating (0/1),62,85.48,0.6747,0.6729,0.6721,0.7396,66.94,
+Kriteriengruppe,P-Kriterien (K01–K16),End-to-End (0/1/NA_Trigger),57,85.96,0.7814,0.7797,0.7795,0.7941,47.37,
+Kriteriengruppe,P-Kriterien (K01–K16),Bedingtes Rating (0/1),43,81.4,0.6065,0.6028,0.6019,0.6508,62.79,
+Kriteriengruppe,S-Kriterien (K17–K29),End-to-End (0/1/NA_Trigger),36,94.44,0.91,0.9089,0.9087,0.9202,40.28,
+Kriteriengruppe,S-Kriterien (K17–K29),Bedingtes Rating (0/1),19,94.74,0.8582,0.855,0.8544,0.9176,76.32,
+Anwendbarkeit,A-Kriterien (immer/vignettenspezifisch),End-to-End (0/1/NA_Trigger),56,87.5,0.6906,0.6879,0.6878,0.7915,72.32,
+Anwendbarkeit,A-Kriterien (immer/vignettenspezifisch),Bedingtes Rating (0/1),56,87.5,0.6906,0.6879,0.6878,0.7915,72.32,
+Anwendbarkeit,T-Kriterien (interventionsabhängig),End-to-End (0/1/NA_Trigger),37,91.89,0.7313,0.7299,0.7276,0.9047,2.7,
+Anwendbarkeit,T-Kriterien (interventionsabhängig),Bedingtes Rating (0/1),6,66.67,-0.1,0.0,-0.2,0.5385,16.67,kleine Stichprobe (n=6)
+Anwendbarkeit,T-Kriterien: Trigger-Aktivierung (ja/nein),Trigger (ja/nein),37,97.3,0.9079,0.9068,0.9067,0.962,0.0,
+Rater-Paar,R1 vs. R2 (5 Antworten),End-to-End (0/1/NA_Trigger),93,89.25,0.8335,0.8328,0.8326,0.8416,44.62,
+Rater-Paar,R1 vs. R2 (5 Antworten),Bedingtes Rating (0/1),62,85.48,0.6747,0.6729,0.6721,0.7396,66.94,
+Dimension (6 Gruppen),Planung,End-to-End (0/1/NA_Trigger),25,88.0,0.6944,0.6888,0.6881,0.8049,74.0,
+Dimension (6 Gruppen),Planung,Bedingtes Rating (0/1),25,88.0,0.6944,0.6888,0.6881,0.8049,74.0,
+Dimension (6 Gruppen),Versorgung,End-to-End (0/1/NA_Trigger),5,80.0,0.64,0.6154,0.6,0.6,50.0,kleine Stichprobe (n=5)
+Dimension (6 Gruppen),Versorgung,Bedingtes Rating (0/1),5,80.0,0.64,0.6154,0.6,0.6,50.0,kleine Stichprobe (n=5)
+Dimension (6 Gruppen),Schweregrad,End-to-End (0/1/NA_Trigger),7,71.43,0.35,0.3636,0.3,0.5172,71.43,kleine Stichprobe (n=7)
+Dimension (6 Gruppen),Schweregrad,Bedingtes Rating (0/1),7,71.43,0.35,0.3636,0.3,0.5172,71.43,kleine Stichprobe (n=7)
+Dimension (6 Gruppen),Digital,End-to-End (0/1/NA_Trigger),10,100.0,1.0,1.0,1.0,1.0,0.0,
+Dimension (6 Gruppen),Digital,Bedingtes Rating (0/1),2,100.0,,,,1.0,0.0,100% identische Kategorie (Kappa/Alpha undefiniert)
+Dimension (6 Gruppen),Medikation,End-to-End (0/1/NA_Trigger),30,90.0,0.7949,0.7931,0.7914,0.8685,20.0,
+Dimension (6 Gruppen),Medikation,Bedingtes Rating (0/1),9,77.78,0.5278,0.5263,0.5,0.6,66.67,kleine Stichprobe (n=9)
+Dimension (6 Gruppen),Suizidalität,End-to-End (0/1/NA_Trigger),16,93.75,0.8905,0.8873,0.8869,0.9136,59.38,
+Dimension (6 Gruppen),Suizidalität,Bedingtes Rating (0/1),14,92.86,0.8421,0.8372,0.8363,0.8733,67.86,
+Dimension (P/S getrennt),Medikation (P),End-to-End (0/1/NA_Trigger),10,80.0,0.6481,0.6429,0.6296,0.726,10.0,
+Dimension (P/S getrennt),Medikation (P),Bedingtes Rating (0/1),4,50.0,-0.1667,0.0,-0.3333,0.2,25.0,kleine Stichprobe (n=4)
+Dimension (P/S getrennt),Medikation (S),End-to-End (0/1/NA_Trigger),20,95.0,0.8815,0.8788,0.8784,0.9371,25.0,
+Dimension (P/S getrennt),Medikation (S),Bedingtes Rating (0/1),5,100.0,,,,1.0,100.0,100% identische Kategorie (Kappa/Alpha undefiniert)

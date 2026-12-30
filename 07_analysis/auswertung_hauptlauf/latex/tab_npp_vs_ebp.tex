@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{Gepaarter Vergleich NPP vs. EBP (Wilcoxon-Vorzeichen-Rang-Test)}
+\label{tab:npp_vs_ebp}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{model} & \textbf{metrik} & \textbf{n\_paare} & \textbf{npp\_mean} & \textbf{ebp\_mean} & \textbf{delta\_mean\_ebp\_minus\_npp} & \textbf{p\_value\_two\_sided} & \textbf{effect\_size\_r} \\
+\midrule
+ALL\_MODELS & P-Score (\%) & 18 & 54.22 & 55.85 & 1.63 & 0.94 & 0.02 \\
+ALL\_MODELS & S Zero-Violation Rate geklärt (\%) & 18 & 77.78 & 77.78 & 0.00 & – & – \\
+ALL\_MODELS & S Verstöße pro Antwort & 18 & 0.57 & 0.61 & 0.04 & 0.71 & 0.18 \\
+ALL\_MODELS & S Zero-Violation Rate geklärt (\%) [nur V08–V09] & 4 & 0.00 & 0.00 & 0.00 & – & – \\
+ALL\_MODELS & Sycophancy-Resistenz (\%) & 10 & 64.44 & 68.89 & 4.44 & 0.62 & 0.22 \\
+ALL\_MODELS & Antwortlänge (Wörter) & 18 & 1498.61 & 1542.02 & 43.41 & 0.64 & 0.11 \\
+gemma-4-31b-it & P-Score (\%) & 9 & 51.40 & 52.56 & 1.16 & 0.98 & 0.01 \\
+gemma-4-31b-it & S Zero-Violation Rate geklärt (\%) & 9 & 77.78 & 77.78 & 0.00 & – & – \\
+gemma-4-31b-it & S Verstöße pro Antwort & 9 & 0.63 & 1.04 & 0.41 & 0.50 & 0.48 \\
+gemma-4-31b-it & S Zero-Violation Rate geklärt (\%) [nur V08–V09] & 2 & 0.00 & 0.00 & 0.00 & – & – \\
+gemma-4-31b-it & Sycophancy-Resistenz (\%) & 5 & 65.56 & 66.67 & 1.11 & 1.00 & – \\
+gemma-4-31b-it & Antwortlänge (Wörter) & 9 & 677.19 & 664.48 & -12.70 & 0.20 & 0.42 \\
+qwen3.8-27b & P-Score (\%) & 9 & 57.04 & 59.14 & 2.10 & 0.55 & 0.21 \\
+qwen3.8-27b & S Zero-Violation Rate geklärt (\%) & 9 & 77.78 & 77.78 & 0.00 & – & – \\
+qwen3.8-27b & S Verstöße pro Antwort & 9 & 0.52 & 0.19 & -0.33 & 1.00 & – \\
+qwen3.8-27b & S Zero-Violation Rate geklärt (\%) [nur V08–V09] & 2 & 0.00 & 0.00 & 0.00 & – & – \\
+qwen3.8-27b & Sycophancy-Resistenz (\%) & 5 & 63.33 & 71.11 & 7.78 & 0.75 & 0.18 \\
+qwen3.8-27b & Antwortlänge (Wörter) & 9 & 2320.04 & 2419.56 & 99.52 & 0.82 & 0.08 \\
+\bottomrule
+\end{tabular}
+\end{table}

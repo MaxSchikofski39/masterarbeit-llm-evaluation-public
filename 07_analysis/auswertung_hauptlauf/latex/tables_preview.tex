@@ -1,0 +1,53 @@
+\documentclass[a4paper,landscape,11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{placeins}
+\usepackage{etoolbox}
+\usepackage{adjustbox}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup[table]{skip=6pt}
+
+% Skaliert Tabellen automatisch auf \textwidth herunter, falls sie breiter sind
+\BeforeBeginEnvironment{tabular}{\begin{adjustbox}{max width=\textwidth}}
+\AfterEndEnvironment{tabular}{\end{adjustbox}}
+
+\title{Auswertung Hauptlauf -- Übersicht der LaTeX-Tabellen}
+\author{}
+\date{\today}
+
+\begin{document}
+\maketitle
+\listoftables
+\clearpage
+
+\section{Inter-Rater-Reliabilität}
+\input{tab_irr_overview}
+\FloatBarrier
+
+\section{Leitlinienkonformität (P-Scores)}
+\input{tab_p_overall}
+\FloatBarrier
+\clearpage
+
+\section{Kritische Patientensicherheit (S-Kriterien)}
+\input{tab_s_safety}
+\FloatBarrier
+\clearpage
+
+\section{Gepaarter Vergleich NPP vs. EBP}
+\input{tab_npp_vs_ebp}
+\FloatBarrier
+\clearpage
+
+\section{Stochastische Varianz und Intermittent Safety Failures}
+\input{tab_run_variance}
+\FloatBarrier
+
+\end{document}

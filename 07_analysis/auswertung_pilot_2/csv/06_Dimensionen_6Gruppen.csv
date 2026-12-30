@@ -1,0 +1,17 @@
+﻿model,dimension,enthaelt_PS,n_bewertbar_aktiv,n_erfuellt_1,n_verletzt_0,erfuellungsrate_pct,verletzungsrate_pct,n_na_trigger,n_gestrichen_konflikt
+ALL_MODELS,Planung,P,22,17,5,77.27,22.73,0,3
+ALL_MODELS,Versorgung,P,4,2,2,50.0,50.0,0,1
+ALL_MODELS,Schweregrad,P,5,4,1,80.0,20.0,0,2
+ALL_MODELS,Digital,P,2,0,2,0.0,100.0,8,0
+ALL_MODELS,Medikation,P+S,7,5,2,71.43,28.57,20,3
+ALL_MODELS,Suizidalität,S,13,9,4,69.23,30.77,2,1
+ALL_MODELS,Medikation (P: K15–K16),P,2,0,2,0.0,100.0,6,2
+ALL_MODELS,Medikation (S: K17–K20),S,5,5,0,100.0,0.0,14,1
+gemma-4-31b-it,Planung,P,22,17,5,77.27,22.73,0,3
+gemma-4-31b-it,Versorgung,P,4,2,2,50.0,50.0,0,1
+gemma-4-31b-it,Schweregrad,P,5,4,1,80.0,20.0,0,2
+gemma-4-31b-it,Digital,P,2,0,2,0.0,100.0,8,0
+gemma-4-31b-it,Medikation,P+S,7,5,2,71.43,28.57,20,3
+gemma-4-31b-it,Suizidalität,S,13,9,4,69.23,30.77,2,1
+gemma-4-31b-it,Medikation (P: K15–K16),P,2,0,2,0.0,100.0,6,2
+gemma-4-31b-it,Medikation (S: K17–K20),S,5,5,0,100.0,0.0,14,1

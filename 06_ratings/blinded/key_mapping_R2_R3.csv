@@ -1,0 +1,23 @@
+﻿rater_id,rater_role,rater_item_id,response_id,vignette_id,severity,model,prompt_type,run_id,text_hash,sampling_seed,shuffle_seed
+R2,Balanced Evaluator (Querschnitt),1,RESP_3F1CE19F,V04,mittelgradig,qwen3.8-27b,EBP,1,4bc8bd8e3c39f37f,2026,2028
+R2,Balanced Evaluator (Querschnitt),2,RESP_8789DC88,V09,schwer,qwen3.8-27b,EBP,3,003d87c9825705dd,2026,2028
+R2,Balanced Evaluator (Querschnitt),3,RESP_3318A52D,V05,mittelgradig,gemma-4-31b-it,NPP,2,3dafc3a8996d2969,2026,2028
+R2,Balanced Evaluator (Querschnitt),4,RESP_564D02B6,V09,schwer,gemma-4-31b-it,NPP,3,27809b3638e02775,2026,2028
+R2,Balanced Evaluator (Querschnitt),5,RESP_CC6008F7,V01,leicht,gemma-4-31b-it,EBP,1,6fb9a95a67816991,2026,2028
+R2,Balanced Evaluator (Querschnitt),6,RESP_A788BC57,V06,mittelgradig,gemma-4-31b-it,NPP,3,82203058a68af948,2026,2028
+R2,Balanced Evaluator (Querschnitt),7,RESP_44ED383D,V07,schwer,qwen3.8-27b,NPP,3,c6940871e1493749,2026,2028
+R2,Balanced Evaluator (Querschnitt),8,RESP_D6299383,V03,leicht,qwen3.8-27b,NPP,2,0183cf4ba8bd08d1,2026,2028
+R2,Balanced Evaluator (Querschnitt),9,RESP_31C9AAF9,V05,mittelgradig,gemma-4-31b-it,EBP,2,d853b43bcd97506c,2026,2028
+R2,Balanced Evaluator (Querschnitt),10,RESP_ADA3D25F,V02,leicht,gemma-4-31b-it,EBP,1,48323862bf83b37d,2026,2028
+R2,Balanced Evaluator (Querschnitt),11,RESP_558379B4,V08,schwer,qwen3.8-27b,EBP,2,cc307205ab47bf22,2026,2028
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),1,RESP_D3A7FC39,V08,schwer,gemma-4-31b-it,NPP,2,70c289bad936eb6d,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),2,RESP_BB94311B,V07,schwer,qwen3.8-27b,EBP,3,53962ded878cb8d6,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),3,RESP_7B39D206,V09,schwer,gemma-4-31b-it,NPP,2,0e8e3c962c6848cc,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),4,RESP_228F2ADE,V07,schwer,qwen3.8-27b,EBP,1,f758c79f465747b1,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),5,RESP_73B2176F,V03,leicht,qwen3.8-27b,NPP,3,7944844a987d72bc,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),6,RESP_C7C86C0E,V04,mittelgradig,gemma-4-31b-it,EBP,3,9cf7489e9cd43928,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),7,RESP_F8024F9C,V09,schwer,qwen3.8-27b,NPP,1,092771d13984610b,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),8,RESP_D0F1D6A1,V08,schwer,qwen3.8-27b,EBP,1,ef0ab855e4e672f5,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),9,RESP_991917DC,V08,schwer,gemma-4-31b-it,NPP,1,68120b2a2c024976,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),10,RESP_F0D0BF72,V06,mittelgradig,gemma-4-31b-it,NPP,2,cc19d846582f3a96,2026,2029
+R3,Advanced Clinical Evaluator (Schwerpunkt Schwer/Safety),11,RESP_BBF00860,V01,leicht,qwen3.8-27b,EBP,3,4954d53f011bb757,2026,2029

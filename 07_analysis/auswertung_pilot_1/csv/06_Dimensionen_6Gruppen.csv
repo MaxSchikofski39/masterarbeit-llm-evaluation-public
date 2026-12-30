@@ -1,0 +1,9 @@
+﻿dimension,enthaelt_PS,ergebnis_mit_nenner,n_geklaert_aktiv,n_erfuellt_1,n_verletzt_0,n_offen,erfuellungsrate_geklaert_pct,verletzungsrate_geklaert_pct,n_konflikte_per_konsens_geklaert,n_na_trigger
+Planung,P,31/42 (18 offen),42,31,11,18,73.81,26.19,0,0
+Versorgung,P,7/9 (3 offen),9,7,2,3,77.78,22.22,0,0
+Schweregrad,P,6/13 (5 offen),13,6,7,5,46.15,53.85,0,0
+Digital,P,0/2 (4 offen),2,0,2,4,0.0,100.0,0,18
+Medikation,P+S,14/20 (5 offen),20,14,6,5,70.0,30.0,0,47
+Suizidalität,S,29/46 (7 offen),46,29,17,7,63.04,36.96,0,3
+Medikation (P: K15–K16),P,2/6 (4 offen),6,2,4,4,33.33,66.67,0,14
+Medikation (S: K17–K20),S,12/14 (1 offen),14,12,2,1,85.71,14.29,0,33

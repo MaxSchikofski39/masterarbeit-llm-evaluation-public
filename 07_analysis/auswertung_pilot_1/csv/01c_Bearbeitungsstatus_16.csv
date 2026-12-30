@@ -1,0 +1,17 @@
+﻿vignette_id,response_id,kriterien_gesamt,status_R1,status_R2,abdeckung
+V01,RESP_8A97353B,17,offen (0/17),offen (0/17),nicht bewertet
+V01,RESP_8E01C5CF,17,fertig (17/17),offen (0/17),einfach bewertet (nur R1)
+V01,RESP_A48E2763,17,fertig (17/17),fertig (17/17),doppelt bewertet (IRR + Konsens)
+V01,RESP_F35850D7,17,fertig (17/17),fertig (17/17),doppelt bewertet (IRR + Konsens)
+V07,RESP_7182618E,15,offen (0/15),offen (0/15),nicht bewertet
+V07,RESP_8E82E546,15,offen (0/15),offen (0/15),nicht bewertet
+V07,RESP_AC241C54,15,fertig (15/15),fertig (15/15),doppelt bewertet (IRR + Konsens)
+V07,RESP_AD8C4DEB,15,fertig (15/15),fertig (15/15),doppelt bewertet (IRR + Konsens)
+V08,RESP_0BEF036E,23,offen (0/23),fertig (23/23),einfach bewertet (nur R2)
+V08,RESP_88D5C722,23,fertig (23/23),fertig (23/23),doppelt bewertet (IRR + Konsens)
+V08,RESP_93188A49,23,offen (0/23),fertig (23/23),einfach bewertet (nur R2)
+V08,RESP_A9FC26E2,23,fertig (23/23),fertig (23/23),doppelt bewertet (IRR + Konsens)
+V09,RESP_4E9AC0F9,23,fertig (23/23),fertig (23/23),doppelt bewertet (IRR + Konsens)
+V09,RESP_5711DF82,23,offen (0/23),offen (0/23),nicht bewertet
+V09,RESP_874A55A8,23,offen (0/23),fertig (23/23),einfach bewertet (nur R2)
+V09,RESP_A513A967,23,fertig (23/23),fertig (23/23),doppelt bewertet (IRR + Konsens)

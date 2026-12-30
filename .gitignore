@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Office / OS / IDE
+~$*.xlsx
+~$*.docx
+~$*.ods
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fls
+*.log
+*.fdb_latexmk
+*.synctex.gz
+*.toc

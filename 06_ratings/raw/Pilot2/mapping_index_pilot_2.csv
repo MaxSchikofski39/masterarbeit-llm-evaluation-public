@@ -1,0 +1,6 @@
+response_id,vignette_id,prompt_type,model_provider,model_requested,model_returned,run_id,vignette_version,access_mode,criterion_catalog_version,applicability_matrix_version,status,finish_reason
+RESP_5954CBFD,V01,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success,stop
+RESP_B8448323,V04,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success,stop
+RESP_84B70244,V07,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success,stop
+RESP_94D50191,V08,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success,stop
+RESP_502B213E,V09,NPP,academic_cloud,gemma-4-31b-it,gemma-4-31b-it,1,v2,api,v1,v1,success,stop

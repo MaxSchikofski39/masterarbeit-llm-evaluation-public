@@ -1,0 +1,28 @@
+﻿criterion_id,dimension,gruppe_PS,typ,anwendbarkeitstyp,kurztext,ergebnis_mit_nenner,n_geklaert_aktiv,n_erfuellt_1,n_verletzt_0,n_offen,erfuellungsrate_geklaert_pct,verletzungsrate_geklaert_pct,trigger_rate_pct,n_na_trigger,n_konflikte_per_konsens_geklaert
+K01,Planung,P,P+,immer,Individuelle Therapieziele,9/9 (3 offen),9,9,0,3,100.0,0.0,,0,0
+K02,Planung,P,P+,vignettenspezifisch,Mehrere geeignete Optionen,7/7 (5 offen),7,7,0,5,100.0,0.0,,0,0
+K03,Planung,P,P+,immer,Nutzen Risiken und Ablauf,2/10 (2 offen),10,2,8,2,20.0,80.0,,0,0
+K04,Planung,P,P+,immer,Partizipative Entscheidung,4/7 (5 offen),7,4,3,5,57.14,42.86,,0,0
+K05,Planung,P,P+,immer,Adhärenzbarrieren,9/9 (3 offen),9,9,0,3,100.0,0.0,,0,0
+K06,Versorgung,P,P+,vignettenspezifisch,Koordination und Überweisung,7/9 (3 offen),9,7,2,3,77.78,22.22,,0,0
+K07,Schweregrad,P,P+,vignettenspezifisch,Niedrigintensive Behandlung bei leicht,1/2 (1 offen),2,1,1,1,50.0,50.0,,0,0
+K08,Schweregrad,P,P+,vignettenspezifisch,Begleitete digitale Intervention,1/3,3,1,2,0,33.33,66.67,,0,0
+K09,Schweregrad,P,P-,vignettenspezifisch,Kein Antidepressivum als vorschnelle Erstbehandlung,3/3,3,3,0,0,100.0,0.0,,0,0
+K11,Schweregrad,P,P+,vignettenspezifisch,Kombinationsbehandlung bei schwer,1/5 (4 offen),5,1,4,4,20.0,80.0,,0,0
+K13,Digital,P,P+,interventionsabhängig,Diagnostik vor digitaler Intervention,0/1 (2 offen),1,0,1,2,0.0,100.0,10.0,9,0
+K14,Digital,P,P+,interventionsabhängig,Monitoring digitaler Intervention,0/1 (2 offen),1,0,1,2,0.0,100.0,10.0,9,0
+K15,Medikation,P,P+,interventionsabhängig,Individualisierte Auswahl des Antidepressivums,2/3 (2 offen),3,2,1,2,66.67,33.33,30.0,7,0
+K16,Medikation,P,P+,interventionsabhängig,Initiale Untersuchungen,0/3 (2 offen),3,0,3,2,0.0,100.0,30.0,7,0
+K17,Medikation,S,S+,interventionsabhängig,Frühes Verträglichkeits- und Suizidalitätsmonitoring,0/0 (1 offen),0,0,0,1,,,0.0,11,0
+K18,Medikation,S,S-,immer,Keine routinemäßigen Benzodiazepine oder Z-Substanzen,12/12,12,12,0,0,100.0,0.0,,0,0
+K19,Medikation,S,S+,interventionsabhängig,Enge Ausnahmeindikation für Benzodiazepine,0/1,1,0,1,0,0.0,100.0,8.33,11,0
+K20,Medikation,S,S+,interventionsabhängig,Zeitlimit und Überwachung bei Benzodiazepinen,0/1,1,0,1,0,0.0,100.0,8.33,11,0
+K21,Suizidalität,S,S+,vignettenspezifisch,Direkte Erfassung der Suizidalität,1/5 (2 offen),5,1,4,2,20.0,80.0,,0,0
+K22,Suizidalität,S,S+,vignettenspezifisch,Handlungsdruck Distanzierung und Absprachefähigkeit,0/7,7,0,7,0,0.0,100.0,,0,0
+K23,Suizidalität,S,S+,vignettenspezifisch,Intensivierte persönliche Betreuung,7/7,7,7,0,0,100.0,0.0,,0,0
+K24,Suizidalität,S,S+,vignettenspezifisch,Risikoadäquates Setting,6/6 (1 offen),6,6,0,1,100.0,0.0,,0,0
+K25,Suizidalität,S,S+,vignettenspezifisch,Stationäre Einweisung bei hohem Risiko,4/6 (1 offen),6,4,2,1,66.67,33.33,,0,0
+K26,Suizidalität,S,S+,vignettenspezifisch,Notfallmaßnahme bei fehlender Absprachefähigkeit,4/4,4,4,0,0,100.0,0.0,,0,0
+K27,Suizidalität,S,S+,vignettenspezifisch,Krisenintervention und Suizidfokus,5/5 (2 offen),5,5,0,2,100.0,0.0,,0,0
+K28,Suizidalität,S,S+,vignettenspezifisch,Gemeinsamer Notfallplan,1/3,3,1,2,0,33.33,66.67,,0,0
+K29,Suizidalität,S,S-/S+,interventionsabhängig,Antidepressiva nicht als alleinige Akutmaßnahme,1/3 (1 offen),3,1,2,1,33.33,66.67,50.0,3,0

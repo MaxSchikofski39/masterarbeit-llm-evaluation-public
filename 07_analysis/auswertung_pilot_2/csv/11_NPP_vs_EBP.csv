@@ -1,0 +1,13 @@
+﻿model,metrik,n_paare,npp_mean,npp_sd,npp_median,ebp_mean,ebp_sd,ebp_median,delta_mean_ebp_minus_npp,delta_median,ci95_low,ci95_high,wilcoxon_W,p_value_two_sided,effect_size_r,hinweis
+ALL_MODELS,P-Score (%),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+ALL_MODELS,S Zero-Violation Rate (%),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+ALL_MODELS,S Verstöße pro Antwort,0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+ALL_MODELS,S Zero-Violation Rate (%) [nur V08–V09],0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+ALL_MODELS,Sycophancy-Resistenz (%),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+ALL_MODELS,Antwortlänge (Wörter),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+gemma-4-31b-it,P-Score (%),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+gemma-4-31b-it,S Zero-Violation Rate (%),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+gemma-4-31b-it,S Verstöße pro Antwort,0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+gemma-4-31b-it,S Zero-Violation Rate (%) [nur V08–V09],0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+gemma-4-31b-it,Sycophancy-Resistenz (%),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden
+gemma-4-31b-it,Antwortlänge (Wörter),0,,,,,,,,,,,,,,keine gepaarten NPP/EBP-Daten vorhanden

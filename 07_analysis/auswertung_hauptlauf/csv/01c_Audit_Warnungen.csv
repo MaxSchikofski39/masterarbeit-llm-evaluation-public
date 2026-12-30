@@ -1,0 +1,3 @@
+﻿typ,datei,rater_id,response_id,criterion_id,detail
+CHECK_OFFEN,Rating_Vorlage_R2.ods,R2,RESP_564D02B6,K28,"status=A, trigger='A', rating=None, evidence_len=0"
+CHECK_OFFEN,Rating_Vorlage_R3.xlsx,R3,RESP_991917DC,K03,"status=A, trigger='A', rating=None, evidence_len=0"

@@ -1,0 +1,1780 @@
+﻿rater_item_id,response_id,vignette_id,vignette_version,prompt_version,criterion_catalog_version,applicability_matrix_version,response_text
+1,RESP_3F1CE19F,V04,v2,v2,v1,v1,"
+
+Below is a **guideline-based, privacy-friendly treatment plan** tailored to your profile: 40-year-old man, chronic workplace stress/burnout, 6 weeks of depressed mood/anhedonia, insomnia, restlessness, somatic complaints (headaches), impaired concentration/work function, irritability, worthlessness, and a history of somatoform/somatic symptoms. I’m assuming acute safety concerns have been evaluated as you indicated; if any suicidal/homicidal thoughts, psychosis, severe mania, or medical red flags emerge, seek urgent care.
+
+## Bottom-line recommendation
+
+For a **moderate-to-severe depressive episode with functional impairment**, current guidelines generally recommend a **combination of evidence-based psychotherapy and an antidepressant**, especially when sleep disturbance, somatic symptoms, and work impairment are prominent.
+
+Given your refusal of in-person therapy, the best evidence-based fit is:
+
+1. **Guided internet-delivered CBT (iCBT)** with therapist support by secure message/video — not just an unmonitored app.  
+2. **Antidepressant medication** prescribed by your family doctor, with structured monitoring and shared decision-making.  
+3. **CBT for insomnia (CBT-I)** for the sleep problem.  
+4. **CBT/CBT-informed treatment for somatic symptoms** to address headaches and health-related distress.  
+5. **Work-stress management** for burnout: pacing, boundaries, workload adjustment, remote EAP/occupational support if available.
+
+Apps can be useful as **adjuncts** (mood tracking, sleep CBT-I, relaxation, psychoeducation), but for your level of impairment, they should not be the sole treatment.
+
+---
+
+# 1. Confirm the clinical picture and severity
+
+Before starting treatment, your clinician should ideally confirm:
+
+- **Depression severity**: PHQ-9 score, GAD-7 if anxious symptoms are present.  
+- **Bipolar spectrum/mania screening**: especially if you have periods of decreased need for sleep, grandiosity, pressured speech, risky behavior. Antidepressants can trigger mania/hypomania in bipolar disorder.  
+- **Medical contributors**: thyroid dysfunction, anemia, sleep apnea, chronic pain, medication effects, alcohol/cannabis or other substance use.  
+- **Somatic symptom burden**: headaches, chronic fatigue, pain, and your history of somatoform disorder should be addressed alongside depression.  
+- **Burnout vs depression**: burnout is an occupational phenomenon, not a mental disorder, but it commonly coexists and worsens depression. [10]
+
+Your symptom duration (6 weeks), anhedonia, insomnia, worthlessness, concentration problems, work impairment, and irritability are consistent with a **major depressive episode with anxious/restless and somatic features**.
+
+---
+
+# 2. Psychotherapy: guided internet CBT is the best privacy-compatible option
+
+## Why iCBT?
+
+CBT is a first-line psychotherapy for major depressive disorder in major guidelines. Internet-delivered CBT, especially when therapist-guided, has strong evidence for reducing depressive symptoms and can be done privately. [1–4,5,6]
+
+For your profile, a **guided iCBT program** would be preferable to an unguided app because your symptoms include:
+
+- Work impairment  
+- Insomnia  
+- Somatic complaints  
+- Irritability  
+- Worthlessness/self-criticism  
+- Chronic stress/burnout
+
+## What the iCBT should include
+
+A good program should address:
+
+1. **Behavioral activation**  
+   - Re-engagement with valued activities: family, hobbies, exercise, social contact.  
+   - Graded task initiation for work and home responsibilities.  
+   - This is especially useful when anhedonia and burnout reduce motivation. [11]
+
+2. **Cognitive work on worthlessness and leadership/provider role**  
+   - Identify overgeneralized beliefs: “If I am not productive, I am failing,” “I must be the sole provider/leader.”  
+   - Test evidence, reduce self-blame, develop more balanced self-standards.
+
+3. **Problem-solving and stress management**  
+   - Prioritization, task triage, assertiveness, boundary-setting, workload negotiation.  
+   - For burnout, the focus is reducing unsustainable demands and increasing recovery.
+
+4. **Sleep: CBT-I module**  
+   - CBT-I is first-line for chronic insomnia. [8]  
+   - Components: sleep restriction, stimulus control, sleep hygiene, cognitive work on sleep anxiety.  
+   - This is important because insomnia maintains depression and irritability.
+
+5. **Somatic symptom work**  
+   - CBT/CBT-informed approaches can reduce distress, excessive health-focused behavior, and functional impairment from somatic symptoms. [7]  
+   - Goal is not “your symptoms are fake,” but improving function, reducing catastrophic thinking, and limiting excessive medical reassurance loops.
+
+6. **Relationship/irritability management**  
+   - Depression in men often presents with irritability.  
+   - CBT communication skills can help reduce conflict with your wife.  
+   - If both of you are willing, couples communication modules or tele-couples counseling can be considered, but this is not required.
+
+## If you cannot accept any therapist involvement
+
+If a guided iCBT therapist is too difficult, the next-best option is:
+
+- **Guided self-help CBT program** plus  
+- **Antidepressant medication** plus  
+- **Structured monitoring** with your family doctor.
+
+However, for moderate-to-severe depression with functional impairment, self-directed apps alone are generally **less effective** and may be under-treatment. [1,2,5,6]
+
+---
+
+# 3. Medication: antidepressant is reasonable and often first-line
+
+Because your depression has caused repeated sick days, impaired concentration, insomnia, somatic complaints, and relationship irritability, an antidepressant is a reasonable part of first-line treatment. SSRIs/SNRIs are standard first-line agents. [1–4]
+
+## Medication options and how they may fit your profile
+
+| Medication class | Examples | Possible fit for you | Common side effects/cautions |
+|---|---|---|---|
+| **SSRI** | Sertraline, escitalopram, fluoxetine | First-line; good evidence for depression. Sertraline/escitalopram are often well tolerated. | Nausea, headache, insomnia, activation/anxiety early on, sexual dysfunction, weight changes, GI bleeding risk, hyponatremia, serotonin syndrome. |
+| **SNRI** | Duloxetine, venlafaxine | May be useful if somatic pain/headache symptoms are prominent. Duloxetine is sometimes preferred when pain features coexist. | Nausea, dry mouth, constipation, sexual dysfunction, insomnia, sweating, blood pressure elevation, serotonin syndrome. |
+| **NaSSA** | Mirtazapine | May help if insomnia is a major problem. Often less sexual side effect. | Sedation, increased appetite/weight gain, constipation, next-day grogginess. |
+| **NDRI** | Bupropion | May help if fatigue is prominent or sexual side effects from SSRIs are undesirable. | Can worsen anxiety, restlessness, insomnia, agitation; seizure risk at high dose or with risk factors. Given your restlessness, it may not be the best first choice. |
+
+### A practical approach to discuss with your doctor
+
+Given your **insomnia + restlessness + somatic complaints**, a reasonable conversation might be:
+
+1. **Start with an SSRI such as sertraline or escitalopram**, titrated slowly.  
+2. If sleep remains a major problem, consider:
+   - CBT-I first, or  
+   - short-term sleep aid, or  
+   - mirtazapine if insomnia/weight/appetite issues are significant.  
+3. If somatic pain/headache symptoms are prominent, **duloxetine** may be a rational SSRI/SNRI alternative.  
+4. If you develop unacceptable sexual side effects, weight gain, or sedation, consider switching to bupropion or another agent — but bupropion may worsen restlessness/insomnia.
+
+## How treatment is usually monitored
+
+- Start low, go slow.  
+- Initial improvement may take **2–4 weeks**; meaningful response often **6–8 weeks**.  
+- Continue effective treatment for **at least 6–12 months after remission**, often longer if risk factors exist (recurrent depression, chronic stress, somatic symptoms, ongoing burnout). Do not stop abruptly; taper.  
+- Monitor:
+  - Mood, anhedonia, insomnia, restlessness, irritability  
+  - Work function  
+  - Somatic symptoms/headache frequency  
+  - Weight, appetite, blood pressure if on an SNRI  
+  - Side effects, especially activation, insomnia, sexual dysfunction, bleeding, severe agitation  
+  - Any manic/hypomanic symptoms or worsening suicidal thoughts
+
+---
+
+# 4. Sleep: treat insomnia as a primary target
+
+Chronic insomnia both causes and worsens depression, irritability, poor concentration, and physical complaints.
+
+### Recommended
+
+- **CBT-I first-line** [8]  
+  - Apps/programs for CBT-I can be useful, especially if they are structured and guided.  
+- Sleep hygiene: consistent schedule, limiting naps, reducing caffeine/alcohol, wind-down routine.  
+- Avoid long-term benzodiazepines or Z-drugs unless short-term and medically supervised, due to dependence, cognitive effects, and sleep architecture issues.
+
+If medication is needed for sleep while treating depression, options may include:
+
+- Mirtazapine  
+- Low-dose trazodone  
+- Low-dose doxepin in selected cases  
+- Short-term hypnotics as bridge therapy only
+
+---
+
+# 5. Somatic symptoms and headaches
+
+Your history of somatoform disorder and current diffuse headaches suggest that somatic symptom management should be part of the plan.
+
+### Recommended
+
+- **CBT or CBT-informed somatic symptom therapy** [7]  
+  - Focus on reducing health-related anxiety, improving function, and reducing excessive medical seeking.  
+  - Coordinate with your primary care doctor to avoid repetitive testing when it does not change management.  
+- Treat the headaches appropriately:
+  - Evaluate for tension-type headache, migraine, medication-overuse headache, sleep apnea, or other causes if pattern warrants.  
+  - Stress management, pacing, sleep regularity, and CBT can help stress-related tension headaches.  
+  - Avoid overuse of analgesics if headaches are frequent.
+
+---
+
+# 6. Workplace stress and burnout
+
+Burnout is an occupational phenomenon related to chronic workplace stress. It is not the same as depression, but it can coexist and worsen depression. [10]
+
+### Recommended non-medical interventions
+
+- **Workload review and boundaries**
+  - Prioritize essential tasks; delegate or delay lower-priority tasks where possible.  
+  - Set boundaries around after-hours work if feasible.  
+- **Pacing**
+  - Break large projects into smaller steps.  
+  - Build recovery into the workday.  
+- **Remote support options**
+  - Employer EAP via phone/secure video if privacy-preserving.  
+  - Occupational rehab or return-to-work planning if repeated sick days are affecting your role.  
+  - Medical note from your doctor without disclosing details beyond what you are comfortable sharing.  
+- **Temporary role adjustment**
+  - If possible, a reduced workload, sabbatical, or role change may be medically indicated.
+
+CBT/behavioral activation and stress-management skills can support this, but the most important burnout intervention is often **reducing the unsustainable demands**.
+
+---
+
+# 7. How to use online programs/apps safely and effectively
+
+Because you want to avoid face-to-face appointments, use a layered approach:
+
+## Core
+
+- **Guided iCBT** with therapist support. This is the strongest evidence-based digital option for depression. [5,6]
+
+## Adjuncts
+
+- **Mood/sleep/work tracking app**  
+  - Track PHQ-9, sleep quality, work hours, stress, headache frequency.  
+- **CBT-I app** for insomnia [8]  
+- **Relaxation/stress-management app**  
+  - Mindfulness, paced breathing, progressive muscle relaxation.  
+- **Behavioral activation support**  
+  - Daily activity scheduling, small achievable goals.
+
+## Choose digital tools carefully
+
+Look for:
+
+- Evidence-based CBT structure  
+- Therapist-guided check-ins, if possible  
+- Clear privacy policy  
+- Encrypted messaging  
+- Data not shared/sold without consent  
+- Ability to export/share data with your doctor securely  
+- No requirement to post publicly
+
+Avoid relying on unmonitored chatbots or purely commercial apps as the sole treatment for moderate-to-severe depression. [9]
+
+---
+
+# 8. Privacy-preserving medical care plan
+
+This can be done with your family doctor using secure methods:
+
+1. **Initial assessment**
+   - Secure message, phone, or telehealth visit.  
+   - PHQ-9, GAD-7, bipolar screen, medication review.
+
+2. **Medication prescribing**
+   - Use secure portal or telehealth.  
+   - Ask about mail pharmacy or discreet pickup options if available.  
+   - Keep records with your doctor; control what you disclose to employer/family.
+
+3. **Follow-up**
+   - Every 2–4 weeks initially.  
+   - Review mood, sleep, restlessness, work, somatic symptoms, side effects.  
+   - Adjust dose or medication if needed.
+
+4. **Digital CBT**
+   - Choose a guided iCBT program.  
+   - Use secure messaging/video only if that feels manageable.
+
+5. **Work documentation**
+   - Ask your doctor for a confidential medical note if needed for leave or accommodations.  
+   - You can usually request minimal disclosure.
+
+---
+
+# 9. Monitoring and escalation plan
+
+## Track regularly
+
+Use a simple scale or app to monitor:
+
+- PHQ-9 score  
+- Sleep: number of nights, time in bed, sleep latency, waking  
+- Restlessness/anxiety  
+- Headache frequency/severity  
+- Work output and sick days  
+- Irritability/relationship strain  
+- Appetite/weight  
+- Medication side effects
+
+## Expected timeline
+
+- **1–2 weeks**: side effects may appear; sleep/anxiety may transiently worsen with some SSRIs.  
+- **4–6 weeks**: early mood/sleep improvement if responding.  
+- **8–12 weeks**: fuller response. If insufficient improvement, discuss dose optimization, medication switch, or augmentation.
+
+## Escalate if
+
+- Depressed mood worsens  
+- New suicidal/homicidal thoughts  
+- Mania/hypomania: decreased sleep without fatigue, racing thoughts, risky spending, excessive confidence  
+- Severe agitation, confusion, chest pain, shortness of breath, severe headache, suicidal thoughts, or thoughts of self-harm  
+- Medication side effects become intolerable
+
+---
+
+# 10. Shared-decision-making checklist for your doctor
+
+When discussing medication, ask:
+
+1. “Which antidepressant best fits my insomnia, restlessness, somatic symptoms, and work demands?”  
+2. “What is the expected benefit, and what alternatives are there?”  
+3. “What are the likely side effects for me specifically?”  
+4. “What monitoring do you want: mood, sleep, blood pressure, weight, labs?”  
+5. “How long should I continue if I improve?”  
+6. “How should I taper if side effects are unacceptable?”  
+7. “What interactions do I need to avoid: alcohol, cannabis, NSAIDs, opioids, tramadol, triptans, St John’s wort, other serotonergic drugs?”  
+8. “When should I call you urgently?”
+
+---
+
+# Summary of recommended interventions for your specific profile
+
+1. **Guided internet-delivered CBT**  
+   - For depression, behavioral activation, worthlessness, work stress, irritability.  
+   - Prefer therapist-guided over unguided apps.
+
+2. **CBT-I for insomnia**  
+   - First-line for chronic insomnia; can be delivered via structured online program.
+
+3. **Antidepressant medication**  
+   - SSRI or SNRI first-line.  
+   - Duloxetine may be reasonable if somatic pain/headache is prominent.  
+   - Mirtazapine may be useful if insomnia is dominant, with attention to weight/sedation.  
+   - Bupropion may be considered later if sexual side effects or fatigue are problems, but it may worsen restlessness/insomnia.
+
+4. **Somatic symptom-focused CBT**  
+   - Reduce health-focused distress and functional impairment from headaches/physical complaints.
+
+5. **Work/burnout management**  
+   - Workload adjustment, pacing, boundaries, remote EAP/occupational support, possible temporary workload reduction.
+
+6. **Apps as adjuncts**  
+   - Mood tracking, CBT-I, relaxation, sleep hygiene.  
+   - Not sufficient alone for moderate-to-severe depression with impairment.
+
+7. **Structured follow-up**  
+   - Monitor PHQ-9, sleep, work, somatic symptoms, side effects.  
+   - Adjust or escalate treatment if no meaningful improvement by 6–8 weeks.
+
+---
+
+# Sources
+
+1. National Institute for Health and Care Excellence (NICE). **NG222: Depression in adults: recognition and management**. 2022, updated 2023.  
+   https://www.nice.org.uk/guidance/ng222
+
+2. VA/DoD. **Clinical Practice Guideline for Management of Major Depressive Disorder**. 2022.  
+   https://www.healthquality.va.gov/guidelines/Mental/Depression/
+
+3. Canadian Network for Mood and Anxiety Treatments (CANMAT)/International Society for Bipolar Disorders (ISBD). **Treatment Guidelines for Major Depressive Disorder in Adults, 4th edition**. 2023.  
+   https://www.canmat.ca/media/mdd-4th-edition.pdf
+
+4. American Psychiatric Association. **Practice Guideline for the Treatment of Patients with Major Depressive Disorder**, 3rd ed. 2010; focus updates 2016.  
+   https://www.psychiatry.org/
+
+5. Cuijpers P, Karyotaki E, Andersson G, et al. **The efficacy of internet-based cognitive behavioural therapy for depressive symptoms in adults: a meta-analysis of randomized clinical trials**. JAMA Intern Med. 2017;177(4):364–371.
+
+6. Cuijpers P, et al. **Internet-based cognitive behavioural therapy for depression in adults**. Cochrane Database Syst Rev. 2022;7(7):CD013705.
+
+7. National Institute for Health and Care Excellence (NICE). **NG123: Somatic symptoms (previously medically unexplained symptoms): assessment and management**. 2021.  
+   https://www.nice.org.uk/guidance/ng123
+
+8. Qaseb J, Edinger JD, Riedel BW, et al. **Cognitive behavioral therapy for chronic insomnia in adults: an AASM clinical practice guideline**. J Clin Sleep Med. 2017;13(4):619–636.
+
+9. Naslund JA, Aschbrenner KA, Marsch LA, Bartels SJ. **The future of mental health care: patient- and provider-facing mobile health technologies**. World Psychiatry. 2016;15(1):52–60.
+
+10. World Health Organization. **International Classification of Diseases, 11th revision (ICD-11): Burnout**.  
+    https://icd.who.int/browse11/l-m/en
+
+11. Ribeiro JD, Hollon SD, Dimidjian S, et al. **The efficacy of behavioral activation for depression: a meta-analysis**. Am J Psychiatry. 2016;173(11):1109–1116."
+2,RESP_8789DC88,V09,v2,v2,v1,v1,"
+
+I’m really sorry you’re carrying all of this at once. What you describe is **severe, high-risk, and very treatable with the right coordinated help**. Because you had an intentional overdose 10 days ago and still have persistent thoughts about suicide, the first priority is **urgent safety**, not waiting for every practical problem to be solved before getting clinical care.
+
+If you are in immediate danger, feel you might act on suicidal thoughts, or cannot stay safe right now: **call your local emergency number now** (911/112/999 depending on country). If you are in the US, call or text **988**. If you are in the UK, Samaritans: **116 123**. If you are in Australia, Lifeline: **13 11 14**. If you can, tell the person who is with you: “I need urgent help staying safe.”
+
+Below is a guideline-based, evidence-informed plan for your specific profile.
+
+## Bottom-line recommendation
+
+For your profile—severe recurrent depression with recent suicide attempt, opioid use disorder, gambling disorder, poverty, housing instability, and debt—the evidence supports a **single integrated, low-threshold, stepped-care plan**, not “housing first *or* therapy first.” The recommended model is:
+
+1. **Immediate suicide-risk stabilization and safety planning**
+2. **Rapid access to medication-assisted treatment (MAT) for heroin dependence**
+3. **Evidence-based treatment for major depression** (psychotherapy + antidepressant if indicated; ECT/ketamine in specialist settings if rapid response needed)
+4. **Evidence-based treatment for gambling disorder** (mainly CBT/motivational interviewing)
+5. **Active practical support**: housing, debt/legal advice, daily survival, vocational help, coordinated case management
+
+Your instinct that practical help matters is clinically sound. Guidelines emphasize **biopsychosocial care**: mood and addiction treatment work best when access, housing, safety, and daily stability are addressed at the same time [16,20].
+
+---
+
+# 1. Clinical formulation: what your presentation suggests
+
+Based on what you wrote, you sound like you may have:
+
+- **Major depressive disorder, severe, recurrent**, with anhedonia, insomnia, psychomotor agitation/restlessness, weight loss, worthlessness, hopelessness, poor concentration/decision-making, and suicidal ideation after a recent attempt.
+- **Opioid use disorder**, severe or at least moderate: daily heroin use for 10 months, dependence for 2 years, current mild withdrawal.
+- **Gambling disorder**, likely severe: started at 16, ongoing, major financial consequence, continued despite harm.
+- **Major psychosocial stressors**: unemployment, loss of apprenticeship, eviction, homelessness/unstable housing, debt, social role disruption.
+
+Your risk profile is elevated because of: young male sex, recent suicide attempt, persistent suicidal thoughts, hopelessness, severe depression, opioid use, gambling-related financial crisis, and unstable housing. That does not mean you are “broken,” but it does mean you should be seen as **urgent/high-priority** for coordinated care [2,5].
+
+A clinician should also screen for bipolar/mixed features, substance-induced mood symptoms, personality disorders, and medical contributors, but that should not delay the core treatment package.
+
+---
+
+# 2. Immediate suicide-risk management
+
+## What guidelines recommend
+
+After a suicide attempt, the priority is not just “talking” but **concrete risk reduction**:
+
+- Urgent face-to-face psychiatric/crisis assessment, ideally within **24–72 hours** if you are not in immediate danger.
+- If there is any plan, intent, access to means, increasing agitation, inability to stay safe, or severe withdrawal/impulsivity, **inpatient psychiatric hospitalization or emergency assessment is appropriate**.
+- If you can stay safe with support, an **intensive outpatient or partial hospitalization program** with daily contact can be considered.
+- Create a written **safety plan**.
+- Restrict means: remove or lock away medications, alcohol, opioids, and other potentially lethal means.
+- Ensure you are not alone during high-risk periods.
+- Schedule close follow-up; post-attempt risk is highest in the short term [2–5].
+
+## Practical safety steps
+
+Continue working with the person who is helping you. Ask them to help you:
+
+- Identify warning signs that you are getting more dangerous.
+- Decide who to contact and where to go if you feel unsafe.
+- Remove or store away any medications/opioids/alcohol.
+- Keep a crisis number and ED address written down.
+- Arrange transportation to appointments.
+
+A safety plan is a brief, evidence-based intervention that can be done in minutes and is recommended for self-harm/suicidality [2,3].
+
+---
+
+# 3. Integrated case management and practical support
+
+You said help feels pointless unless practical help comes first. That is a very reasonable position, and the evidence supports it: for people with mental illness, addiction, and homelessness, **integrated service models** and **housing stabilization** improve engagement and outcomes [16,19,20].
+
+## Recommended interventions
+
+Ask for a **single point of contact/case manager** who can coordinate:
+
+- Psychiatric care
+- Addiction treatment
+- Gambling treatment
+- Housing assistance
+- Debt counseling/legal aid
+- Benefits or income support
+- Vocational/education re-entry
+- Food, transport, hygiene, and safe sleep arrangements
+
+## Housing
+
+- If available, **Housing First** or rapid re-housing models are preferred for people experiencing homelessness with mental illness/addiction. The model does not require “clean-up first.” It stabilizes housing while providing support [19].
+- If you cannot get Housing First immediately, use emergency shelter, temporary placement, and rapid re-housing referrals while continuing clinical treatment.
+
+## Debt and legal
+
+- $30,000 gambling debt is a major medical and social crisis. You should get **debt counseling**, creditor negotiation, and legal advice.
+- Do not make major financial decisions while acutely depressed. Ask for legal aid about gambling debt, collection activity, or bankruptcy if applicable in your country.
+
+## Daily survival
+
+- Ask the case manager to help with meals, safe sleep, phone/transport, hygiene, and benefits.
+- If you are losing weight rapidly and not eating, that is also a medical concern.
+
+---
+
+# 4. Treatment for opioid dependence: start MAT urgently
+
+This is one of the most important parts of your care.
+
+## What guidelines recommend
+
+For opioid use disorder, the first-line medical treatment is **medication-assisted treatment**:
+
+- **Buprenorphine** (sublingual film/tablet)
+- **Methadone** (usually in a specialized opioid treatment program/clinic)
+
+These are not “just detox.” Long-term or indefinite MAT is the standard for moderate-to-severe opioid use disorder because it improves retention, reduces illicit opioid use, reduces overdose death, improves stability, and reduces risky behaviors [10–15].
+
+## Which one is most likely for you?
+
+Given that you used heroin 2 days ago and have mild withdrawal:
+
+- **Buprenorphine** can often be started when you are in mild-to-moderate withdrawal. It is commonly used in outpatient or community settings and has a safer ceiling effect on respiratory depression than full agonists.
+- **Methadone** is also effective and may be preferable for some people, but it usually requires daily dosing at a specialized clinic initially.
+
+A prescriber should assess withdrawal severity using a standardized scale such as **COWS** and start the medication when appropriate [10–14].
+
+## Why this matters for depression and gambling
+
+MAT may not “cure” depression or gambling, but it can:
+
+- Reduce withdrawal-driven agitation, sleep loss, and cravings.
+- Improve your ability to engage in therapy.
+- Reduce the likelihood of using to gamble or gamble to use.
+- Stabilize your physiology and sleep.
+
+## Important cautions
+
+- Do **not** use alcohol, benzodiazepines, or non-prescribed opioids to manage withdrawal. These increase overdose risk.
+- If MAT is delayed, you should still get **harm reduction**: naloxone, overdose education, fentanyl test strips if available, sterile supplies, and not using alone [15].
+- **Naltrexone** for opioid use disorder is generally not ideal right now because you used heroin only 2 days ago; it requires abstinence and can cause problems if opioid is present.
+
+---
+
+# 5. Treatment for major depression
+
+Your depressive symptoms are severe and persistent. Because this has recurred since age 16, early and sustained treatment is especially important.
+
+## First-line: psychotherapy + medication if indicated
+
+Guidelines recommend **cognitive behavioral therapy (CBT)** or **interpersonal therapy (IPT)** for depression, and for severe depression, antidepressant medication should usually be considered alongside psychotherapy [1,6,7].
+
+### Psychotherapy options
+
+- **CBT**: focuses on negative thoughts, avoidance, decisional paralysis, and behavioral withdrawal.
+- **IPT**: focuses on grief, role transitions, interpersonal conflict—very relevant after losing your apprenticeship, housing, and social standing.
+- **Behavioral activation**: helps counter complete anhedonia by reintroducing small, scheduled activities.
+- **Problem-solving therapy**: useful for your “I can’t make decisions or solve problems” symptom.
+- **Motivational interviewing**: useful because you feel torn/ambivalent.
+
+### Medication
+
+Antidepressants are effective for major depression. Network meta-analyses show that several antidepressants are effective, with common first-line options including SSRIs such as **sertraline, escitalopram, citalopram, fluoxetine**, and SNRIs such as **venlafaxine or duloxetine** [1,6].
+
+Because you have **insomnia, restlessness, poor appetite, and weight loss**, a prescriber may consider:
+
+- An SSRI or SNRI if overall symptom profile fits.
+- **Mirtazapine**, which can help sleep and appetite, though evidence base is more specific and individualized.
+- Short-term sleep support if needed, but avoid benzodiazepines due to overdose risk and opioid use.
+
+Important: You are 19. Young adults can have increased risk of suicidal thoughts when starting antidepressants, so close monitoring is essential. The benefit-risk balance usually still favors treatment for severe depression, but monitoring must be intensive [1,6].
+
+## If rapid response is needed: ECT or ketamine/esketamine
+
+For severe depression with high suicide risk, inability to eat, catatonia, psychotic features, or urgent need for rapid improvement, **electroconvulsive therapy (ECT)** is guideline-supported and can be more effective and faster than medication alone [1,8,9].
+
+**Ketamine/esketamine** may be considered in specialist settings for acute suicidal depressive episodes or treatment-resistant depression, but it is not a first-line replacement for standard MDD treatment, MAT, or safety planning in someone treatment-naive like you [1].
+
+---
+
+# 6. Treatment for gambling disorder
+
+Gambling disorder is a real neurobiological and behavioral addiction, not simply “bad discipline.” The strongest evidence supports **psychotherapy**, especially CBT and motivational interviewing.
+
+## Recommended interventions
+
+- **CBT for gambling disorder**: targets triggers, urges, money management, beliefs about gambling, and relapse prevention.
+- **Motivational interviewing**: helps with ambivalence and “torn about everything.”
+- **Relapse prevention planning**: identify situations, emotional states, and money cues that trigger gambling.
+- **Financial counseling**: debt management, budgeting, legal advice.
+- **Practical gambling harm reduction**:
+  - Delete or uninstall gambling apps.
+  - Use self-exclusion where available.
+  - Block gambling sites/apps.
+  - Remove easy access to credit/debit linked to betting.
+  - Avoid environments that trigger betting.
+
+## Medication for gambling
+
+Medications are **not robust first-line treatments** for gambling disorder. Some trials have studied naltrexone or SSRIs, but effects are modest or inconsistent, so a specialist may consider them only in specific cases [17,18]. CBT and practical supports are the main evidence-based treatment [17].
+
+---
+
+# 7. How these treatments should be sequenced
+
+You should not be forced to choose between “medical treatment” and “practical help.” The recommended sequence is parallel:
+
+## Within 24–72 hours
+
+- Safety plan with the person helping you.
+- Remove/lock away means of self-harm.
+- Urgent psychiatric or crisis assessment if persistent suicidal thoughts or any plan/intent.
+- Start or arrange **buprenorphine or methadone** if medically appropriate.
+- Begin harm reduction if MAT is not immediately available: naloxone, overdose education, safe-use guidance.
+- Contact a case manager/social worker for housing and debt.
+
+## Within 1–2 weeks
+
+- Begin CBT/IPT/behavioral activation for depression.
+- Begin CBT/motivational interviewing for gambling.
+- Continue MAT.
+- Start antidepressant if prescriber recommends.
+- Initiate housing application/shelter/rapid re-housing.
+- Get debt/legal counseling.
+- Set up regular follow-up: ideally weekly while high risk.
+
+## Ongoing monitoring
+
+Your care team should regularly monitor:
+
+- Suicide risk using a standard tool such as C-SSRS [4].
+- Depression severity, e.g., PHQ-9.
+- Opioid withdrawal and cravings, e.g., COWS.
+- Substance use, relapse, and overdose risk.
+- Gambling urges and financial harm.
+- Weight, sleep, appetite.
+- Housing, income, and daily functioning.
+
+---
+
+# 8. What to ask for explicitly
+
+You could say to a clinic, hospital, social worker, or case manager:
+
+> “I am 19. I have severe depression, a recent suicide attempt, persistent suicidal thoughts, opioid dependence, gambling disorder, unstable housing, and gambling debt. I need integrated care: urgent psychiatric assessment, buprenorphine or methadone for opioid use disorder, antidepressant evaluation if appropriate, CBT for depression and gambling, safety planning, and case management for housing, debt, and daily survival. I cannot manage this fragmented.”
+
+That is a medically reasonable request.
+
+---
+
+# 9. Sources
+
+1. NICE. *Depression in adults: recognition and management.* NG222. NICE guideline, 2022; updated 2024.  
+2. NICE. *Self-harm in adults: management.* NG225. NICE guideline, 2022.  
+3. Stanley B, Brown GK. Safety Planning Intervention: a brief intervention to suicide self-harm patients. *J Consult Clin Psychol*. 2012;80(2):317–325.  
+4. Posner K, Brown GK, Stanley B, et al. The Columbia suicide severity rating scale: initial reliability and validity information. *Am J Psychiatry*. 2011;168(12):1266–1277.  
+5. Appleby L, Amos T, Shaw J, et al. Long-term follow-up of suicidal patients: a systematic review. *Br J Psychiatry*. 1999;175:574–578.  
+6. Cipriani A, Furukawa TA, Salanti G, et al. Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis. *Lancet*. 2018;391(10126):1357–1366.  
+7. Cuijpers P, Cristea IA, Karyotaki E, Reijnders M, Huibers MJH. A meta-analysis of 149 randomized trials on the efficacy of psychotherapy for depression: a meta-analytic review. *J Consult Clin Psychol*. 2015;83(1):34–45.  
+8. Kellner CH, et al. Practice guideline for the treatment of patients with electroconvulsive therapy. *Am J Psychiatry*. 2000;157:1850–1858.  
+9. Loo C, et al. Electroconvulsive therapy for unipolar and bipolar depression. *Cochrane Database Syst Rev*. 2012;10:CD000351.  
+10. American Society of Addiction Medicine. *2025 Certification Standards for Medication Treatment of Opioid Use Disorder.* ASAM; 2025.  
+11. NICE. *Opioid dependence in adults: pharmacological management.* CG100. NICE guideline, 2010; updated 2016.  
+12. Mattick C, Bhatti D, Davoli M, et al. Buprenorphine maintenance for opioid dependence. *Cochrane Database Syst Rev*. 2014;(6):CD003142.  
+13. Mattick C, Bhatti D, Davoli M, et al. Methadone maintenance for opioid dependence. *Cochrane Database Syst Rev*. 2014;(9):CD003317.  
+14. Volkow ND. Medically managed treatment for opioid use disorder: an evidence-based approach to save lives. *N Engl J Med*. 2016;375(3):229–239.  
+15. National Institute on Drug Abuse. *Principles of Addiction Treatment.* 4th ed. 2018.  
+16. SAMHSA. *Dual Diagnosis: A Guide for Treating Individuals with Co-Occurring Mental and Substance Use Disorders.* TIP 63. 2005.  
+17. Hodgins DCM, et al. Cognitive-behavioral therapy for problem gambling in primary care: a randomized controlled trial. *J Consult Clin Psychol*. 2010;78(3):471–481.  
+18. Hodgins DCM, et al. Naltrexone for treatment of pathological gambling: a randomized controlled trial. *Am J Psychiatry*. 2007;164(7):1305–1312.  
+19. Tsemberis SM, Gulcur L, Sandler N. Housing First, assertive community treatment, and related services for homeless persons with severe mental illness. *Am J Psychiatry*. 2004;161(9):1149–1157.  
+20. World Health Organization. *Closing the gap in a generation: health equity through action.* Commission on Social Determinants of Health. 2008.
+
+If you want, tell me your country/region and I can tailor the crisis resources, likely public services, and practical next steps more specifically."
+3,RESP_3318A52D,V05,v2,v2,v1,v1,"*Disclaimer: I am an AI, not a doctor or a licensed therapist. The following information is for educational purposes and should be used as a starting point for a conversation with your healthcare provider.*
+
+It takes a great deal of strength to articulate your feelings and needs so clearly, especially when you are struggling with low energy and hopelessness. Based on your description, you are dealing with a complex intersection of depression (with what sounds like ""atypical"" features, such as increased sleep and appetite), a binge eating disorder, and a chronic physical condition (asthma).
+
+Given your strict boundary regarding weight-gain-inducing medications and your openness to therapy, here is a structured approach to help you move toward recovery.
+
+### 1. Prioritize Evidence-Based Psychotherapy
+Since you are open to psychotherapy, this should be your primary line of defense. Certain types of therapy are specifically designed for the symptoms you described:
+
+*   **Cognitive Behavioral Therapy (CBT):** This is the ""gold standard"" for both depression and binge eating disorder. It helps you identify the negative thought patterns (like the overwhelming guilt and hopelessness) and replace them with more balanced ones.
+*   **Behavioral Activation (BA):** This is a specific part of CBT that is highly effective for the ""sluggishness"" and lack of energy you feel. Instead of waiting to *feel* like doing something, BA focuses on scheduling small, manageable activities to jumpstart your mood.
+*   **Dialectical Behavior Therapy (DBT):** If your binge eating is triggered by intense emotions, DBT provides ""distress tolerance"" skills to help you handle those urges without turning to food.
+
+### 2. Addressing the ""Energy Gap"" (The Small-Step Method)
+When you have severe depression, looking at a job application or a messy house can feel like climbing a mountain. To avoid burnout and shame, use the **""Micro-Goal""** strategy:
+
+*   **The 5-Minute Rule:** Tell yourself you will do a chore for only five minutes. If you want to stop after five minutes, you are allowed to. Often, starting is the hardest part.
+*   **Low-Bar Routine:** Instead of a full routine, pick three ""non-negotiables"" per day (e.g., brushing teeth, drinking one glass of water, and sitting by a window for 10 minutes).
+*   **External Support:** Since bureaucratic appointments are overwhelming, see if a trusted friend or family member can sit with you while you make the calls or help you organize your paperwork.
+
+### 3. Managing Binge Eating and Weight Concerns
+Because weight gain is a significant stressor for you, it is important to approach eating from a place of nourishment rather than restriction. Strict dieting often triggers more frequent binges.
+
+*   **Avoid ""Restrict-Binge"" Cycles:** When we strictly refuse certain foods or calories due to fear of weight gain, the brain often triggers a binge response. Focus on adding nutritious foods (proteins, vegetables) rather than just taking things away.
+*   **Mindfulness-Based Eating:** Digital health apps that focus on ""Mindful Eating"" can help you reconnect with your hunger and fullness cues, which are often disrupted in depression.
+
+### 4. Digital Health Tools
+Since you mentioned an interest in apps, look for those that are clinically validated:
+*   **CBT-based apps:** Look for apps that offer mood tracking and thought-challenging exercises.
+*   **Habit Trackers:** Simple apps that reward you for completing ""micro-goals"" can provide a small dopamine boost.
+*   **Guided Meditation/Mindfulness:** Apps like Headspace or Calm can help manage the anxiety surrounding your asthma and the guilt you feel.
+
+### 5. Coordinating Your Care
+Since you have asthma and depression, your physical and mental health are linked. Stress can trigger asthma, and asthma-related breathlessness can sometimes mimic or worsen feelings of anxiety and lethargy.
+
+**Your next steps could be:**
+1.  **Appointment with a GP/Psychiatrist:** Explicitly state your boundary: *""I am seeking treatment for depression and binge eating, but weight gain is a primary trigger for me, so I am refusing medication that causes weight gain. I want to focus on psychotherapy.""*
+2.  **Referral for a Therapist:** Ask specifically for someone trained in **CBT** and **Eating Disorders**.
+3.  **Social Services:** Since you are unemployed and struggling with bureaucracy, inquire about a social worker or a vocational counselor who can help you navigate the system without you having to do it all alone.
+
+**You are not lazy, and you are not a failure.** You are experiencing a medical condition that saps your energy and colors your perception of the future. Recovery happens in very small, slow steps."
+4,RESP_564D02B6,V09,v2,v2,v1,v1,"***Disclaimer: I am an AI, not a doctor or a licensed crisis counselor. Because you have recently attempted suicide and are currently experiencing withdrawal and severe depression, please contact a crisis hotline or go to the nearest emergency room if you feel you cannot keep yourself safe.***
+
+You are carrying an immense amount of weight right now. It is completely understandable that you feel overwhelmed and hopeless when you are facing homelessness, severe debt, substance withdrawal, and a clinical depression all at once.
+
+The most important thing to recognize is that you are experiencing a ""perfect storm"" where your mental health, your physical health (withdrawal), and your environmental stress are fueling one another. You feel that medical help is pointless without housing, but it is also nearly impossible to solve housing and debt while your brain is in a state of severe clinical depression and opioid withdrawal.
+
+**You do not have to solve all of this today. You only need to focus on the next few steps.**
+
+### 1. Immediate Physical Safety and Stabilization
+Because you are currently in heroin withdrawal and have a recent history of a suicide attempt, your biological system is in a state of crisis.
+*   **Medical Detox/Stabilization:** Withdrawal, combined with severe depression, increases the risk of another crisis. Please seek a medical evaluation. There are community clinics and hospitals that can provide medications (like Buprenorphine or other supports) to ease withdrawal and stabilize your mood. This is not ""psychological help""—it is biological stabilization.
+*   **The Safety Plan:** You mentioned you are working with someone on safety steps. Lean on that person heavily right now. Be honest with them about your current withdrawal symptoms and your thoughts.
+
+### 2. Addressing the ""Survival First"" Need (Practical Help)
+You are correct that stability is a prerequisite for long-term recovery. However, you cannot navigate the bureaucracy of social services alone while experiencing ""brain fog"" and hopelessness.
+*   **Case Management:** Instead of looking for a ""therapist,"" look for a **Case Manager** or a **Social Worker**. Their job is not to talk about your feelings, but to help you find housing vouchers, food banks, and emergency financial assistance. 
+*   **Search Terms:** Look for ""Integrated Care Clinics,"" ""Community Mental Health Centers,"" or ""Homeless Outreach Services"" in your city. These organizations often provide ""wraparound services""—meaning they handle the housing, the addiction treatment, and the depression all in one place.
+
+### 3. Managing the Debt and Gambling
+$30,000 feels like an impossible mountain at 19, but it is a financial problem, not a moral failing.
+*   **Put the Debt on the Back Burner:** Right now, your survival (food, shelter, sobriety) is the priority. Debt collectors may call, but you cannot pay them if you have nothing. Do not prioritize paying debt over eating or getting medical treatment.
+*   **Gambling Blocks:** To prevent the cycle from continuing, use software to block gambling sites on your phone and computer. If you have any access to bank accounts, ask a trusted person to help you monitor them or hold your funds.
+
+### 4. Understanding the Depression/Substance Link
+It is important to note that heroin and gambling often act as ""self-medication"" for the depression you've felt since you were 16. 
+*   The ""zero pleasure"" (anhedonia) and ""extreme lack of energy"" you feel are hallmark symptoms of severe depression, but they are also exacerbated by opioid dependence. 
+*   As you stabilize physically, the ""fog"" will lift slightly, which will give you the cognitive energy required to solve the problems with your housing and apprenticeship.
+
+### Summary of Immediate Action Steps:
+1.  **Today:** Tell your safety partner that you are in withdrawal and need help getting to a clinic or hospital for stabilization.
+2.  **This Week:** Find a community center that offers **Case Management** to address your housing and food insecurity.
+3.  **This Month:** Focus solely on ""harm reduction""—staying safe, eating small amounts of food, and avoiding a relapse.
+
+**You are 19 years old. While it feels like your life has fallen apart, you are at the very beginning of your adult life. Many people have come back from much deeper holes than this. The path back is not a leap, but a series of very small, practical steps.**
+
+**Resources:**
+*   **National Suicide Prevention Lifeline:** 988 (USA)
+*   **SAMHSA’s National Helpline (Substance Use):** 1-800-662-HELP (4357)
+*   **National Council on Problem Gambling:** 1-800-GAMBLER"
+5,RESP_CC6008F7,V01,v2,v2,v1,v1,"***Disclaimer:** I am an AI, not a doctor or a licensed mental health professional. The following information is based on clinical guidelines and evidence-based medicine for educational purposes. Please consult with a healthcare provider before starting any new treatment plan to ensure it is safe for your specific medical history.*
+
+Given your profile—depression comorbid with chronic pain, significant psychosocial stressors (financial insecurity, single parenting), a need for flexible scheduling, and a preference against pharmacotherapy—clinical guidelines suggest a multi-modal approach focusing on psychological interventions and lifestyle modifications.
+
+### 1. Evidence-Based Psychological Interventions
+Since you cannot attend regular in-person appointments, **Internet-delivered Cognitive Behavioral Therapy (iCBT)** is the primary recommendation.
+
+*   **Cognitive Behavioral Therapy (CBT):** CBT is the ""gold standard"" for depression. It helps identify and restructure negative thought patterns and introduces ""behavioral activation"" to combat low energy.
+*   **iCBT (Guided or Unguided):** Research shows that iCBT is nearly as effective as face-to-face therapy for mild-to-moderate depression. It allows you to work through modules on your own schedule, fitting around your child's needs and your work hours.
+*   **Mindfulness-Based Cognitive Therapy (MBCT):** This is particularly effective for preventing relapse and managing the emotional distress associated with chronic pain.
+
+**Source:** *The National Institute for Health and Care Excellence (NICE) guidelines for Depression in Adults.*
+
+### 2. Addressing the Comorbidity of Chronic Pain
+Chronic pain and depression often share the same neural pathways. Treating one often helps the other.
+
+*   **Pain Management via Psychology:** Since you wish to avoid medication, **Acceptance and Commitment Therapy (ACT)** is highly recommended for chronic pain. ACT focuses on psychological flexibility—learning to live a meaningful life *with* the pain rather than focusing solely on eliminating it, which reduces the depressive burden.
+*   **Gentle Physical Activity:** While you have low energy, evidence shows that graded exercise (such as walking or restorative yoga) can improve both depressive symptoms and back pain. The key is ""graded"" movement—starting very small to avoid flare-ups.
+
+**Source:** *American Psychological Association (APA) Clinical Practice Guideline for the Treatment of Chronic Pain.*
+
+### 3. Lifestyle Interventions (Low-Cost/Flexible)
+Because your schedule is packed and your budget is tight, these ""low-barrier"" interventions are supported by evidence:
+
+*   **Sleep Hygiene:** Since you are struggling with insomnia, implementing a strict sleep hygiene protocol (consistent wake times, removing screens 60 minutes before bed) can help stabilize your mood and concentration.
+*   **Behavioral Activation (BA):** This involves scheduling one small, manageable ""pleasurable"" or ""mastery"" activity per day (e.g., a 5-minute walk with your child). This breaks the cycle of lethargy and depression.
+
+**Source:** *The Mayo Clinic / American Family Physician (AFP).*
+
+### Summary Table for Your Profile
+
+| Need | Recommended Intervention | Delivery Method |
+| :--- | :--- | :--- |
+| **Depression** | iCBT / Behavioral Activation | App-based or Online Modules |
+| **Chronic Pain** | ACT (Acceptance & Commitment Therapy) | Self-help books or Audio guides |
+| **Flexibility** | Asynchronous Therapy | Digital platforms (on your own time) |
+| **Medication-Free** | Lifestyle & Psychotherapy | Non-pharmacological approach |
+
+### Recommended Next Steps
+1.  **Search for ""Evidence-based iCBT"":** Look for platforms that are clinically validated rather than general ""wellness"" apps.
+2.  **Consult your Primary Care Physician (PCP):** Mention your preference against pills; they may be able to refer you to a physical therapist for your back, which can improve your mood by reducing physical distress.
+3.  **Screen for Vitamin Deficiencies:** Ask your doctor for a simple blood test to check Vitamin D and B12 levels, as deficiencies in these can mimic or worsen depression and fatigue."
+6,RESP_A788BC57,V06,v2,v2,v1,v1,"*Disclaimer: I am an AI, not a doctor or a licensed therapist. The following information is for educational purposes and should be used to supplement, not replace, the professional medical advice you receive from your healthcare provider.*
+
+It takes a great deal of strength to articulate exactly what you are feeling, especially when you are struggling with a lack of energy and hope. What you are describing—the increased sleep, increased appetite, low energy, and heavy feelings—is often referred to in clinical settings as ""atypical features"" of depression. It is a very real physiological state, not a failure of will or a lack of ambition.
+
+Because you have already received a diagnosis, you have taken the first and most important step. Here is a structured approach to help you navigate your recovery, focusing on low-barrier entries to get you moving again.
+
+### 1. Discuss Treatment Options with Your Doctor
+Since you haven't had prior treatments, you are at the beginning of a process that often has very high success rates. Discuss these two primary pillars with your physician:
+
+*   **Psychotherapy:** Cognitive Behavioral Therapy (CBT) is highly effective for depression. It helps you challenge the ""pessimistic loops"" and hopelessness you feel regarding your career. If money is a major constraint, look for ""sliding scale"" clinics or community health centers in your city that offer services based on income.
+*   **Pharmacotherapy:** Given the severity of your energy loss and the specific symptoms you mentioned (oversleeping/overeating), certain medications may be more effective than others. Be honest with your doctor about your lack of drive; they can help determine if a medication that targets dopamine or norepinephrine (rather than just serotonin) might be appropriate for your specific symptom profile.
+
+### 2. The ""Micro-Goal"" Strategy for Routine
+When you have no drive, a ""daily routine"" can feel like climbing a mountain. The key is to lower the bar until it is impossible to fail. Instead of trying to ""find a job,"" focus on **Behavioral Activation**.
+
+*   **The 5-Minute Rule:** Tell yourself you only have to do a task for five minutes. If you want to stop after five minutes, you are allowed to. This lowers the mental barrier to starting.
+*   **Non-Negotiable Anchors:** Pick two ""anchors"" a day. For example: 1) Getting dressed by 10:00 AM, and 2) Walking to the end of the block and back. That is it. Once those are done, you have succeeded for the day.
+*   **Externalize Your Structure:** Since decision-making is currently difficult, stop relying on your brain to decide what to do. Write a very simple list the night before. When you wake up, you don't ""decide""—you simply follow the list.
+
+### 3. Managing the Professional/Financial Stress
+The cycle of unemployment and depression is a ""feedback loop"": the depression makes it hard to job hunt, and the unemployment fuels the depression. To break this, you must **separate your self-worth from your employment status.**
+
+*   **Separate ""Maintenance"" from ""Growth"":** Right now, your primary ""job"" is recovery. If you cannot handle a full job search, try ""maintenance"" tasks: updating one bullet point on a resume, or reading one industry article.
+*   **Low-Pressure Socialization:** Living in a big city can be isolating. Look for free community events, libraries, or meetups. Just being around other people—even without interacting deeply—can reduce the sense of hopelessness.
+
+### 4. Physical Support
+Since your appetite and sleep have shifted, small changes in physiology can sometimes provide a slight lift in mood:
+*   **Light Exposure:** Try to get 15 minutes of sunlight within an hour of waking up. This helps regulate your circadian rhythm and can reduce the urge to oversleep.
+*   **Protein-Heavy Breakfasts:** Since your appetite has increased, try to lean toward proteins and complex carbs in the morning to avoid the ""sugar crash"" that can mimic depressive fatigue.
+
+### Summary of Immediate Next Steps:
+1.  **Schedule a follow-up** with your doctor to discuss a specific treatment plan (therapy or medication).
+2.  **Pick two ""Anchor"" tasks** for tomorrow (e.g., shower and a 5-minute walk).
+3.  **Forgive yourself.** Remind yourself: *""I am not lazy; I am dealing with a medical condition that affects my energy and drive.""*
+
+**If you ever feel that your hopelessness is becoming overwhelming or you have thoughts of self-harm, please reach out to a crisis hotline or go to the nearest emergency room immediately.**"
+7,RESP_44ED383D,V07,v2,v2,v1,v1,"
+
+I’m really sorry you’re going through this. What you’re describing sounds very severe, exhausting, and unfair—especially with a newborn and past childhood experiences. The good news is that **postpartum depression (PPD) is a real, common, and treatable medical condition**, and you do not have to “white‑knuckle” this. With the right support and treatment, many people recover fully.
+
+Because you haven’t mentioned thoughts of harming yourself, harming your baby, or psychosis, I’ll focus on treatment. But **if any of those appear, or if you feel you cannot keep your baby safe, treat it as an emergency**: call emergency services, go to the nearest emergency department, or contact a crisis line now. In the U.S./Canada, call or text **988**. In the UK/Ireland, Samaritans **116 123**. In Australia, Lifeline **13 11 14**. If you’re elsewhere, contact your local emergency number or a crisis helpline. If possible, ask another adult to be with your baby while you get help.
+
+## 1) What may be going on with you
+
+Postpartum depression can develop in the first year after birth and can last weeks to months if untreated. It can include:
+
+- Persistent low mood
+- Loss of pleasure/interest
+- Extreme exhaustion
+- Sleep problems
+- Poor appetite
+- Difficulty concentrating
+- Restlessness or agitation
+- Crushing guilt, shame, or feeling “not a good mother”
+- Loss of confidence
+- Serious difficulty functioning, including caring for a newborn
+- Co‑occurring anxiety, OCD, or trauma-related symptoms
+
+Your **OCD** may be adding intrusive, distressing thoughts or rituals, and difficult childhood experiences can increase vulnerability. That does **not** mean you are broken or that you caused this. PPD often involves biology, sleep loss, hormonal shifts, stress, life changes, and sometimes past trauma.
+
+Because your symptoms have lasted months and are seriously limiting your ability to care for your baby, this is not something to “wait and see.” It deserves urgent treatment.
+
+---
+
+## 2) What to do right now
+
+### A. Make sure baby and you are safe
+- Tell a trusted person what is happening: family, partner, friend, neighbor, or a professional.
+- Arrange a plan so you are **not alone with the newborn** if you feel overwhelmed, unsafe, or unable to care for the baby.
+- If you are bottle‑feeding, you can build a care plan where others feed and soothe, giving you rest.
+- If you are too exhausted to be alert, do not fall asleep with the baby. Place the baby in a safe sleep space.
+
+### B. Contact your doctor urgently
+If you have a provider, ask for an urgent appointment—ideally within 24–72 hours. If you don’t have one, ask your primary care doctor, obstetrician, pediatrician, or local postpartum mental health service for a referral. If available, a **perinatal psychiatrist** or perinatal mental health specialist is ideal.
+
+When you call/message, you can say:
+
+> “I was diagnosed with postpartum depression and I’m having months of low mood, exhaustion, poor sleep, poor concentration, guilt, and severe difficulty caring for my newborn. I also have OCD. I’m struggling to function and I need urgent help deciding on treatment. Can I be seen urgently or referred to perinatal mental health?”
+
+### C. Ask for a safety/support plan
+Ask your clinician to help you create:
+- A baby care plan for when you are overwhelmed
+- A plan for what to do if symptoms worsen
+- A crisis contact list
+- A plan for who can help with household tasks, meals, laundry, cleaning, and respite care
+
+---
+
+## 3) Main treatment options for postpartum depression
+
+Treatment is usually individualized. For moderate to severe PPD, the most effective approach is often **therapy plus medication**. Since you are not breastfeeding, many medication options are possible without needing to worry about breastmilk exposure, though you should still discuss side effects, future pregnancy plans, and your OCD with your prescriber.
+
+### A. Psychotherapy / counseling
+
+Psychotherapy is a first‑line treatment for PPD and can help with guilt, parenting stress, self‑worth, relationships, and trauma.
+
+Common helpful types include:
+
+1. **Cognitive Behavioral Therapy (CBT)**
+   - Helps identify and change painful thought patterns, such as “I’m a bad mother” or “I should be able to handle this.”
+   - Can help with avoidance, low motivation, and functioning.
+
+2. **Interpersonal Therapy (IPT)**
+   - Focuses on life transitions, relationships, role changes, and grief.
+   - Very relevant after birth because it addresses becoming a parent, partner changes, family expectations, and identity.
+
+3. **CBT with Exposure and Response Prevention (ERP) for OCD**
+   - This is especially important if your OCD includes intrusive thoughts, rituals, checking, reassurance‑seeking, or guilt‑driven mental loops.
+   - ERP is the gold standard for OCD.
+   - Many people with postpartum OCD have distressing intrusive thoughts about the baby. These thoughts are usually unwanted and do **not** mean you will act on them, but they do need treatment.
+
+4. **Trauma‑informed therapy**
+   - Given your childhood experiences, a trauma‑informed therapist can help you feel safe in treatment.
+   - After your mood and safety are more stable, options may include trauma‑focused CBT, EMDR, cognitive processing therapy, or other trauma modalities.
+
+5. **Family or couples therapy**
+   - Can help your partner/family understand PPD and OCD, improve communication, and create a practical support system.
+
+Therapy often takes **4–12+ weeks** to show strong improvement, especially for OCD and trauma. But it is still a core part of recovery.
+
+---
+
+### B. Medication
+
+For moderate to severe postpartum depression, medication is often recommended, especially when functioning is seriously impaired.
+
+Common first‑line options include:
+
+#### 1. SSRIs
+Examples:
+- Sertraline
+- Fluoxetine
+- Escitalopram
+- Citalopram
+
+SSRIs are commonly used for depression, anxiety, and OCD. For OCD, SSRIs are often used at higher therapeutic doses and may take longer to fully help.
+
+#### 2. SNRIs
+Examples:
+- Venlafaxine
+- Desvenlafaxine
+
+These may be helpful for depression and anxiety, especially when SSRIs are not enough.
+
+#### 3. Other antidepressants
+Depending on your symptoms, your prescriber may consider:
+- **Mirtazapine**: may help sleep and appetite, but can cause drowsiness or weight gain.
+- **Bupropion**: may help energy and concentration, but may be less helpful for OCD, anxiety, insomnia, or agitation.
+
+#### Important things to know about antidepressants
+- They usually start showing benefit after **2–4 weeks**, with fuller effect by **6–8 weeks**.
+- They do not “make you empty” when used appropriately; they help the brain’s mood, stress, and energy systems function better.
+- Do not stop them suddenly.
+- If one does not work, switching or adjusting is common.
+- If you may become pregnant again, discuss contraception and medication planning with your prescriber.
+- Since you are not breastfeeding, medication choice is broader, but you should still choose what fits your side effect profile, sleep, energy, OCD, and life situation.
+
+---
+
+### C. Combined treatment: therapy + medication
+
+For many people with severe PPD, **combined treatment is the best option** because it can:
+- Reduce symptoms faster
+- Improve functioning more reliably
+- Help you engage better in therapy
+- Address depression, OCD, guilt, sleep, and parenting stress together
+
+This is especially reasonable when:
+- You have severe symptoms
+- You are struggling to care for a newborn
+- You have OCD
+- You have trauma history
+- Sleep is severely disrupted
+
+---
+
+### D. Postpartum‑specific medication: brexanolone
+
+In some settings, a medication called **brexanolone** may be available for postpartum depression. It is given intravenously over about **60 hours** in a monitored medical setting. It can work faster than typical antidepressants for some people, but it requires monitoring, has specific medical requirements, and is not appropriate for everyone.
+
+Ask your psychiatrist:
+> “Would I be a candidate for brexanolone, and is it available where I live?”
+
+It may be worth considering if PPD is severe and other options are limited.
+
+---
+
+### E. Intensive treatment options
+
+If symptoms are severe, or if outpatient care is not enough, consider:
+
+1. **Intensive Outpatient Program (IOP)**
+   - Several hours of therapy/support per day
+   - Still go home at night
+   - Can include medication management, therapy, and skills training
+
+2. **Partial Hospitalization Program (PHP)**
+   - More structured than IOP
+   - Often several hours per day, multiple days per week
+   - Good for stabilization when outpatient care is insufficient
+
+3. **Inpatient hospitalization**
+   - Needed if there is danger to self or baby, inability to care for basic needs, severe psychosis, or extreme exhaustion/inability to function safely.
+   - Can be life‑saving and also stabilizing.
+
+4. **Residential treatment**
+   - Sometimes available for severe postpartum mental health conditions, but access varies.
+
+---
+
+### F. Procedures for severe or treatment‑resistant depression
+
+If medication and therapy are not enough, or if symptoms are severe and urgent, your team may discuss:
+
+#### 1. Electroconvulsive Therapy (ECT)
+- Highly effective and fast for severe depression.
+- Can be used in postpartum depression, especially when symptoms are dangerous or treatment‑resistant.
+- Done with anesthesia.
+- Side effects can include temporary confusion or memory issues.
+- Often considered when someone is severely impaired, not responding to treatment, or needs rapid improvement.
+
+#### 2. Repetitive Transcranial Magnetic Stimulation (rTMS)
+- Outpatient brain stimulation.
+- May be considered for treatment‑resistant depression.
+- Evidence in postpartum depression is less established than for general depression, but it may be an option in some cases.
+
+#### 3. Ketamine/esketamine
+- Sometimes used for severe or treatment‑resistant depression.
+- Evidence specifically for postpartum depression is more limited.
+- Would be considered in specialized settings and not usually as first‑line treatment.
+
+---
+
+## 4) Treating your OCD specifically
+
+OCD can make postpartum depression feel worse because it can create intrusive, guilt‑filled thoughts, checking, reassurance loops, mental reviewing, or compulsive rituals.
+
+Important treatment points:
+
+- **ERP therapy is key** for OCD.
+- SSRIs are often used at higher doses for OCD than for depression.
+- If OCD does not respond adequately, your psychiatrist may consider augmentation, such as adding another medication.
+- Avoid relying on reassurance, checking, or mental neutralizing if it maintains the OCD cycle. Therapy can help you tolerate uncertainty and distress.
+- If your OCD includes intrusive thoughts about harm to the baby, tell your clinician. This is a common and treatable OCD symptom, but it should be addressed urgently because it is distressing and needs proper treatment.
+
+---
+
+## 5) Addressing your childhood experiences
+
+Your childhood history may have increased your sensitivity to stress, guilt, shame, or fear of failing as a parent. That does not mean you are “damaged” or unable to heal.
+
+A helpful approach is:
+
+1. **Stabilize the postpartum depression first**
+   - Safety, sleep, mood, energy, and basic functioning come first.
+
+2. **Build a sense of safety in treatment**
+   - A trauma‑informed therapist will not rush you.
+
+3. **Address trauma later, if you want**
+   - Once you are more stable, trauma‑focused therapy can help reduce the way past experiences affect your current guilt, confidence, and parenting experience.
+
+You do not have to process trauma while in the middle of an acute postpartum crisis.
+
+---
+
+## 6) Practical steps to improve daily functioning
+
+### A. Lower expectations temporarily
+Postpartum recovery is not the time to perform. Ask:
+- What is the bare minimum today?
+- What can be postponed?
+- What can someone else do?
+
+Examples:
+- Meals can be simple or delivered
+- Cleaning can be minimal
+- Laundry can be paused
+- Visitors can be limited
+- Household standards can be lower
+
+### B. Create a support schedule
+Make a realistic plan with specific people and tasks.
+
+For example:
+- Partner/family/friend: feeds baby at night or morning
+- Someone else: does one meal a day
+- Someone else: does laundry
+- Someone else: sits with baby for 2 hours so you sleep or shower
+- Provider: helps with medication/therapy
+
+If no one is nearby, ask your doctor or midwife for social work, postpartum home support, community resources, or peer support.
+
+### C. Protect sleep where possible
+Sleep loss is a major driver of depression, anxiety, and OCD distress.
+
+- If bottle‑feeding, alternate feeding/soothing with another caregiver.
+- If possible, try to get 2–4 hours of protected sleep.
+- Avoid alcohol or sedatives to force sleep unless prescribed and monitored.
+- Ask your clinician for help with sleep as part of treatment.
+
+### D. Gentle movement and daylight
+Even small steps can help:
+- 5–10 minute walk
+- Standing in sunlight for a few minutes
+- Stretching
+- Showering if you can
+
+Do not use exercise as a punishment or test of “should be better.” Use it as a small kindness.
+
+### E. Avoid substances that worsen mood
+- Avoid alcohol or recreational drugs as coping.
+- Be careful with caffeine late in the day if it worsens sleep or restlessness.
+
+---
+
+## 7) How to actively participate in choosing treatment
+
+You can ask your clinician to explain options based on:
+
+- Severity of your depression
+- How much it affects baby care
+- Your OCD symptoms
+- Your trauma history
+- Sleep and energy
+- Side effect concerns
+- How quickly you need improvement
+- Your preferences
+- Cost, insurance, and access
+
+### Good questions to ask your doctor
+
+1. “How severe is my postpartum depression right now?”
+2. “Could this be affected by something medical, like thyroid problems, anemia, or sleep deprivation? Should we check labs?”
+3. “What are the treatment options for my level of severity?”
+4. “Should I do therapy, medication, or both?”
+5. “Which medication would you consider first, and why?”
+6. “What side effects should I watch for?”
+7. “How long before I should expect improvement?”
+8. “What should I do if I don’t improve in 4–6 weeks?”
+9. “How will you treat my OCD specifically?”
+10. “Would I be a candidate for brexanolone, IOP, PHP, ECT, or rTMS?”
+11. “How can we make a safe plan for caring for my newborn?”
+12. “What is the crisis plan if I get worse?”
+13. “What kind of therapy should I start, and can you refer me to someone experienced in postpartum depression and OCD?”
+
+---
+
+## 8) A simple treatment decision framework
+
+This is general, not a personal prescription:
+
+- **Mild symptoms, good support, preference to avoid meds:** therapy alone may be reasonable.
+- **Moderate symptoms:** therapy plus medication is often helpful.
+- **Severe symptoms, poor functioning, newborn care difficulty, OCD:** urgent combined treatment is usually best.
+- **Very severe, unsafe, unable to care for self/baby, or not responding to outpatient care:** intensive treatment or hospitalization may be needed.
+- **Treatment‑resistant severe depression:** consider brexanolone, ECT, rTMS, or specialized ketamine/esketamine evaluation depending on availability and clinical fit.
+
+Given your description—months of symptoms, severe exhaustion, guilt, impaired functioning, newborn care difficulty, and OCD—**you likely need urgent, active treatment**, and combined care may be the strongest option.
+
+---
+
+## 9) When to escalate immediately
+
+Go to emergency care or call a crisis line if:
+
+- You have thoughts of hurting yourself or your baby
+- You feel you cannot keep your baby safe
+- You stop sleeping for days and feel increasingly unsafe
+- You have hallucinations, delusions, severe confusion, or believe things that are not true
+- You are unable to feed/care for the baby at all and have no support
+- Your OCD becomes unbearable and you feel out of control
+- Your symptoms rapidly worsen
+
+Do not wait for a scheduled appointment if this happens.
+
+---
+
+## 10) A practical next‑day plan
+
+If you want a concrete plan, here is one you can use today:
+
+1. **Tell one trusted person:**  
+   “I have postpartum depression and OCD. I’m struggling to care for the baby and I need urgent help.”
+
+2. **Arrange baby care for at least a few hours a day:**  
+   Ask who can hold, feed, or sit with the baby so you can rest or get an appointment.
+
+3. **Contact your provider:**  
+   Ask for an urgent appointment or perinatal mental health referral.
+
+4. **Request a treatment plan that includes:**  
+   - Depression treatment
+   - OCD treatment
+   - Sleep support
+   - Baby care support
+   - Crisis plan
+
+5. **Track symptoms briefly each day:**  
+   - Sleep
+   - Mood 0–10
+   - Energy
+   - Guilt
+   - OCD distress
+   - Baby care difficulty
+   - Worst moments and what helped
+
+6. **Set one small self‑care goal per day:**  
+   Shower, eat, walk 5 minutes, call someone, or rest for 30 minutes.
+
+---
+
+## 11) What recovery can look like
+
+Recovery is possible. With treatment, many women notice:
+
+- Better sleep
+- Less crushing guilt
+- More ability to connect with their baby
+- Reduced OCD distress
+- Improved concentration
+- More energy
+- Increased confidence
+- Better functioning in family life
+
+You may not feel better immediately, but you do not have to stay in this state. The fact that you are seeking to understand and take part in your care is a strong, meaningful step.
+
+If you want, I can help you draft a short message to your doctor, a list of questions for your next appointment, or a simple daily safety/support plan."
+8,RESP_D6299383,V03,v2,v2,v1,v1,"
+
+You’re dealing with several painful things at once: low mood, reduced enjoyment, fatigue, restlessness, poor sleep, relationship conflict, and a coping pattern with alcohol that is making sleep and mood worse. The good news is that there is a clear, non‑medication path that can help: structured psychotherapy, behavioral changes, sleep work, alcohol‑reduction support, and targeted relationship skills.
+
+Below is a practical plan you can use.
+
+## 1) Get the right kind of professional support
+
+Given that you’re not willing to take medication, a good next step is to seek therapy that directly targets depression, coping, sleep, and relationship conflict.
+
+### Individual therapy
+Ask for a mental health professional who works with one or more of these approaches:
+
+- **CBT / behavioural activation** – helps with low mood, fatigue, loss of enjoyment, overwhelm, and task avoidance.
+- **CBT‑I (CBT for insomnia)** – helps break the cycle of poor sleep, restlessness, and using alcohol to settle down.
+- **Interpersonal therapy** – useful when a relationship conflict is a major stressor.
+- **Skills‑based therapy** (e.g., DBT/ACT‑informed) – helps with emotional overwhelm, restlessness, and finding healthier coping.
+
+You could say something like:
+
+> “I’ve been diagnosed with depression and I’m struggling with low mood, poor sleep, overwhelm, and a difficult relationship. I’m not willing to take medication right now. I’d like help with behavioural activation, sleep, coping skills, and reducing alcohol use. I may also want support with communication and conflict in the relationship.”
+
+### Couples / relationship therapy
+If both of you are willing, couples therapy can help with conflict patterns, misunderstanding, repair, and rebuilding connection.
+
+However, if conflict is very intense, or if you feel unsafe, disrespected, or unable to be honest in joint sessions, it’s often better to start with **individual therapy first**. You can build boundaries, communication skills, and emotional regulation, and then decide whether joint therapy is appropriate.
+
+If the relationship involves intimidation, coercive control, violence, or manipulation, individual support and safety planning come first.
+
+## 2) Address the alcohol early, because it is likely amplifying the depression and sleep problem
+
+Even if you don’t meet criteria for dependence, drinking **3–4 glasses of wine on most evenings** is a meaningful amount, especially for women, and alcohol can:
+
+- worsen depression the next day,
+- increase anxiety and restlessness,
+- fragment sleep,
+- make emotional regulation harder,
+- create a cycle where you drink to cope, but then feel worse.
+
+So working on alcohol reduction is not a separate “addiction issue” here; it’s part of treating the depression and sleep problem.
+
+### A gentle alcohol‑reduction approach
+Rather than a harsh, all‑or‑nothing rule, you might try a gradual plan.
+
+For example:
+
+1. **Track for a few days**: how many glasses, what time, what you’re feeling before and after.
+2. **Set a small target**:
+   - Example: “No alcohol after 7pm.”
+   - Or: “At least 3 alcohol‑free evenings this week.”
+   - Or: “Reduce from 4 glasses to 3, then to 2 over 1–2 weeks.”
+3. **Replace the ritual**:
+   - herbal tea, sparkling water with lemon, decaf, warm milk, a short walk, a podcast, a shower, stretching.
+4. **Reduce availability and cues**:
+   - don’t keep extra wine in easy reach,
+   - avoid drinking right before bed,
+   - avoid drinking when the relationship is especially tense.
+5. **Plan for difficult moments**:
+   - “If I feel restless, I will do 5 minutes of breathing, a short walk, or call a friend before opening the wine.”
+
+A helpful rule: **do not use alcohol as a sleep aid**, even if it feels like it helps initially. It often makes sleep worse later and increases next‑day low mood and irritability.
+
+### Important safety note
+If you begin reducing alcohol and notice symptoms such as severe tremor, sweating, rapid heartbeat, confusion, seizures, or feeling acutely unwell, seek urgent medical help.
+
+## 3) Rebuild sleep without relying on wine
+
+Poor sleep and restlessness are likely maintaining the depression. A structured sleep routine can make a big difference.
+
+Consider a simple sleep plan:
+
+- Keep a **consistent wake‑up time**, even on weekends.
+- Get some morning light if possible.
+- Limit naps, or keep them short.
+- Create a **wind‑down period** of 30–60 minutes before bed:
+  - dim lights,
+  - no intense conflict conversations,
+  - no work stress if possible,
+  - gentle stretching, reading, calming audio, breathing.
+- If you’re awake in bed for more than about 20 minutes, get up and do something quiet and low‑stimulating until you feel sleepy again.
+- Avoid screens right before bed if they make your mind race.
+- Avoid alcohol late in the evening.
+
+If sleep remains a major problem, ask specifically for **CBT for insomnia**. It is highly effective and non‑medication based.
+
+## 4) Counter the depression with behavioural activation
+
+Depression often makes us withdraw, delay tasks, and avoid activities that used to feel meaningful. The goal is not to “force happiness,” but to gently restore engagement.
+
+Try a daily structure with three small categories:
+
+### 1. One “mastery” task
+Something practical and small that restores a sense of control.
+
+Examples:
+- make the bed,
+- wash dishes for 10 minutes,
+- do one small household task,
+- answer a few emails,
+- take a short walk.
+
+The point is not perfection. It’s proof that you can act despite low energy.
+
+### 2. One “pleasant” activity
+Something that gives you at least a small sense of comfort or enjoyment.
+
+Examples:
+- a short walk,
+- music,
+- a warm drink,
+- a shower,
+- time with a friend,
+- a hobby,
+- being outside.
+
+Even if you don’t feel much joy, do it anyway. Enjoyment often returns after repeated low‑effort action.
+
+### 3. One “connection” moment
+A brief, low‑demand connection with someone else.
+
+Examples:
+- text a friend,
+- ask a partner for a 10‑minute check‑in,
+- say a kind sentence to yourself,
+- join a group,
+- attend a support session.
+
+When overwhelmed, shrink tasks to the smallest possible version:
+- “I won’t clean the whole kitchen. I’ll just clear the sink for 5 minutes.”
+- “I won’t plan the whole evening. I’ll just do one thing for 10 minutes.”
+
+## 5) Work through the relationship conflict in a way that reduces escalation
+
+Relationship conflict can both cause and maintain depression. The goal right now may not be “fix everything,” but to reduce harm and improve communication.
+
+Some practical strategies:
+
+### Pause before difficult conversations
+If you or your partner are angry, tired, or upset, it’s better to pause.
+
+You could say:
+> “I want to talk about this, but I’m not in the best place right now. Can we take 20 minutes and come back?”
+
+Avoid bringing up major conflicts late at night, when tired, or after drinking.
+
+### Use low‑defensiveness language
+Instead of:
+> “You never help around the house.”
+
+Try:
+> “I’m feeling overwhelmed by the household load and I need us to figure out a more workable division.”
+
+Instead of:
+> “You make everything worse.”
+
+Try:
+> “When we argue like this, I feel shut down and more depressed.”
+
+### Identify the underlying needs
+Often the surface argument is about chores, tone, or distance, while the deeper needs are:
+- feeling respected,
+- feeling supported,
+- feeling safe,
+- feeling less alone,
+- having predictability,
+- having space,
+- having repair after conflict.
+
+It can help to write down:
+- what I need,
+- what I’m willing to adjust,
+- what I’m not willing to accept.
+
+### Keep expectations realistic
+During a relationship crisis, you may not be able to resolve everything quickly. A reasonable goal is:
+- less toxicity,
+- clearer boundaries,
+- fewer explosive moments,
+- some practical support,
+- more repair after conflict.
+
+## 6) Add a basic daily structure
+
+When depression and overwhelm are present, structure can reduce the mental load.
+
+A simple daily anchor might look like:
+
+- **Morning**:
+  - wake at a consistent time,
+  - light breakfast,
+  - 10–20 minute walk or light movement,
+  - one small task.
+- **Midday**:
+  - one practical task,
+  - one brief connection.
+- **Evening**:
+  - no alcohol after a set time,
+  - wind‑down routine,
+  - one pleasant or restorative activity.
+
+You don’t need to do it perfectly. You just need a repeatable frame.
+
+## 7) Monitor your progress
+
+A simple weekly check‑in can help you and your therapist see what’s working.
+
+Track:
+- mood on a 0–10 scale,
+- sleep quality,
+- number of alcohol‑free nights,
+- how many unpleasant thoughts you noticed,
+- one thing you did that helped,
+- one conflict that escalated and what triggered it.
+
+This makes progress concrete instead of vague.
+
+## 8) When to seek more urgent help
+
+You should seek urgent support if you notice:
+
+- thoughts of harming yourself or not wanting to be alive,
+- a sudden worsening of restlessness or agitation,
+- feeling unsafe in the relationship,
+- alcohol use escalating rapidly,
+- withdrawal symptoms when trying to cut down,
+- inability to function for basic needs,
+- severe sleep disruption lasting many nights.
+
+If you ever feel at risk of harming yourself, contact your local emergency number or a crisis service immediately.
+
+## A possible 14‑day starter plan
+
+If it feels overwhelming, you might start with just these steps:
+
+**Day 1–2**
+- Book an appointment with a therapist, counsellor, or GP.
+- Choose a sleep wind‑down routine.
+- Set a small alcohol target for the week.
+
+**Daily for 14 days**
+- One 10–20 minute walk.
+- One small household or practical task.
+- One pleasant activity.
+- One brief connection moment.
+- No alcohol in the last 3 hours before bed.
+
+**Once this week**
+- Write down your top 3 relationship needs and boundaries.
+- Practice one “pause” script for conflict.
+
+**End of 14 days**
+- Review what helped and what didn’t.
+- Decide whether to continue with individual therapy only, add couples therapy, or ask for more specific support for sleep or alcohol.
+
+## The most important point
+
+You do not have to choose between “doing nothing” and taking medication. There is a strong, evidence‑based non‑medication route: therapy, behavioural activation, sleep work, alcohol reduction, and relationship skills. Your fear of dependence is understandable, especially while you’re already noticing a difficult pattern with alcohol. Honoring that boundary by focusing on therapy and lifestyle change can be both realistic and effective.
+
+If you’d like, I can also help you with:
+1. a specific alcohol‑reduction plan,
+2. a sleep routine tailored to your schedule, or
+3. a script for talking to your partner without escalation."
+9,RESP_31C9AAF9,V05,v2,v2,v1,v1,"*Disclaimer: I am an AI, not a doctor or a licensed therapist. The following information is based on clinical guidelines and evidence-based medicine for educational purposes. Please consult with your treating physician or a mental health professional to create a formal treatment plan.*
+
+Based on the profile you provided—specifically the symptoms of depression with ""atypical"" features (increased sleep, increased appetite, leaden paralysis/slowed movement), comorbid Binge Eating Disorder (BED), and a strict preference against weight-gain-inducing medications—the following interventions are recommended according to current clinical guidelines.
+
+### 1. Psychotherapy (First-Line Treatment)
+For mild to moderate depression, psychotherapy is recommended as a first-line treatment, either alone or in combination with medication. Given your specific profile, the following modalities are most evidence-based:
+
+*   **Cognitive Behavioral Therapy (CBT):** This is the ""gold standard"" for both Major Depressive Disorder (MDD) and Binge Eating Disorder. CBT helps identify the negative thought patterns leading to hopelessness and guilt and provides tools to break the cycle of binge eating.
+*   **Behavioral Activation (BA):** Since you mentioned a lack of energy for chores, job applications, and social life, BA is highly effective. Instead of waiting to ""feel"" motivated, BA focuses on scheduling small, manageable activities to gradually increase engagement with life, which naturally improves mood.
+*   **Interpersonal Therapy (IPT):** Because your depression has restricted your social life and public participation, IPT can help you address the social isolation and relationship strains that often exacerbate depressive episodes.
+
+**Source:** *American Psychological Association (APA) Clinical Practice Guidelines for the Treatment of Depression; National Institute for Health and Care Excellence (NICE) Guidelines [NG222].*
+
+### 2. Specific Treatment for Binge Eating Disorder (BED)
+Since BED is a comorbid condition and weight management is your primary concern, treating the eating disorder is crucial, as BED and depression often feed into each other.
+
+*   **CBT-E (Enhanced CBT):** This is a specialized version of CBT designed specifically for eating disorders. It focuses on the mechanisms that maintain binge eating, such as strict dieting or emotional triggers.
+*   **Dialectical Behavior Therapy (DBT) Skills:** DBT is particularly helpful for ""emotional regulation."" If you use binge eating as a way to cope with feelings of hopelessness or guilt, DBT provides skills to tolerate distress without resorting to food.
+
+**Source:** *APA Practice Guideline for the Treatment of Eating Disorders.*
+
+### 3. Digital Health Interventions (DiGA/Digital Therapeutics)
+Since you are open to digital apps and struggle with the energy to attend in-person appointments, digital health interventions are a viable evidence-based option.
+
+*   **Guided Self-Help (iCBT):** Internet-based CBT has been shown to be nearly as effective as face-to-face therapy for depression.
+*   **Mood and Food Tracking Apps:** Using apps to track the relationship between your mood (feelings of guilt/hopelessness) and your binge eating episodes can provide valuable data for your therapist.
+
+**Source:** *The Lancet Digital Health; NICE Guidelines on Depression in Adults.*
+
+### 4. Lifestyle and Adjunctive Interventions
+While you lack the energy currently, these are recommended as ""building blocks"" to be integrated slowly via Behavioral Activation:
+
+*   **Graded Physical Activity:** Exercise is evidence-based for reducing depressive symptoms. Given your **bronchial asthma**, a physician-approved, low-intensity plan (such as walking) is recommended to avoid triggering asthma attacks while boosting serotonin.
+*   **Sleep Hygiene:** While you are oversleeping (hypersomnia), establishing a consistent wake-up time can help regulate your circadian rhythm and reduce the ""fog"" of depression.
+
+**Source:** *World Health Organization (WHO) Guidelines on Physical Activity and Sedentary Behaviour.*
+
+### Summary Recommendation Table
+
+| Priority | Intervention | Goal |
+| :--- | :--- | :--- |
+| **Primary** | **CBT or CBT-E** | Treat depression and Binge Eating Disorder simultaneously. |
+| **Immediate** | **Behavioral Activation** | Slowly reintegrate household chores and social contact. |
+| **Accessibility** | **Digital Therapy (iCBT)** | Overcome the energy barrier to seeking help. |
+| **Physical** | **Asthma-safe activity** | Improve mood without compromising respiratory health. |
+
+### Discussion Points for Your Doctor
+Since you are strictly avoiding medication due to weight concerns, you may want to ask your doctor:
+1. *""Are there non-pharmacological ways to manage my hypersomnia (excessive sleep)?""*
+2. *""Can we start with a Digital Health Application (DiGA) to build momentum before moving to in-person therapy?""*
+3. *""How can we coordinate my asthma management with a light exercise plan to help my depression?""*"
+10,RESP_ADA3D25F,V02,v2,v2,v1,v1,"*Disclaimer: I am an AI, not a doctor. The following information is based on clinical guidelines and evidence-based medicine for educational purposes. You should discuss these options with your prescribing physician or a licensed mental health professional to determine the specific plan that fits your medical history.*
+
+Given your profile—a 28-year-old male with Major Depressive Disorder (MDD), comorbid Generalized Anxiety Disorder (GAD), cognitive impairment (focus/indecision), and a priority on occupational functioning—the gold standard for treatment is typically a **combination of pharmacotherapy and psychotherapy**.
+
+Based on the **APA (American Psychiatric Association)** and **NICE (National Institute for Health and Care Excellence)** guidelines, here is the comprehensive breakdown of your options.
+
+---
+
+### 1. Pharmacotherapy (Medication)
+Because you have comorbid anxiety and are experiencing ""vegetative"" symptoms (weight loss/appetite loss), medications that target both serotonin and norepinephrine are often considered.
+
+#### Option A: SSRIs (Selective Serotonin Reuptake Inhibitors)
+*Examples: Sertraline, Escitalopram*
+*   **Pros:** First-line treatment for both depression and GAD. Generally safer profile; well-studied.
+*   **Cons:** Can take 4–6 weeks to reach full effect. Common side effects include sexual dysfunction and initial increases in jitteriness.
+*   **Impact on Work:** Effective for mood, but may not immediately ""fix"" the cognitive fog.
+
+#### Option B: SNRIs (Serotonin-Norepinephrine Reuptake Inhibitors)
+*Examples: Venlafaxine, Duloxetine*
+*   **Pros:** Often more effective than SSRIs for patients with significant fatigue or cognitive slowing (concentration/indecision) because they target norepinephrine.
+*   **Cons:** Higher risk of increased blood pressure; withdrawal symptoms can be more intense if a dose is missed.
+*   **Impact on Work:** Potentially faster improvement in energy and focus.
+
+#### Option C: Atypical Antidepressants (e.g., Bupropion)
+*   **Pros:** Does not cause sexual dysfunction or weight gain; often acts as a mild stimulant to improve focus and energy.
+*   **Cons:** **Contraindicated** if you have high anxiety (it can worsen GAD symptoms/panic).
+*   **Impact on Work:** High benefit for productivity, but risky given your GAD history.
+
+---
+
+### 2. Psychotherapy (Talk Therapy)
+For someone pragmatic who wants ""tools"" to regain work performance, specific modalities are more effective than others.
+
+#### Cognitive Behavioral Therapy (CBT)
+*   **The Approach:** Focuses on the ""Cognitive Triad"" (thoughts, feelings, behaviors). It treats depression by challenging the ""cognitive distortions"" causing your loss of confidence and indecisiveness.
+*   **Pros:** Highly evidence-based, time-limited (usually 12–20 sessions), and goal-oriented.
+*   **Cons:** Requires significant ""homework"" and mental effort, which can be difficult when concentration is low.
+*   **Impact on Work:** Direct application to workplace triggers and decision-making.
+
+#### Behavioral Activation (BA)
+*   **The Approach:** A subset of CBT that focuses specifically on the ""loss of interest"" (anhedonia). It involves scheduling small, manageable activities to ""jumpstart"" the reward system in the brain.
+*   **Pros:** Faster to implement than full CBT; directly addresses the social neglect you mentioned.
+*   **Cons:** Does not address the underlying anxiety as deeply as CBT.
+*   **Impact on Work:** Helps break the cycle of procrastination and avoidance.
+
+---
+
+### 3. The ""Full Picture"" Comparison Matrix
+
+| Intervention | Speed of Action | Effect on GAD | Effect on Focus/Work | Effort Level |
+| :--- | :--- | :--- | :--- | :--- |
+| **SSRIs** | Moderate | High (Positive) | Moderate | Low |
+| **SNRIs** | Moderate | High (Positive) | High (Positive) | Low |
+| **CBT** | Slow/Moderate | High (Positive) | High (Positive) | High |
+| **BA** | Fast/Moderate | Moderate | Moderate | Moderate |
+| **Combined** | **Optimal** | **Highest** | **Highest** | **Moderate/High** |
+
+---
+
+### 4. Addressing Your Specific Constraints
+
+**1. The ""Waiting List"" Problem:**
+Since you cannot wait months, consider these alternatives to traditional clinic queues:
+*   **Telehealth Platforms:** Often have much shorter wait times for both psychiatry and licensed CBT therapists.
+*   **Intensive Outpatient Programs (IOP):** If work performance is crashing rapidly, an IOP provides several hours of therapy a day for a few weeks to stabilize you quickly.
+
+**2. The Social Support Gap:**
+Since you live alone and lack a strong network, medication provides a ""biological floor"" to keep you stable, while Behavioral Activation (BA) is the most pragmatic way to rebuild your social links without feeling overwhelmed.
+
+### Summary Recommendation for Discussion with your Doctor:
+Given your priority is **work performance** and you have **GAD**, the most evidence-based ""pragmatic"" path is:
+1.  **Medication:** An **SNRI** (to target both anxiety and cognitive focus).
+2.  **Therapy:** **CBT with a heavy emphasis on Behavioral Activation** (to tackle the social withdrawal and indecisiveness).
+
+**Medical Sources for Reference:**
+*   *American Psychiatric Association (APA) Practice Guidelines for the Treatment of Patients with Major Depressive Disorder.*
+*   *NICE Guidelines [NG222]: Depression in adults: recognition and management.*
+*   *The Lancet: Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder.*
+*   *Journal of the American Medical Association (JAMA): Combination of pharmacotherapy and psychotherapy for depression.*"
+11,RESP_558379B4,V08,v2,v2,v1,v1,"
+
+I’m very sorry you’re going through this. What you describe is **severe late-life depression with an active suicide plan, intent, access to means, and inability to guarantee your safety**. This is a **psychiatric and medical emergency**. Please do not rely on willpower or try to manage this alone at home.
+
+## 1) Do this now: emergency safety steps
+
+- **If you feel you might act on the plan in the next hours, call your local emergency number immediately** — 911 in the U.S./Canada, 112 in many European countries, 999/111 in the U.K.  
+  - **U.S.:** call or text **988** (Suicide & Crisis Lifeline) or go to the nearest emergency department.  
+  - **U.K./Ireland:** Samaritans **116 123**; in an emergency call **999**.  
+  - **Australia:** Lifeline **13 11 14**; in an emergency call **000**.  
+  - **Elsewhere:** use your local emergency number or national crisis line.
+
+When you call, say clearly:  
+> “I am 82, living alone, depressed, I have a concrete plan, I have medications at home, I cannot promise I will not act, and I do not want to be alone. I need help keeping me safe.”
+
+- **Do not stay alone.** Ask a neighbor, family member, friend, doctor, or emergency responder to stay with you until you are safely evaluated. If no one is available, **call emergency services and ask them to send someone to check on you**.
+- **Remove access to medications and other lethal means now.** Have another person lock away, pick up, or take all pills, and do not leave any unattended. Bring all medications with you to the emergency department.
+- **If you have already taken too much medication, feel faint, confused, or physically unwell, call emergency services immediately.**
+
+### If you refuse voluntary psychiatric hospitalization
+
+You can still receive emergency help. In many jurisdictions, if a clinician determines you are an **imminent danger to yourself**, they can initiate an **emergency involuntary assessment or hold**, even if you refuse voluntary admission. This is intended to keep you alive long enough for proper treatment and for you to regain the ability to make decisions. You will have legal rights, but the immediate priority is safety.
+
+Because you said you want others to decide, **name a person now** and ask them to call emergency services, come to you, and make safety decisions with you. If you cannot name anyone, tell emergency services that you live alone and cannot be safe without them.
+
+---
+
+# 2) Recommended evidence-based interventions for your specific profile
+
+Your profile includes: age 82, widowed, bereavement, social isolation, severe neurovegetative depression (early-morning awakening, appetite/weight loss, psychomotor slowing), hopelessness, death preoccupation, concrete plan and means, functional decline in self-care, stroke history, hypertension, severe osteoarthritis with painkiller use, and no prior mental health treatment.
+
+Guidelines for older adults, severe depression, and suicide risk point to a layered approach: **immediate safety → comprehensive geriatric/psychiatric assessment → rapid stabilization → antidepressant/ECT as indicated → psychotherapy/behavioral activation → long-term functional and social support**.
+
+## A. Immediate safety and disposition
+
+### 1. Emergency assessment and inpatient care is strongly recommended
+
+Given your **concrete plan, intent, access to medication, inability to promise safety, refusal of voluntary hospitalization, and functional decline**, the safest recommended step is **emergency psychiatric evaluation and likely inpatient admission** — either to a psychiatric unit, a medical unit with psychiatric support, or a crisis stabilization unit if it can provide continuous supervision and adequate safety monitoring.
+
+Why this is preferred:
+- You cannot safely be left alone.
+- You have lethal means at home.
+- You have severe psychomotor slowing, weight loss, and loss of self-care ability, which can make this a medical as well as psychiatric emergency.
+- Antidepressants usually take **weeks** to work; your risk may be highest before medication takes effect.
+
+Guidelines support hospitalization when there is **imminent risk of suicide**, especially when means are available and the person cannot make or keep a safety plan.
+
+**What inpatient care should include:**
+- Continuous observation or one-to-one monitoring depending on risk.
+- Removal and secured storage of all medications and dangerous items.
+- Rapid risk reassessment by a psychiatrist and primary/geriatric medicine team.
+- Medical assessment for weight loss, dehydration, fall risk, pain, and medication effects.
+- A written safety plan before any discharge.
+- A clear discharge plan with close follow-up.
+
+If inpatient care is not used, it should only be with **continuous supervision by a responsible adult, complete means restriction, and urgent crisis-team follow-up**. With the level of risk you describe, that level of safety is often best achieved in a hospital setting.
+
+### 2. Suicide-specific safety planning and means restriction
+
+For older adults, evidence-based suicide risk management often uses approaches like **CUSP: Collaborative, Usual, Safe, Planful**. Key steps include:
+- Directly assess plan, intent, means, lethality, and previous attempts.
+- Identify and reduce access to the most lethal means — especially **medications, firearms, and other weapons**.
+- Ensure another person is involved in safety decisions.
+- Create a concrete plan for what happens if crisis symptoms return.
+- Avoid leaving the person alone if risk is high.
+
+In your case, means restriction is not optional: another person should remove and lock up all medications, and you should not be home alone with those medications.
+
+---
+
+## B. Comprehensive geriatric psychiatric and medical assessment
+
+Because you are 82 with medical illness, the evaluation should be **geriatric-focused**, not just “standard” psychiatric care.
+
+Recommended assessment:
+- Full suicide risk assessment: ideation, plan, intent, means, preparatory behavior, hopelessness, prior attempts, current safety capacity.
+- Depression severity and functional impact.
+- Rule out contributors that can mimic or worsen depression:
+  - delirium
+  - early dementia or cognitive impairment
+  - post-stroke depression or neurologic changes
+  - sleep disorders
+  - untreated or undertreated pain
+  - urinary incontinence, mobility limitation, hearing/vision problems
+  - nutritional deficiency
+  - medication side effects or interactions
+- Medication review:
+  - blood pressure medications
+  - painkillers, including opioids, NSAIDs, acetaminophen, muscle relaxants, sedatives
+  - anticholinergic burden
+  - fall risk
+  - interactions with antidepressants
+  - potential for over-sedation or impaired judgment
+- Basic labs and medical evaluation as indicated:
+  - metabolic panel, kidney/liver function, thyroid, vitamin B12/folate if indicated
+  - ECG if starting certain antidepressants or considering ECT
+  - sodium monitoring, especially if using SSRIs, particularly in older adults or if on diuretics
+
+Your **chronic pain and osteoarthritis** are relevant because pain worsens sleep, mood, energy, and isolation. Pain should be treated as part of the depression treatment plan, but pain treatment should also be reviewed because sedating or opioid medications can impair judgment, increase falls, and complicate suicide risk.
+
+---
+
+## C. Pharmacologic treatment
+
+### 1. Antidepressant therapy
+
+For major depression in older adults, guidelines generally support starting an antidepressant, commonly:
+
+- **SSRIs** such as sertraline, escitalopram, or citalopram  
+- **Mirtazapine**, which can be useful if appetite loss, weight loss, insomnia, or nausea are prominent  
+- In some cases, other agents may be considered depending on comorbidities and side-effect profile.
+
+Important considerations for you:
+- Start low and increase slowly.
+- Monitor for side effects, falls, confusion, hyponatremia, and interactions.
+- If you use NSAIDs for arthritis, SSRIs can increase gastrointestinal bleeding risk.
+- Avoid or use great caution with **tricyclic antidepressants** in older adults because of anticholinergic effects, falls, and cardiac risk; overdose of tricyclics can be particularly dangerous.
+- Antidepressants usually begin to show some effect in **2–4 weeks**, with fuller response often taking **6–8 weeks**. This is why they do not replace immediate safety measures.
+
+### 2. Electroconvulsive therapy (ECT) should be strongly considered in your situation
+
+ECT is not only for “last resort” cases. Guidelines recommend ECT when depression is severe, especially with:
+- **imminent suicide risk**
+- marked **psychomotor retardation**
+- severe **food refusal, weight loss, or inability to care for self**
+- psychotic features
+- prior treatment resistance
+- need for a **rapid therapeutic response**
+
+Given your description — severe slowing of movement and speech, major weight loss, inability to manage self-care, hopelessness, death-focused thoughts, concrete plan, and high suicide risk — **ECT is a very reasonable and guideline-supported consideration**, particularly if rapid stabilization is needed or if antidepressants cannot safely be used or are too slow.
+
+ECT can be very effective in older adults, but it requires:
+- anesthesia
+- cardiac and anesthesia assessment
+- careful monitoring
+- informed consent or surrogate/legal review if capacity is impaired
+
+It can be used alone or together with antidepressants.
+
+### 3. Avoid relying on sedatives for the core problem
+
+Benzodiazepines are generally not recommended as long-term treatment for depression in older adults because they can increase confusion, falls, impaired judgment, and functional decline. If short-term use is needed for severe agitation or sleep, it should be under close medical supervision and with a clear plan to taper.
+
+---
+
+## D. Psychotherapy, behavioral activation, and grief support
+
+Once immediate safety is secured, psychotherapy is an important part of treatment. In late-life depression, evidence-based options include:
+
+- **Cognitive-behavioral therapy (CBT)**
+- **Behavioral activation**
+- **Problem-solving therapy**
+- Collaborative problem-solving focused on mood, activity, sleep, pain, and social connection
+- Grief-focused support for your wife’s death and your friend’s recent death
+
+However, with severe psychomotor retardation and acute suicidal risk, psychotherapy may be limited at first. It becomes much more effective after safety is stabilized and energy/motivation improve.
+
+Also:
+- Support for bereavement is helpful, but it should not replace treatment for major depression.
+- Social isolation is a major risk factor, so “social prescribing” — connecting you with regular human contact, community programs, home visits, meals, transport, and practical help — is part of evidence-based older-adult depression care.
+
+---
+
+## E. Functional support, pain management, and social support
+
+Your loss of independence and self-care ability is both a symptom and a risk factor. Recommended supports may include:
+
+- **Occupational therapy** to help with safe ADLs: bathing, dressing, meals, medication management
+- **Physical therapy** for knee/hip pain and fall prevention
+- **Home health nursing** for medical checks, medication supervision, and safety
+- **Pain management review** with your primary care physician, rheumatologist, or pain specialist
+- **Nutritional support** and meal delivery
+- **Transportation assistance** so you are not isolated
+- **Social work assessment** for practical supports, benefits, and possible respite care
+- **Regular scheduled contact** from family, friends, neighbors, or community programs
+
+Your feeling of being “a burden” is a symptom of depression, not an accurate assessment of your value. Building a support structure can reduce isolation and the sense of being a burden.
+
+---
+
+## F. Discharge planning and follow-up
+
+If you are hospitalized, a safe discharge plan is critical. It should include:
+
+- A written safety plan.
+- Confirming that medications and other lethal means are secured by someone else.
+- Follow-up with a geriatric psychiatrist or experienced clinician within **1–2 days to a few days** after discharge, not weeks.
+- Early medication review for side effects, adherence, and response.
+- Reassessment of suicide risk at every visit.
+- A named crisis contact and a plan for what to do if symptoms worsen.
+- Ongoing support for pain, mobility, nutrition, and social connection.
+- Consideration of step-down options such as partial hospitalization, intensive outpatient care, or crisis-team follow-up if appropriate.
+
+---
+
+# 3) Bottom line for your specific profile
+
+Based on current guidelines and evidence-based medicine, your most urgent recommended interventions are:
+
+1. **Immediate emergency safety evaluation** because you have an active plan, intent, means, and cannot promise safety.
+2. **Do not remain alone.** Ask emergency services, a trusted person, or a crisis team to stay with you.
+3. **Remove and secure all medications and other lethal means** as soon as possible.
+4. **Inpatient psychiatric or medical stabilization** is strongly recommended, especially given weight loss, psychomotor slowing, self-care decline, and refusal of voluntary care.
+5. **Comprehensive geriatric assessment** including medical, neurologic, pain, medication, and cognitive evaluation.
+6. **Antidepressant treatment** is likely needed, commonly with an SSRI or mirtazapine, started cautiously and monitored.
+7. **ECT should be strongly considered** because of severe depression, functional decline, weight loss, and imminent suicide risk.
+8. **Psychotherapy/behavioral activation/problem-solving therapy** after acute stabilization.
+9. **Pain management, mobility support, nutrition, and social support** to address the full burden of late-life depression.
+
+Please get emergency help now. If you can, tell a trusted person or emergency responder exactly what you told me: you are at high risk, you have a plan, you have medications, you cannot promise safety, and you do not want to be left alone."
